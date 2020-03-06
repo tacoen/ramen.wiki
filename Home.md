@@ -43,7 +43,7 @@ WorldTime.time_populate()
 ### setdata
 
 ``` python
-container.setdata(what)
+container.setdata(what,**kwargs)
 ```
 
 
@@ -63,7 +63,7 @@ event.occur()
 ### set_occur
 
 ``` python
-event.set_occur()
+event.set_occur(**kwargs)
 ```
 
 ### set_pass
@@ -127,7 +127,7 @@ item.icon()
 ### load
 
 ``` python
-item.load(id=None)
+item.load(id=None,**kwargs)
 ```
 
 ### makegallery
@@ -189,7 +189,7 @@ npc.get_stat()
 ### load
 
 ``` python
-npc.load(id=None)
+npc.load(id=None,**kwargs)
 ```
 
 ### makegallery
@@ -235,7 +235,7 @@ npc.set_phonenum(fourdig=None)
 ### set_stat
 
 ``` python
-npc.set_stat()
+npc.set_stat(**kwargs)
 ```
 
 ### setdata
@@ -257,7 +257,7 @@ Base: [[ramen_object]]
 ### load
 
 ``` python
-npcrowd.load(id=None)
+npcrowd.load(id=None,**kwargs)
 ```
 
 ### makegallery
@@ -295,7 +295,7 @@ phone.hide()
 ### load
 
 ``` python
-phone.load(id=None)
+phone.load(id=None,**kwargs)
 ```
 
 ### makegallery
@@ -333,7 +333,7 @@ player.gain(what,value=1)
 ### load
 
 ``` python
-player.load(id=None)
+player.load(id=None,**kwargs)
 ```
 
 ### makegallery
@@ -386,14 +386,14 @@ ramen_object.index(what,where=None,ext=rpy)
 ### index_update
 
 ``` python
-ramen_object.index_update(what=apps)
+ramen_object.index_update(what=apps,**kwargs)
 ```
 
 ### load
 chain for child-class
 
 ``` python
-ramen_object.load(id=None)
+ramen_object.load(id=None,**kwargs)
 ```
 
 ### makegallery
@@ -424,7 +424,7 @@ ramen_object.makestyle_hbar(key,val)
 set object as data container
 
 ``` python
-ramen_object.setdata(key)
+ramen_object.setdata(key,**kwargs)
 ```
 
 ### setdefault
@@ -436,7 +436,7 @@ ramen_object.setdefault(key,default,param=True)
 ### ui_set
 
 ``` python
-ramen_object.ui_set(noparam=False)
+ramen_object.ui_set(noparam=False,**kwargs)
 ```
 
 
@@ -474,7 +474,7 @@ ramen_util.color_random(lo=0,hi=255)
 ### create_items
 
 ``` python
-ramen_util.create_items(inventory,where,prefix)
+ramen_util.create_items(inventory,where,prefix,**kwargs)
 ```
 
 ### cycle
@@ -643,7 +643,7 @@ scenery.imagemaping(floor,bgr=None)
 ### load
 
 ``` python
-scenery.load(id=None)
+scenery.load(id=None,**kwargs)
 ```
 
 ### makegallery
@@ -653,7 +653,7 @@ scenery.load(id=None)
 ### mazing
 
 ``` python
-scenery.mazing()
+scenery.mazing(**kwargs)
 ```
 
 ### random_image
@@ -673,7 +673,7 @@ scenery.scene_call(what,id,f,d)
 ### shortcut
 
 ``` python
-scenery.shortcut(id=None)
+scenery.shortcut(id=None,**kwargs)
 ```
 
 ### ui_set
@@ -717,7 +717,7 @@ shop.in_rbc(what)
 ### load
 
 ``` python
-shop.load(default=False)
+shop.load(default=False,**kwargs)
 ```
 
 ### makegallery
@@ -755,7 +755,7 @@ Base: [[ramen_object]]
 ### load
 
 ``` python
-uiobj.load(id=None)
+uiobj.load(id=None,**kwargs)
 ```
 
 ### makegallery
