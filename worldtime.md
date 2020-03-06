@@ -11,24 +11,28 @@ obj = WorldTime(gamedate=[2016, 1, 18, 9],tword=[u'midnight', u'dusk', u'morning
 ```
 
 ### [adv](#worldtime-adv)
+advance `a` hour(s), for half hours: `obj.adv(0.5)`. For 15 minuets: `obj.adv(0.25)`. To reverse the time, `wo.adv(-1)` also can be used, but beware.
 
 ``` python
 obj.adv(a=1,block=False)
 ```
 
 ### [adv_day](#worldtime-adv_day)
+advance `a` day(s), equal `obj.adv(a x 24)`
 
 ``` python
 obj.adv_day(a=1,block=True)
 ```
 
 ### [next_day](#worldtime-next_day)
+advance to `hour` at next day. let python do the math.
 
 ``` python
 obj.next_day(hour=6,block=True)
 ```
 
 ### [seed](#worldtime-seed)
+get time seed, aka. time sync. mostly when restore/load saved game
 
 ``` python
 obj.seed(diff)
@@ -44,6 +48,8 @@ obj.starttime(gamedate)
 It's called everytime, when [adv][#worldtime-adv], adv_day, or next_day called.
 
 populate the attribute, so we can use it in game.
+
+
 | object attr | desc |
 | --- | --- |
 | python_weekday | strftime("%A") =  Friday | 
