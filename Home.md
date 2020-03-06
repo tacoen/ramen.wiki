@@ -50,22 +50,22 @@ It's called everytime, when [adv][#worldtime-adv], adv_day, or next_day called.
 
 populate the attribute, so we can use it in game.
 
-|python_weekday| strftime("%A") =  Friday |
-|python_month| strftime("%B") = March |
-|weekday| just like python_weekday, but lowercase |
-|daypart| int() of day part, base on  the length of `tword` list|
-|daytime| str() name of day part = Morning |
-|sun| int() of sun time, base on  the length of `sword` list |
-|suntime| str() name of sun time = sun1 |
-|greet| current greets of time, using the length of `greets` list |
-|diff| the diferents of current time and game-start time, for game progress |
-|diff_sec| diff in seconds |
-|date| strftime("%d %B %Y"), current date of game time |
-|clock| strftime("%H:%M"), current clock of game time |
-|hour| current hour of game time |
-|cond| 'sword' + 'tword' list used mostly in renpy's conditionswitch |
-|dayplay| the day of your game time |
-|cycle | day of dayplay in 25 days, 2 cycle is 50 |
+| python_weekday | strftime("%A") =  Friday | 
+| python_month | strftime("%B") = March | 
+| weekday | just like python_weekday, but lowercase | 
+| daypart | int() of day part, base on  the length of `tword` list | 
+| daytime | str() name of day part = Morning | 
+| sun | int() of sun time, base on  the length of `sword` list | 
+| suntime | str() name of sun time = sun1 | 
+| greet | current greets of time, using the length of `greets` list | 
+| diff | the diferents of current time and game-start time, for game progress | 
+| diff_sec | diff in seconds | 
+| date | strftime("%d %B %Y"), current date of game time | 
+| clock | strftime("%H:%M"), current clock of game time | 
+| hour | current hour of game time | 
+| cond | 'sword' + 'tword' list used mostly in renpy's conditionswitch | 
+| dayplay | the day of your game time | 
+| cycle | day of dayplay in 25 days, 2 cycle is 50 |
 
 ### [container](#container)
 ### [setdata](#container-setdata)
