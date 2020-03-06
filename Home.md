@@ -21,7 +21,17 @@ WorldTime.next_day(hour=6,block=True)
 ```
 
 ### seed
+
+``` python
+WorldTime.seed(diff)
+```
+
 ### starttime
+
+``` python
+WorldTime.starttime(gamedate)
+```
+
 ### time_populate
 
 ``` python
@@ -31,6 +41,11 @@ WorldTime.time_populate()
 
 ## container
 ### setdata
+
+``` python
+container.setdata(what)
+```
+
 
 ## event
 ### is_pass
@@ -61,7 +76,17 @@ event.set_pass()
 ## inventory
 Base: [[ramen_object]]
 ### add
+
+``` python
+inventory.add(item)
+```
+
 ### drop
+
+``` python
+inventory.drop(item_id)
+```
+
 ### files
 ### get_dir
 ### index
@@ -122,6 +147,11 @@ npc.chat_usingjson(key=None,use_pose=True,file=None,pose=None)
 ```
 
 ### create_sideimage
+
+``` python
+npc.create_sideimage(img,temp_img,tag)
+```
+
 ### define_byfile
 
 ``` python
@@ -232,6 +262,11 @@ npcrowd.load(id=None)
 
 ### makegallery
 ### makenpc_image
+
+``` python
+npcrowd.makenpc_image(who)
+```
+
 ### makestyle
 ### makestyle_area
 ### makestyle_hbar
@@ -306,7 +341,17 @@ player.load(id=None)
 ### makestyle_area
 ### makestyle_hbar
 ### newname
+
+``` python
+player.newname(name,lastname)
+```
+
 ### pay
+
+``` python
+player.pay(where,ammount)
+```
+
 ### set_limit
 see: ramu.limit()
 
@@ -358,10 +403,30 @@ ramen_object.makegallery(what,where)
 ```
 
 ### makestyle
+
+``` python
+ramen_object.makestyle(key,val)
+```
+
 ### makestyle_area
+
+``` python
+ramen_object.makestyle_area(key,val)
+```
+
 ### makestyle_hbar
+
+``` python
+ramen_object.makestyle_hbar(key,val)
+```
+
 ### setdata
 set object as data container
+
+``` python
+ramen_object.setdata(key)
+```
+
 ### setdefault
 
 ``` python
@@ -377,6 +442,11 @@ ramen_object.ui_set(noparam=False)
 
 ## ramen_util
 ### buy
+
+``` python
+ramen_util.buy(price)
+```
+
 ### coba
 
 ``` python
@@ -402,7 +472,17 @@ ramen_util.color_random(lo=0,hi=255)
 ```
 
 ### create_items
+
+``` python
+ramen_util.create_items(inventory,where,prefix)
+```
+
 ### cycle
+
+``` python
+ramen_util.cycle(current,list)
+```
+
 ### fn_ezy
 Get renpy.loadable [file] base on last-seen [extension-list]
 
@@ -426,6 +506,11 @@ ramen_util.fn_getdir()
 
 ### fn_info
 Get and extract the file information of the [file] as dict
+
+``` python
+ramen_util.fn_info(f)
+```
+
 ### get_profilepic
 
 ``` python
@@ -439,7 +524,17 @@ ramen_util.get_sceneimg(condition=None,bgr=None)
 ```
 
 ### json_file
+
+``` python
+ramen_util.json_file(file)
+```
+
 ### json_write
+
+``` python
+ramen_util.json_write(file,data)
+```
+
 ### limit
 
 ``` python
@@ -447,8 +542,18 @@ ramen_util.limit(what,ov,value=1)
 ```
 
 ### ltoggle
+
+``` python
+ramen_util.ltoggle(what)
+```
+
 ### nicenaming
 Turn 'nice_name some' to 'nicenamesome'.
+
+``` python
+ramen_util.nicenaming(str_strip,name)
+```
+
 ### notify
 
 ``` python
@@ -468,12 +573,42 @@ ramen_util.random_int(min=0,max=1,array=False)
 ```
 
 ### random_of
+
+``` python
+ramen_util.random_of(array)
+```
+
 ### random_shuffle
+
+``` python
+ramen_util.random_shuffle(array)
+```
+
 ### safecolor_for_bgr
+
+``` python
+ramen_util.safecolor_for_bgr(hex_color,bgr_hc)
+```
+
 ### safeid
 Strip non-safecharacter for [id].
+
+``` python
+ramen_util.safeid(id)
+```
+
 ### screen_check
+
+``` python
+ramen_util.screen_check(name)
+```
+
 ### screen_hideby
+
+``` python
+ramen_util.screen_hideby(prefix)
+```
+
 ### sfx
 
 ``` python
@@ -481,6 +616,11 @@ ramen_util.sfx(where,what,play=True,loop=False)
 ```
 
 ### theme_image
+
+``` python
+ramen_util.theme_image(where,what)
+```
+
 ### toggle
 
 ``` python
@@ -523,6 +663,11 @@ scenery.random_image(prefix,scope=None)
 ```
 
 ### scene_call
+
+``` python
+scenery.scene_call(what,id,f,d)
+```
+
 ### setdata
 ### setdefault
 ### shortcut
@@ -536,7 +681,17 @@ scenery.shortcut(id=None)
 ## shop
 Base: [[ramen_object]]
 ### add
+
+``` python
+shop.add(item)
+```
+
 ### buy
+
+``` python
+shop.buy(item)
+```
+
 ### cart
 
 ``` python
@@ -552,6 +707,11 @@ shop.checkout()
 ### files
 ### get_dir
 ### in_rbc
+
+``` python
+shop.in_rbc(what)
+```
+
 ### index
 ### index_update
 ### load
