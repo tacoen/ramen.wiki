@@ -1,3 +1,5 @@
+[[Home]] | [[index]]
+
 # shop
 Base: [[ramen_object]]
 ### [add](#shop-add)

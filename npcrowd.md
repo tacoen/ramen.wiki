@@ -1,3 +1,5 @@
+[[Home]] | [[index]]
+
 # npcrowd
 Base: [[ramen_object]]
 ### [load](#npcrowd-load)

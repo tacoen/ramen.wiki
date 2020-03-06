@@ -1,3 +1,5 @@
+[[Home]] | [[index]]
+
 # scenery
 Base: [[ramen_object]]
 ### [imagemaping](#scenery-imagemaping)

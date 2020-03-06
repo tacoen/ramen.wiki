@@ -1,3 +1,5 @@
+[[Home]] | [[index]]
+
 # item
 Base: [[ramen_object]]
 ### [icon](#item-icon)

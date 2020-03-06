@@ -1,3 +1,5 @@
+[[Home]] | [[index]]
+
 # WorldTime
 
 Ramen use python datetime for it's game. It also support strftime(format) method, to create a string representing the time under the control of an explicit format string. 

@@ -1,3 +1,5 @@
+[[Home]] | [[index]]
+
 # event
 ### init
 

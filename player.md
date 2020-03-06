@@ -1,3 +1,5 @@
+[[Home]] | [[index]]
+
 # player
 Base: [[ramen_object]]
 ### [banking](#player-banking)

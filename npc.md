@@ -1,3 +1,5 @@
+[[Home]] | [[index]]
+
 # npc
 Base: [[ramen_object]]
 ### [chat_usingjson](#npc-chat_usingjson)

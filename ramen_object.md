@@ -1,3 +1,5 @@
+[[Home]] | [[index]]
+
 # ramen_object
 ### init
 

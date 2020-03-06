@@ -1,3 +1,5 @@
+[[Home]] | [[index]]
+
 # uiobj
 Base: [[ramen_object]]
 ### [load](#uiobj-load)

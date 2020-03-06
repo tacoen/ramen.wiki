@@ -1,3 +1,5 @@
+[[Home]] | [[index]]
+
 # ramen_util
 ### [buy](#ramen_util-buy)
 

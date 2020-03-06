@@ -1,3 +1,5 @@
+[[Home]] | [[index]]
+
 # phone
 Base: [[ramen_object]]
 ### [hide](#phone-hide)

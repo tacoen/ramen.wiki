@@ -1,3 +1,5 @@
+[[Home]] | [[index]]
+
 # inventory
 Base: [[ramen_object]]
 ### init
