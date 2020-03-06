@@ -1,6 +1,5 @@
 {:toc}
-
-## WorldTime
+### [WorldTime](#worldtime)
 ref: https://docs.python.org/2/library/datetime.html
 
 ### WorldTime.__init__
@@ -46,8 +45,7 @@ obj.time_populate()
 ```
 
 
-
-## container
+### [container](#container)
 ### [setdata](#container-setdata)
 
 ``` python
@@ -55,8 +53,7 @@ obj.setdata(what,**kwargs)
 ```
 
 
-
-## event
+### [event](#event)
 ### event.__init__
 
 ``` python
@@ -88,8 +85,7 @@ obj.set_pass()
 ```
 
 
-
-## inventory
+### [inventory](#inventory)
 Base: [[ramen_object]]
 ### inventory.__init__
 
@@ -122,8 +118,7 @@ obj.use(item_id,who=None)
 ```
 
 
-
-## item
+### [item](#item)
 Base: [[ramen_object]]
 ### [icon](#item-icon)
 
@@ -138,8 +133,7 @@ obj.load(id=None,**kwargs)
 ```
 
 
-
-## npc
+### [npc](#npc)
 Base: [[ramen_object]]
 ### [chat_usingjson](#npc-chat_usingjson)
 
@@ -238,8 +232,7 @@ obj.spriteanim(name=None,list=None,tick=0.25)
 ```
 
 
-
-## npcrowd
+### [npcrowd](#npcrowd)
 Base: [[ramen_object]]
 ### [load](#npcrowd-load)
 
@@ -260,8 +253,7 @@ obj.meet(who,label=None,d=None)
 ```
 
 
-
-## phone
+### [phone](#phone)
 Base: [[ramen_object]]
 ### [hide](#phone-hide)
 
@@ -282,8 +274,7 @@ obj.pickup(appname=False)
 ```
 
 
-
-## player
+### [player](#player)
 Base: [[ramen_object]]
 ### [banking](#player-banking)
 
@@ -323,8 +314,7 @@ obj.set_limit(key,value=None)
 ```
 
 
-
-## ramen_object
+### [ramen_object](#ramen_object)
 ### ramen_object.__init__
 
 ``` python
@@ -407,8 +397,7 @@ obj.ui_set(noparam=False,**kwargs)
 ```
 
 
-
-## ramen_util
+### [ramen_util](#ramen_util)
 ### [buy](#ramen_util-buy)
 
 ``` python
@@ -596,8 +585,7 @@ obj.toggle(what,sfx=True)
 ```
 
 
-
-## scenery
+### [scenery](#scenery)
 Base: [[ramen_object]]
 ### [imagemaping](#scenery-imagemaping)
 
@@ -636,8 +624,7 @@ obj.shortcut(id=None,**kwargs)
 ```
 
 
-
-## shop
+### [shop](#shop)
 Base: [[ramen_object]]
 ### [add](#shop-add)
 
@@ -694,8 +681,7 @@ obj.sell(item,price,cash=True)
 ```
 
 
-
-## uiobj
+### [uiobj](#uiobj)
 Base: [[ramen_object]]
 ### [load](#uiobj-load)
 
