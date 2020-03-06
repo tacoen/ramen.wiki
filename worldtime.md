@@ -2,7 +2,18 @@
 
 Ramen use python datetime for it's game. It also support strftime(format) method, to create a string representing the time under the control of an explicit format string. 
         
-        ref: https://docs.python.org/2/library/datetime.html
+        see: https://docs.python.org/2/library/datetime.html
+        
+        ```python
+        wo = WorldTime(
+            [2050, 1, 1, 8],
+            ['Midnight', 'Dusk', 'Morning', 'Noon', 'Evening', 'Night'],
+            ['dark', 'east', 'mid', 'west', 'dark']
+        )        
+        ```
+        
+        Create a WorldTime object `wo`, Set the time to 8:00 at 1 January 2050.
+        also see [[scenery]] for conditionswitch using: 'midnight', 'dusk', 'morning', 'noon', 'evening', 'night' and 'dark', 'east', 'mid', 'west', 'dark'(sun time/sun position)
 
 ### init
 
@@ -11,7 +22,7 @@ obj = WorldTime(gamedate=[2016, 1, 18, 9],tword=[u'midnight', u'dusk', u'morning
 ```
 
 ### [adv](#worldtime-adv)
-advance `a` hour(s), for half hours: `obj.adv(0.5)`. For 15 minuets: `obj.adv(0.25)`. To reverse the time, `wo.adv(-1)` also can be used, but beware.
+advance `a` hour(s), for half hours: `obj.adv(0.5)`. For 15 minuets: `obj.adv(0.25)`. To reverse the time, `obj.adv(-1)` also can be used, but beware.
 
 ``` python
 obj.adv(a=1,block=False)
