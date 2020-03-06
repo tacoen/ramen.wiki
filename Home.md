@@ -1,0 +1,3 @@
+Ramen Wiki
+
+[[index]]
