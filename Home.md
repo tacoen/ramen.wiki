@@ -1,705 +1,706 @@
+{:toc}
 
 ## WorldTime
 ref: https://docs.python.org/2/library/datetime.html
 
-### Init
+### WorldTime.__init__
 
 ``` python
 obj = WorldTime(gamedate=[2016, 1, 18, 9],tword=[u'midnight', u'dusk', u'morning', u'morning', u'noon', u'evening', u'evening', u'night'],sword=[u'dark', u'dark', u'sun1', u'sun2', u'sun2', u'sun3', u'dark', u'dark'],wword=[u'monday', u'tuesday', u'wednesday', u'thrusday', u'friday', u'saturday', u'sunday'])
 ```
 
-### adv
+### WorldTime.adv
 
 ``` python
-WorldTime.adv(a=1,block=False)
+obj.adv(a=1,block=False)
 ```
 
-### adv_day
+### WorldTime.adv_day
 
 ``` python
-WorldTime.adv_day(a=1,block=True)
+obj.adv_day(a=1,block=True)
 ```
 
-### next_day
+### WorldTime.next_day
 
 ``` python
-WorldTime.next_day(hour=6,block=True)
+obj.next_day(hour=6,block=True)
 ```
 
-### seed
+### WorldTime.seed
 
 ``` python
-WorldTime.seed(diff)
+obj.seed(diff)
 ```
 
-### starttime
+### WorldTime.starttime
 
 ``` python
-WorldTime.starttime(gamedate)
+obj.starttime(gamedate)
 ```
 
-### time_populate
+### WorldTime.time_populate
 
 ``` python
-WorldTime.time_populate()
+obj.time_populate()
 ```
 
 
 
 ## container
-### setdata
+### container.setdata
 
 ``` python
-container.setdata(what,**kwargs)
+obj.setdata(what,**kwargs)
 ```
 
 
 
 ## event
-### Init
+### event.__init__
 
 ``` python
 obj = event(id,label,**kwargs)
 ```
 
-### is_pass
+### event.is_pass
 
 ``` python
-event.is_pass()
+obj.is_pass()
 ```
 
-### occur
+### event.occur
 
 ``` python
-event.occur()
+obj.occur()
 ```
 
-### set_occur
+### event.set_occur
 
 ``` python
-event.set_occur(**kwargs)
+obj.set_occur(**kwargs)
 ```
 
-### set_pass
+### event.set_pass
 
 ``` python
-event.set_pass()
+obj.set_pass()
 ```
 
 
 
 ## inventory
 Base: [[ramen_object]]
-### Init
+### inventory.__init__
 
 ``` python
 obj = inventory(store,max=24)
 ```
 
-### add
+### inventory.add
 
 ``` python
-inventory.add(item)
+obj.add(item)
 ```
 
-### drop
+### inventory.drop
 
 ``` python
-inventory.drop(item_id)
+obj.drop(item_id)
 ```
 
-### transfer
+### inventory.transfer
 
 ``` python
-inventory.transfer(item_id,store=storage)
+obj.transfer(item_id,store=storage)
 ```
 
-### use
+### inventory.use
 
 ``` python
-inventory.use(item_id,who=None)
+obj.use(item_id,who=None)
 ```
 
 
 
 ## item
 Base: [[ramen_object]]
-### icon
+### item.icon
 
 ``` python
-item.icon()
+obj.icon()
 ```
 
-### load
+### item.load
 
 ``` python
-item.load(id=None,**kwargs)
+obj.load(id=None,**kwargs)
 ```
 
 
 
 ## npc
 Base: [[ramen_object]]
-### chat_usingjson
+### npc.chat_usingjson
 
 ``` python
-npc.chat_usingjson(key=None,use_pose=True,file=None,pose=None)
+obj.chat_usingjson(key=None,use_pose=True,file=None,pose=None)
 ```
 
-### create_sideimage
+### npc.create_sideimage
 
 ``` python
-npc.create_sideimage(img,temp_img,tag)
+obj.create_sideimage(img,temp_img,tag)
 ```
 
-### define_byfile
+### npc.define_byfile
 
 ``` python
-npc.define_byfile(main=None)
+obj.define_byfile(main=None)
 ```
 
-### dialing
+### npc.dialing
 
 ``` python
-npc.dialing()
+obj.dialing()
 ```
 
-### extend
+### npc.extend
 
 ``` python
-npc.extend()
+obj.extend()
 ```
 
-### gain
+### npc.gain
 
 ``` python
-npc.gain(what=None,value=1)
+obj.gain(what=None,value=1)
 ```
 
-### get_stat
+### npc.get_stat
 
 ``` python
-npc.get_stat()
+obj.get_stat()
 ```
 
-### load
+### npc.load
 
 ``` python
-npc.load(id=None,**kwargs)
+obj.load(id=None,**kwargs)
 ```
 
-### onphone
+### npc.onphone
 
 ``` python
-npc.onphone(state=False)
+obj.onphone(state=False)
 ```
 
-### phonein
+### npc.phonein
 
 ``` python
-npc.phonein(what=label,jl=None,jsonkey=None)
+obj.phonein(what=label,jl=None,jsonkey=None)
 ```
 
-### phoneout
+### npc.phoneout
 
 ``` python
-npc.phoneout(what=None,jl=None,jsonkey=None)
+obj.phoneout(what=None,jl=None,jsonkey=None)
 ```
 
-### play_audio
+### npc.play_audio
 
 ``` python
-npc.play_audio(name=None)
+obj.play_audio(name=None)
 ```
 
-### play_video
+### npc.play_video
 
 ``` python
-npc.play_video(name=None,loops=-1)
+obj.play_video(name=None,loops=-1)
 ```
 
-### set_phonenum
+### npc.set_phonenum
 
 ``` python
-npc.set_phonenum(fourdig=None)
+obj.set_phonenum(fourdig=None)
 ```
 
-### set_stat
+### npc.set_stat
 
 ``` python
-npc.set_stat(**kwargs)
+obj.set_stat(**kwargs)
 ```
 
-### spriteanim
+### npc.spriteanim
 
 ``` python
-npc.spriteanim(name=None,list=None,tick=0.25)
+obj.spriteanim(name=None,list=None,tick=0.25)
 ```
 
 
 
 ## npcrowd
 Base: [[ramen_object]]
-### load
+### npcrowd.load
 
 ``` python
-npcrowd.load(id=None,**kwargs)
+obj.load(id=None,**kwargs)
 ```
 
-### makenpc_image
+### npcrowd.makenpc_image
 
 ``` python
-npcrowd.makenpc_image(who)
+obj.makenpc_image(who)
 ```
 
-### meet
+### npcrowd.meet
 
 ``` python
-npcrowd.meet(who,label=None,d=None)
+obj.meet(who,label=None,d=None)
 ```
 
 
 
 ## phone
 Base: [[ramen_object]]
-### hide
+### phone.hide
 
 ``` python
-phone.hide()
+obj.hide()
 ```
 
-### load
+### phone.load
 
 ``` python
-phone.load(id=None,**kwargs)
+obj.load(id=None,**kwargs)
 ```
 
-### pickup
+### phone.pickup
 
 ``` python
-phone.pickup(appname=False)
+obj.pickup(appname=False)
 ```
 
 
 
 ## player
 Base: [[ramen_object]]
-### banking
+### player.banking
 
 ``` python
-player.banking(ammount=0,where=bank,to=cash)
+obj.banking(ammount=0,where=bank,to=cash)
 ```
 
-### gain
+### player.gain
 
 ``` python
-player.gain(what,value=1)
+obj.gain(what,value=1)
 ```
 
-### load
+### player.load
 
 ``` python
-player.load(id=None,**kwargs)
+obj.load(id=None,**kwargs)
 ```
 
-### newname
+### player.newname
 
 ``` python
-player.newname(name,lastname)
+obj.newname(name,lastname)
 ```
 
-### pay
+### player.pay
 
 ``` python
-player.pay(where,ammount)
+obj.pay(where,ammount)
 ```
 
-### set_limit
+### player.set_limit
 see: ramu.limit()
 
 ``` python
-player.set_limit(key,value=None)
+obj.set_limit(key,value=None)
 ```
 
 
 
 ## ramen_object
-### Init
+### ramen_object.__init__
 
 ``` python
 obj = ramen_object(id=None,**param)
 ```
 
-### files
+### ramen_object.files
 set object as files container
 
 ``` python
-ramen_object.files(key=None,scope=None)
+obj.files(key=None,scope=None)
 ```
 
-### get_dir
+### ramen_object.get_dir
 
 ``` python
-ramen_object.get_dir(p=0)
+obj.get_dir(p=0)
 ```
 
-### index
+### ramen_object.index
 
 ``` python
-ramen_object.index(what,where=None,ext=rpy)
+obj.index(what,where=None,ext=rpy)
 ```
 
-### index_update
+### ramen_object.index_update
 
 ``` python
-ramen_object.index_update(what=apps,**kwargs)
+obj.index_update(what=apps,**kwargs)
 ```
 
-### load
+### ramen_object.load
 chain for child-class
 
 ``` python
-ramen_object.load(id=None,**kwargs)
+obj.load(id=None,**kwargs)
 ```
 
-### makegallery
+### ramen_object.makegallery
 
 ``` python
-ramen_object.makegallery(what,where)
+obj.makegallery(what,where)
 ```
 
-### makestyle
+### ramen_object.makestyle
 
 ``` python
-ramen_object.makestyle(key,val)
+obj.makestyle(key,val)
 ```
 
-### makestyle_area
+### ramen_object.makestyle_area
 
 ``` python
-ramen_object.makestyle_area(key,val)
+obj.makestyle_area(key,val)
 ```
 
-### makestyle_hbar
+### ramen_object.makestyle_hbar
 
 ``` python
-ramen_object.makestyle_hbar(key,val)
+obj.makestyle_hbar(key,val)
 ```
 
-### setdata
+### ramen_object.setdata
 set object as data container
 
 ``` python
-ramen_object.setdata(key,**kwargs)
+obj.setdata(key,**kwargs)
 ```
 
-### setdefault
+### ramen_object.setdefault
 
 ``` python
-ramen_object.setdefault(key,default,param=True)
+obj.setdefault(key,default,param=True)
 ```
 
-### ui_set
+### ramen_object.ui_set
 
 ``` python
-ramen_object.ui_set(noparam=False,**kwargs)
+obj.ui_set(noparam=False,**kwargs)
 ```
 
 
 
 ## ramen_util
-### buy
+### ramen_util.buy
 
 ``` python
-ramen_util.buy(price)
+obj.buy(price)
 ```
 
-### coba
+### ramen_util.coba
 
 ``` python
-ramen_util.coba(x,a=1,b=2,c=3)
+obj.coba(x,a=1,b=2,c=3)
 ```
 
-### color_Brighten
+### ramen_util.color_Brighten
 
 ``` python
-ramen_util.color_Brighten(hex_color,amount=0.2)
+obj.color_Brighten(hex_color,amount=0.2)
 ```
 
-### color_Darken
+### ramen_util.color_Darken
 
 ``` python
-ramen_util.color_Darken(hex_color,ammount=0.2)
+obj.color_Darken(hex_color,ammount=0.2)
 ```
 
-### color_random
+### ramen_util.color_random
 
 ``` python
-ramen_util.color_random(lo=0,hi=255)
+obj.color_random(lo=0,hi=255)
 ```
 
-### create_items
+### ramen_util.create_items
 
 ``` python
-ramen_util.create_items(inventory,where,prefix,**kwargs)
+obj.create_items(inventory,where,prefix,**kwargs)
 ```
 
-### cycle
+### ramen_util.cycle
 
 ``` python
-ramen_util.cycle(current,list)
+obj.cycle(current,list)
 ```
 
-### fn_ezy
+### ramen_util.fn_ezy
 Get renpy.loadable [file] base on last-seen [extension-list]
 
 ``` python
-ramen_util.fn_ezy(file,ext=[u'.jpg', u'.png', u'.webp'])
+obj.fn_ezy(file,ext=[u'.jpg', u'.png', u'.webp'])
 ```
 
-### fn_files
+### ramen_util.fn_files
 Collect files from [where], and [keyword].
 
 ``` python
-ramen_util.fn_files(where,key=False)
+obj.fn_files(where,key=False)
 ```
 
-### fn_getdir
+### ramen_util.fn_getdir
 Get the directory of the scripts from renpy.get_filename_line
 
 ``` python
-ramen_util.fn_getdir()
+obj.fn_getdir()
 ```
 
-### fn_info
+### ramen_util.fn_info
 Get and extract the file information of the [file] as dict
 
 ``` python
-ramen_util.fn_info(f)
+obj.fn_info(f)
 ```
 
-### get_profilepic
+### ramen_util.get_profilepic
 
 ``` python
-ramen_util.get_profilepic(whoid,size=(48, 48))
+obj.get_profilepic(whoid,size=(48, 48))
 ```
 
-### get_sceneimg
+### ramen_util.get_sceneimg
 
 ``` python
-ramen_util.get_sceneimg(condition=None,bgr=None)
+obj.get_sceneimg(condition=None,bgr=None)
 ```
 
-### json_file
+### ramen_util.json_file
 
 ``` python
-ramen_util.json_file(file)
+obj.json_file(file)
 ```
 
-### json_write
+### ramen_util.json_write
 
 ``` python
-ramen_util.json_write(file,data)
+obj.json_write(file,data)
 ```
 
-### limit
+### ramen_util.limit
 
 ``` python
-ramen_util.limit(what,ov,value=1)
+obj.limit(what,ov,value=1)
 ```
 
-### ltoggle
+### ramen_util.ltoggle
 
 ``` python
-ramen_util.ltoggle(what)
+obj.ltoggle(what)
 ```
 
-### nicenaming
+### ramen_util.nicenaming
 Turn 'nice_name some' to 'nicenamesome'.
 
 ``` python
-ramen_util.nicenaming(str_strip,name)
+obj.nicenaming(str_strip,name)
 ```
 
-### notify
+### ramen_util.notify
 
 ``` python
-ramen_util.notify(msg,icoram=None)
+obj.notify(msg,icoram=None)
 ```
 
-### random_color
+### ramen_util.random_color
 
 ``` python
-ramen_util.random_color(lo=0,hi=255)
+obj.random_color(lo=0,hi=255)
 ```
 
-### random_int
+### ramen_util.random_int
 
 ``` python
-ramen_util.random_int(min=0,max=1,array=False)
+obj.random_int(min=0,max=1,array=False)
 ```
 
-### random_of
+### ramen_util.random_of
 
 ``` python
-ramen_util.random_of(array)
+obj.random_of(array)
 ```
 
-### random_shuffle
+### ramen_util.random_shuffle
 
 ``` python
-ramen_util.random_shuffle(array)
+obj.random_shuffle(array)
 ```
 
-### safecolor_for_bgr
+### ramen_util.safecolor_for_bgr
 
 ``` python
-ramen_util.safecolor_for_bgr(hex_color,bgr_hc)
+obj.safecolor_for_bgr(hex_color,bgr_hc)
 ```
 
-### safeid
+### ramen_util.safeid
 Strip non-safecharacter for [id].
 
 ``` python
-ramen_util.safeid(id)
+obj.safeid(id)
 ```
 
-### screen_check
+### ramen_util.screen_check
 
 ``` python
-ramen_util.screen_check(name)
+obj.screen_check(name)
 ```
 
-### screen_hideby
+### ramen_util.screen_hideby
 
 ``` python
-ramen_util.screen_hideby(prefix)
+obj.screen_hideby(prefix)
 ```
 
-### sfx
+### ramen_util.sfx
 
 ``` python
-ramen_util.sfx(where,what,play=True,loop=False)
+obj.sfx(where,what,play=True,loop=False)
 ```
 
-### theme_image
+### ramen_util.theme_image
 
 ``` python
-ramen_util.theme_image(where,what)
+obj.theme_image(where,what)
 ```
 
-### toggle
+### ramen_util.toggle
 
 ``` python
-ramen_util.toggle(what,sfx=True)
+obj.toggle(what,sfx=True)
 ```
 
 
 
 ## scenery
 Base: [[ramen_object]]
-### imagemaping
+### scenery.imagemaping
 
 ``` python
-scenery.imagemaping(floor,bgr=None)
+obj.imagemaping(floor,bgr=None)
 ```
 
-### load
+### scenery.load
 
 ``` python
-scenery.load(id=None,**kwargs)
+obj.load(id=None,**kwargs)
 ```
 
-### mazing
+### scenery.mazing
 
 ``` python
-scenery.mazing(**kwargs)
+obj.mazing(**kwargs)
 ```
 
-### random_image
+### scenery.random_image
 
 ``` python
-scenery.random_image(prefix,scope=None)
+obj.random_image(prefix,scope=None)
 ```
 
-### scene_call
+### scenery.scene_call
 
 ``` python
-scenery.scene_call(what,id,f,d)
+obj.scene_call(what,id,f,d)
 ```
 
-### shortcut
+### scenery.shortcut
 
 ``` python
-scenery.shortcut(id=None,**kwargs)
+obj.shortcut(id=None,**kwargs)
 ```
 
 
 
 ## shop
 Base: [[ramen_object]]
-### add
+### shop.add
 
 ``` python
-shop.add(item)
+obj.add(item)
 ```
 
-### buy
+### shop.buy
 
 ``` python
-shop.buy(item)
+obj.buy(item)
 ```
 
-### cart
+### shop.cart
 
 ``` python
-shop.cart(item_id,check=False)
+obj.cart(item_id,check=False)
 ```
 
-### checkout
+### shop.checkout
 
 ``` python
-shop.checkout()
+obj.checkout()
 ```
 
-### in_rbc
+### shop.in_rbc
 
 ``` python
-shop.in_rbc(what)
+obj.in_rbc(what)
 ```
 
-### load
+### shop.load
 
 ``` python
-shop.load(default=False,**kwargs)
+obj.load(default=False,**kwargs)
 ```
 
-### rbc
+### shop.rbc
 
 ``` python
-shop.rbc(what,add=True)
+obj.rbc(what,add=True)
 ```
 
-### rbc_clear
+### shop.rbc_clear
 
 ``` python
-shop.rbc_clear()
+obj.rbc_clear()
 ```
 
-### sell
+### shop.sell
 
 ``` python
-shop.sell(item,price,cash=True)
+obj.sell(item,price,cash=True)
 ```
 
 
 
 ## uiobj
 Base: [[ramen_object]]
-### load
+### uiobj.load
 
 ``` python
-uiobj.load(id=None,**kwargs)
+obj.load(id=None,**kwargs)
 ```
 
 
