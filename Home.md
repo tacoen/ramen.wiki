@@ -9,37 +9,37 @@ ref: https://docs.python.org/2/library/datetime.html
 obj = WorldTime(gamedate=[2016, 1, 18, 9],tword=[u'midnight', u'dusk', u'morning', u'morning', u'noon', u'evening', u'evening', u'night'],sword=[u'dark', u'dark', u'sun1', u'sun2', u'sun2', u'sun3', u'dark', u'dark'],wword=[u'monday', u'tuesday', u'wednesday', u'thrusday', u'friday', u'saturday', u'sunday'])
 ```
 
-### [adv](#WorldTime-adv)
+### [adv](#worldtime-adv)
 
 ``` python
 obj.adv(a=1,block=False)
 ```
 
-### [adv_day](#WorldTime-adv_day)
+### [adv_day](#worldtime-adv_day)
 
 ``` python
 obj.adv_day(a=1,block=True)
 ```
 
-### [next_day](#WorldTime-next_day)
+### [next_day](#worldtime-next_day)
 
 ``` python
 obj.next_day(hour=6,block=True)
 ```
 
-### [seed](#WorldTime-seed)
+### [seed](#worldtime-seed)
 
 ``` python
 obj.seed(diff)
 ```
 
-### [starttime](#WorldTime-starttime)
+### [starttime](#worldtime-starttime)
 
 ``` python
 obj.starttime(gamedate)
 ```
 
-### [time_populate](#WorldTime-time_populate)
+### [time_populate](#worldtime-time_populate)
 
 ``` python
 obj.time_populate()
@@ -421,13 +421,13 @@ obj.buy(price)
 obj.coba(x,a=1,b=2,c=3)
 ```
 
-### [color_Brighten](#ramen_util-color_Brighten)
+### [color_Brighten](#ramen_util-color_brighten)
 
 ``` python
 obj.color_Brighten(hex_color,amount=0.2)
 ```
 
-### [color_Darken](#ramen_util-color_Darken)
+### [color_Darken](#ramen_util-color_darken)
 
 ``` python
 obj.color_Darken(hex_color,ammount=0.2)
