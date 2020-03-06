@@ -41,11 +41,6 @@ obj.starttime(gamedate)
 ```
 
 ### [time_populate](#worldtime-time_populate)
-
-``` python
-obj.time_populate()
-```
-
 It's called everytime, when [adv][#worldtime-adv], adv_day, or next_day called.
 
 populate the attribute, so we can use it in game.
@@ -67,4 +62,9 @@ populate the attribute, so we can use it in game.
 | cond | 'sword' + 'tword' list used mostly in renpy's conditionswitch | 
 | dayplay | the day of your game time | 
 | cycle | day of dayplay in 25 days, 2 cycle is 50 |
+
+``` python
+obj.time_populate()
+```
+
 [[index]]

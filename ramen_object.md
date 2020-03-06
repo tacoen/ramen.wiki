@@ -6,12 +6,12 @@ obj = ramen_object(id=None,**param)
 ```
 
 ### [files](#ramen_object-files)
+set object as files container
 
 ``` python
 obj.files(key=None,scope=None)
 ```
 
-set object as files container
 ### [get_dir](#ramen_object-get_dir)
 
 ``` python
@@ -31,12 +31,12 @@ obj.index_update(what=apps,**kwargs)
 ```
 
 ### [load](#ramen_object-load)
+chain for child-class
 
 ``` python
 obj.load(id=None,**kwargs)
 ```
 
-chain for child-class
 ### [makegallery](#ramen_object-makegallery)
 
 ``` python
@@ -62,12 +62,12 @@ obj.makestyle_hbar(key,val)
 ```
 
 ### [setdata](#ramen_object-setdata)
+set object as data container
 
 ``` python
 obj.setdata(key,**kwargs)
 ```
 
-set object as data container
 ### [setdefault](#ramen_object-setdefault)
 
 ``` python

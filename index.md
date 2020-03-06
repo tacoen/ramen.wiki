@@ -1,5 +1,5 @@
 # Ramen Syntax
-Generated inside renpy using ramendoc().
+Generated inside renpy using ramen dev-tools: ramendoc().
 
  * [[container]]
  * [[event]]

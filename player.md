@@ -31,10 +31,10 @@ obj.pay(where,ammount)
 ```
 
 ### [set_limit](#player-set_limit)
+see: ramu.limit()
 
 ``` python
 obj.set_limit(key,value=None)
 ```
 
-see: ramu.limit()
 [[index]]
