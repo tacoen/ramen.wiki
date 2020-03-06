@@ -54,4 +54,4 @@ obj.rbc_clear()
 obj.sell(item,price,cash=True)
 ```
 
-[[index]]
+[[Home]] | [[index]]

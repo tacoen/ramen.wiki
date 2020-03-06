@@ -29,4 +29,4 @@ obj.set_occur(**kwargs)
 obj.set_pass()
 ```
 
-[[index]]
+[[Home]] | [[index]]

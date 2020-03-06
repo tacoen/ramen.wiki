@@ -37,4 +37,4 @@ see: ramu.limit()
 obj.set_limit(key,value=None)
 ```
 
-[[index]]
+[[Home]] | [[index]]

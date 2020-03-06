@@ -185,4 +185,4 @@ obj.theme_image(where,what)
 obj.toggle(what,sfx=True)
 ```
 
-[[index]]
+[[Home]] | [[index]]

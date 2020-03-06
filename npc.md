@@ -96,4 +96,4 @@ obj.set_stat(**kwargs)
 obj.spriteanim(name=None,list=None,tick=0.25)
 ```
 
-[[index]]
+[[Home]] | [[index]]

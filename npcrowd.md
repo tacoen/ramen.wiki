@@ -18,4 +18,4 @@ obj.makenpc_image(who)
 obj.meet(who,label=None,d=None)
 ```
 
-[[index]]
+[[Home]] | [[index]]

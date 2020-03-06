@@ -36,4 +36,4 @@ obj.scene_call(what,id,f,d)
 obj.shortcut(id=None,**kwargs)
 ```
 
-[[index]]
+[[Home]] | [[index]]

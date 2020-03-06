@@ -18,4 +18,4 @@ obj.load(id=None,**kwargs)
 obj.pickup(appname=False)
 ```
 
-[[index]]
+[[Home]] | [[index]]

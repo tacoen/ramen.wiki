@@ -12,4 +12,4 @@ obj.icon()
 obj.load(id=None,**kwargs)
 ```
 
-[[index]]
+[[Home]] | [[index]]

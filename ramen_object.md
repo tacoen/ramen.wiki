@@ -80,4 +80,4 @@ obj.setdefault(key,default,param=True)
 obj.ui_set(noparam=False,**kwargs)
 ```
 
-[[index]]
+[[Home]] | [[index]]

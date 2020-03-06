@@ -30,4 +30,4 @@ obj.transfer(item_id,store=storage)
 obj.use(item_id,who=None)
 ```
 
-[[index]]
+[[Home]] | [[index]]

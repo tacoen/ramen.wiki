@@ -5,4 +5,4 @@
 obj.setdata(what,**kwargs)
 ```
 
-[[index]]
+[[Home]] | [[index]]

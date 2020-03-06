@@ -6,4 +6,4 @@ Base: [[ramen_object]]
 obj.load(id=None,**kwargs)
 ```
 
-[[index]]
+[[Home]] | [[index]]

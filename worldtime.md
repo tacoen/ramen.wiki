@@ -67,4 +67,4 @@ populate the attribute, so we can use it in game.
 obj.time_populate()
 ```
 
-[[index]]
+[[Home]] | [[index]]
