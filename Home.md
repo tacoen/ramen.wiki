@@ -1,6 +1,8 @@
 {:toc}
 ### [WorldTime](#worldtime)
-ref: https://docs.python.org/2/library/datetime.html
+Ramen use python datetime for it's game. It also support strftime(format) method, to create a string representing the time under the control of an explicit format string. 
+        
+        ref: https://docs.python.org/2/library/datetime.html
 
 ### init
 
@@ -44,6 +46,26 @@ obj.starttime(gamedate)
 obj.time_populate()
 ```
 
+It's called everytime, when [adv][#worldtime-adv], adv_day, or next_day called.
+
+populate the attribute, so we can use it in game.
+
+|python_weekday| strftime("%A") =  Friday |
+|python_month| strftime("%B") = March |
+|weekday| just like python_weekday, but lowercase |
+|daypart| int() of day part, base on  the length of `tword` list|
+|daytime| str() name of day part = Morning |
+|sun| int() of sun time, base on  the length of `sword` list |
+|suntime| str() name of sun time = sun1 |
+|greet| current greets of time, using the length of `greets` list |
+|diff| the diferents of current time and game-start time, for game progress |
+|diff_sec| diff in seconds |
+|date| strftime("%d %B %Y"), current date of game time |
+|clock| strftime("%H:%M"), current clock of game time |
+|hour| current hour of game time |
+|cond| 'sword' + 'tword' list used mostly in renpy's conditionswitch |
+|dayplay| the day of your game time |
+|cycle | day of dayplay in 25 days, 2 cycle is 50 |
 
 ### [container](#container)
 ### [setdata](#container-setdata)
@@ -307,12 +329,12 @@ obj.pay(where,ammount)
 ```
 
 ### [set_limit](#player-set_limit)
-see: ramu.limit()
 
 ``` python
 obj.set_limit(key,value=None)
 ```
 
+see: ramu.limit()
 
 ### [ramen_object](#ramen_object)
 ### init
@@ -322,12 +344,12 @@ obj = ramen_object(id=None,**param)
 ```
 
 ### [files](#ramen_object-files)
-set object as files container
 
 ``` python
 obj.files(key=None,scope=None)
 ```
 
+set object as files container
 ### [get_dir](#ramen_object-get_dir)
 
 ``` python
@@ -347,12 +369,12 @@ obj.index_update(what=apps,**kwargs)
 ```
 
 ### [load](#ramen_object-load)
-chain for child-class
 
 ``` python
 obj.load(id=None,**kwargs)
 ```
 
+chain for child-class
 ### [makegallery](#ramen_object-makegallery)
 
 ``` python
@@ -378,12 +400,12 @@ obj.makestyle_hbar(key,val)
 ```
 
 ### [setdata](#ramen_object-setdata)
-set object as data container
 
 ``` python
 obj.setdata(key,**kwargs)
 ```
 
+set object as data container
 ### [setdefault](#ramen_object-setdefault)
 
 ``` python
@@ -441,33 +463,33 @@ obj.cycle(current,list)
 ```
 
 ### [fn_ezy](#ramen_util-fn_ezy)
-Get renpy.loadable [file] base on last-seen [extension-list]
 
 ``` python
 obj.fn_ezy(file,ext=[u'.jpg', u'.png', u'.webp'])
 ```
 
+Get renpy.loadable [file] base on last-seen [extension-list]
 ### [fn_files](#ramen_util-fn_files)
-Collect files from [where], and [keyword].
 
 ``` python
 obj.fn_files(where,key=False)
 ```
 
+Collect files from [where], and [keyword].
 ### [fn_getdir](#ramen_util-fn_getdir)
-Get the directory of the scripts from renpy.get_filename_line
 
 ``` python
 obj.fn_getdir()
 ```
 
+Get the directory of the scripts from renpy.get_filename_line
 ### [fn_info](#ramen_util-fn_info)
-Get and extract the file information of the [file] as dict
 
 ``` python
 obj.fn_info(f)
 ```
 
+Get and extract the file information of the [file] as dict
 ### [get_profilepic](#ramen_util-get_profilepic)
 
 ``` python
@@ -505,12 +527,12 @@ obj.ltoggle(what)
 ```
 
 ### [nicenaming](#ramen_util-nicenaming)
-Turn 'nice_name some' to 'nicenamesome'.
 
 ``` python
 obj.nicenaming(str_strip,name)
 ```
 
+Turn 'nice_name some' to 'nicenamesome'.
 ### [notify](#ramen_util-notify)
 
 ``` python
@@ -548,12 +570,12 @@ obj.safecolor_for_bgr(hex_color,bgr_hc)
 ```
 
 ### [safeid](#ramen_util-safeid)
-Strip non-safecharacter for [id].
 
 ``` python
 obj.safeid(id)
 ```
 
+Strip non-safecharacter for [id].
 ### [screen_check](#ramen_util-screen_check)
 
 ``` python
