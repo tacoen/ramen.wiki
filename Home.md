@@ -87,24 +87,12 @@ inventory.add(item)
 inventory.drop(item_id)
 ```
 
-### files
-### get_dir
-### index
-### index_update
-### load
-### makegallery
-### makestyle
-### makestyle_area
-### makestyle_hbar
-### setdata
-### setdefault
 ### transfer
 
 ``` python
 inventory.transfer(item_id,store=storage)
 ```
 
-### ui_set
 ### use
 
 ``` python
@@ -114,29 +102,18 @@ inventory.use(item_id,who=None)
 
 ## item
 Base: [[ramen_object]]
-### files
-### get_dir
 ### icon
 
 ``` python
 item.icon()
 ```
 
-### index
-### index_update
 ### load
 
 ``` python
 item.load(id=None,**kwargs)
 ```
 
-### makegallery
-### makestyle
-### makestyle_area
-### makestyle_hbar
-### setdata
-### setdefault
-### ui_set
 
 ## npc
 Base: [[ramen_object]]
@@ -170,32 +147,24 @@ npc.dialing()
 npc.extend()
 ```
 
-### files
 ### gain
 
 ``` python
 npc.gain(what=None,value=1)
 ```
 
-### get_dir
 ### get_stat
 
 ``` python
 npc.get_stat()
 ```
 
-### index
-### index_update
 ### load
 
 ``` python
 npc.load(id=None,**kwargs)
 ```
 
-### makegallery
-### makestyle
-### makestyle_area
-### makestyle_hbar
 ### onphone
 
 ``` python
@@ -238,79 +207,54 @@ npc.set_phonenum(fourdig=None)
 npc.set_stat(**kwargs)
 ```
 
-### setdata
-### setdefault
 ### spriteanim
 
 ``` python
 npc.spriteanim(name=None,list=None,tick=0.25)
 ```
 
-### ui_set
 
 ## npcrowd
 Base: [[ramen_object]]
-### files
-### get_dir
-### index
-### index_update
 ### load
 
 ``` python
 npcrowd.load(id=None,**kwargs)
 ```
 
-### makegallery
 ### makenpc_image
 
 ``` python
 npcrowd.makenpc_image(who)
 ```
 
-### makestyle
-### makestyle_area
-### makestyle_hbar
 ### meet
 
 ``` python
 npcrowd.meet(who,label=None,d=None)
 ```
 
-### setdata
-### setdefault
-### ui_set
 
 ## phone
 Base: [[ramen_object]]
-### files
-### get_dir
 ### hide
 
 ``` python
 phone.hide()
 ```
 
-### index
-### index_update
 ### load
 
 ``` python
 phone.load(id=None,**kwargs)
 ```
 
-### makegallery
-### makestyle
-### makestyle_area
-### makestyle_hbar
 ### pickup
 
 ``` python
 phone.pickup(appname=False)
 ```
 
-### setdata
-### setdefault
-### ui_set
 
 ## player
 Base: [[ramen_object]]
@@ -320,26 +264,18 @@ Base: [[ramen_object]]
 player.banking(ammount=0,where=bank,to=cash)
 ```
 
-### files
 ### gain
 
 ``` python
 player.gain(what,value=1)
 ```
 
-### get_dir
-### index
-### index_update
 ### load
 
 ``` python
 player.load(id=None,**kwargs)
 ```
 
-### makegallery
-### makestyle
-### makestyle_area
-### makestyle_hbar
 ### newname
 
 ``` python
@@ -359,9 +295,6 @@ see: ramu.limit()
 player.set_limit(key,value=None)
 ```
 
-### setdata
-### setdefault
-### ui_set
 
 ## ramen_object
 ### files
@@ -630,26 +563,18 @@ ramen_util.toggle(what,sfx=True)
 
 ## scenery
 Base: [[ramen_object]]
-### files
-### get_dir
 ### imagemaping
 
 ``` python
 scenery.imagemaping(floor,bgr=None)
 ```
 
-### index
-### index_update
 ### load
 
 ``` python
 scenery.load(id=None,**kwargs)
 ```
 
-### makegallery
-### makestyle
-### makestyle_area
-### makestyle_hbar
 ### mazing
 
 ``` python
@@ -668,15 +593,12 @@ scenery.random_image(prefix,scope=None)
 scenery.scene_call(what,id,f,d)
 ```
 
-### setdata
-### setdefault
 ### shortcut
 
 ``` python
 scenery.shortcut(id=None,**kwargs)
 ```
 
-### ui_set
 
 ## shop
 Base: [[ramen_object]]
@@ -704,26 +626,18 @@ shop.cart(item_id,check=False)
 shop.checkout()
 ```
 
-### files
-### get_dir
 ### in_rbc
 
 ``` python
 shop.in_rbc(what)
 ```
 
-### index
-### index_update
 ### load
 
 ``` python
 shop.load(default=False,**kwargs)
 ```
 
-### makegallery
-### makestyle
-### makestyle_area
-### makestyle_hbar
 ### rbc
 
 ``` python
@@ -742,27 +656,13 @@ shop.rbc_clear()
 shop.sell(item,price,cash=True)
 ```
 
-### setdata
-### setdefault
-### ui_set
 
 ## uiobj
 Base: [[ramen_object]]
-### files
-### get_dir
-### index
-### index_update
 ### load
 
 ``` python
 uiobj.load(id=None,**kwargs)
 ```
 
-### makegallery
-### makestyle
-### makestyle_area
-### makestyle_hbar
-### setdata
-### setdefault
-### ui_set
 
