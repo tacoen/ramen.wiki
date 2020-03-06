@@ -2,8 +2,6 @@
 
 Ramen use python datetime for it's game. It also support strftime(format) method, to create a string representing the time under the control of an explicit format string. 
         
-        see: https://docs.python.org/2/library/datetime.html
-        
         ```python
         wo = WorldTime(
             [2050, 1, 1, 8],
@@ -14,6 +12,8 @@ Ramen use python datetime for it's game. It also support strftime(format) method
         
         Create a WorldTime object `wo`, Set the time to 8:00 at 1 January 2050.
         also see [[scenery]] for conditionswitch using: 'midnight', 'dusk', 'morning', 'noon', 'evening', 'night' and 'dark', 'east', 'mid', 'west', 'dark'(sun time/sun position)
+
+        see: https://docs.python.org/2/library/datetime.html
 
 ### init
 
