@@ -49,9 +49,8 @@ obj.time_populate()
 It's called everytime, when [adv][#worldtime-adv], adv_day, or next_day called.
 
 populate the attribute, so we can use it in game.
-
-| attr | desc |
-| --- | --- |
+| object attr | desc |
+| :--- | :--- |
 | python_weekday | strftime("%A") =  Friday | 
 | python_month | strftime("%B") = March | 
 | weekday | just like python_weekday, but lowercase | 
