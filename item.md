@@ -3,7 +3,7 @@ Base: [[ramen_object]]
 ### [icon](#item-icon)
 
 
-*Default parameters:*
+*Syntax and default parameters:*
 
 ``` python
 obj.icon()
@@ -12,7 +12,7 @@ obj.icon()
 ### [load](#item-load)
 
 
-*Default parameters:*
+*Syntax and default parameters:*
 
 ``` python
 obj.load(id=None,**kwargs)

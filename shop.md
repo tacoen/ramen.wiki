@@ -3,7 +3,7 @@ Base: [[ramen_object]]
 ### [add](#shop-add)
 
 
-*Default parameters:*
+*Syntax and default parameters:*
 
 ``` python
 obj.add(item)
@@ -12,7 +12,7 @@ obj.add(item)
 ### [buy](#shop-buy)
 
 
-*Default parameters:*
+*Syntax and default parameters:*
 
 ``` python
 obj.buy(item)
@@ -21,7 +21,7 @@ obj.buy(item)
 ### [cart](#shop-cart)
 
 
-*Default parameters:*
+*Syntax and default parameters:*
 
 ``` python
 obj.cart(item_id,check=False)
@@ -30,7 +30,7 @@ obj.cart(item_id,check=False)
 ### [checkout](#shop-checkout)
 
 
-*Default parameters:*
+*Syntax and default parameters:*
 
 ``` python
 obj.checkout()
@@ -39,7 +39,7 @@ obj.checkout()
 ### [in_rbc](#shop-in_rbc)
 
 
-*Default parameters:*
+*Syntax and default parameters:*
 
 ``` python
 obj.in_rbc(what)
@@ -48,7 +48,7 @@ obj.in_rbc(what)
 ### [load](#shop-load)
 
 
-*Default parameters:*
+*Syntax and default parameters:*
 
 ``` python
 obj.load(default=False,**kwargs)
@@ -57,7 +57,7 @@ obj.load(default=False,**kwargs)
 ### [rbc](#shop-rbc)
 
 
-*Default parameters:*
+*Syntax and default parameters:*
 
 ``` python
 obj.rbc(what,add=True)
@@ -66,7 +66,7 @@ obj.rbc(what,add=True)
 ### [rbc_clear](#shop-rbc_clear)
 
 
-*Default parameters:*
+*Syntax and default parameters:*
 
 ``` python
 obj.rbc_clear()
@@ -75,7 +75,7 @@ obj.rbc_clear()
 ### [sell](#shop-sell)
 
 
-*Default parameters:*
+*Syntax and default parameters:*
 
 ``` python
 obj.sell(item,price,cash=True)

@@ -2,7 +2,7 @@
 ### [setdata](#container-setdata)
 
 
-*Default parameters:*
+*Syntax and default parameters:*
 
 ``` python
 obj.setdata(what,**kwargs)

@@ -3,7 +3,7 @@ Base: [[ramen_object]]
 ### [load](#npcrowd-load)
 
 
-*Default parameters:*
+*Syntax and default parameters:*
 
 ``` python
 obj.load(id=None,**kwargs)
@@ -12,7 +12,7 @@ obj.load(id=None,**kwargs)
 ### [makenpc_image](#npcrowd-makenpc_image)
 
 
-*Default parameters:*
+*Syntax and default parameters:*
 
 ``` python
 obj.makenpc_image(who)
@@ -21,7 +21,7 @@ obj.makenpc_image(who)
 ### [meet](#npcrowd-meet)
 
 
-*Default parameters:*
+*Syntax and default parameters:*
 
 ``` python
 obj.meet(who,label=None,d=None)

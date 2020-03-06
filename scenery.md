@@ -3,7 +3,7 @@ Base: [[ramen_object]]
 ### [imagemaping](#scenery-imagemaping)
 
 
-*Default parameters:*
+*Syntax and default parameters:*
 
 ``` python
 obj.imagemaping(floor,bgr=None)
@@ -12,7 +12,7 @@ obj.imagemaping(floor,bgr=None)
 ### [load](#scenery-load)
 
 
-*Default parameters:*
+*Syntax and default parameters:*
 
 ``` python
 obj.load(id=None,**kwargs)
@@ -21,7 +21,7 @@ obj.load(id=None,**kwargs)
 ### [mazing](#scenery-mazing)
 
 
-*Default parameters:*
+*Syntax and default parameters:*
 
 ``` python
 obj.mazing(**kwargs)
@@ -30,7 +30,7 @@ obj.mazing(**kwargs)
 ### [random_image](#scenery-random_image)
 
 
-*Default parameters:*
+*Syntax and default parameters:*
 
 ``` python
 obj.random_image(prefix,scope=None)
@@ -39,7 +39,7 @@ obj.random_image(prefix,scope=None)
 ### [scene_call](#scenery-scene_call)
 
 
-*Default parameters:*
+*Syntax and default parameters:*
 
 ``` python
 obj.scene_call(what,id,f,d)
@@ -48,7 +48,7 @@ obj.scene_call(what,id,f,d)
 ### [shortcut](#scenery-shortcut)
 
 
-*Default parameters:*
+*Syntax and default parameters:*
 
 ``` python
 obj.shortcut(id=None,**kwargs)

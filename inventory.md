@@ -3,7 +3,7 @@ Base: [[ramen_object]]
 ### init
 
 
-*Default parameters:*
+*Syntax and default parameters:*
 
 ``` python
 obj = inventory(store,max=24)
@@ -12,7 +12,7 @@ obj = inventory(store,max=24)
 ### [add](#inventory-add)
 
 
-*Default parameters:*
+*Syntax and default parameters:*
 
 ``` python
 obj.add(item)
@@ -21,7 +21,7 @@ obj.add(item)
 ### [drop](#inventory-drop)
 
 
-*Default parameters:*
+*Syntax and default parameters:*
 
 ``` python
 obj.drop(item_id)
@@ -30,7 +30,7 @@ obj.drop(item_id)
 ### [transfer](#inventory-transfer)
 
 
-*Default parameters:*
+*Syntax and default parameters:*
 
 ``` python
 obj.transfer(item_id,store=storage)
@@ -39,7 +39,7 @@ obj.transfer(item_id,store=storage)
 ### [use](#inventory-use)
 
 
-*Default parameters:*
+*Syntax and default parameters:*
 
 ``` python
 obj.use(item_id,who=None)

@@ -2,7 +2,7 @@
 ### init
 
 
-*Default parameters:*
+*Syntax and default parameters:*
 
 ``` python
 obj = event(id,label,**kwargs)
@@ -11,7 +11,7 @@ obj = event(id,label,**kwargs)
 ### [is_pass](#event-is_pass)
 
 
-*Default parameters:*
+*Syntax and default parameters:*
 
 ``` python
 obj.is_pass()
@@ -20,7 +20,7 @@ obj.is_pass()
 ### [occur](#event-occur)
 
 
-*Default parameters:*
+*Syntax and default parameters:*
 
 ``` python
 obj.occur()
@@ -29,7 +29,7 @@ obj.occur()
 ### [set_occur](#event-set_occur)
 
 
-*Default parameters:*
+*Syntax and default parameters:*
 
 ``` python
 obj.set_occur(**kwargs)
@@ -38,7 +38,7 @@ obj.set_occur(**kwargs)
 ### [set_pass](#event-set_pass)
 
 
-*Default parameters:*
+*Syntax and default parameters:*
 
 ``` python
 obj.set_pass()

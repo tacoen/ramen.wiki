@@ -3,7 +3,7 @@ Base: [[ramen_object]]
 ### [hide](#phone-hide)
 
 
-*Default parameters:*
+*Syntax and default parameters:*
 
 ``` python
 obj.hide()
@@ -12,7 +12,7 @@ obj.hide()
 ### [load](#phone-load)
 
 
-*Default parameters:*
+*Syntax and default parameters:*
 
 ``` python
 obj.load(id=None,**kwargs)
@@ -21,7 +21,7 @@ obj.load(id=None,**kwargs)
 ### [pickup](#phone-pickup)
 
 
-*Default parameters:*
+*Syntax and default parameters:*
 
 ``` python
 obj.pickup(appname=False)

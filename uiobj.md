@@ -3,7 +3,7 @@ Base: [[ramen_object]]
 ### [load](#uiobj-load)
 
 
-*Default parameters:*
+*Syntax and default parameters:*
 
 ``` python
 obj.load(id=None,**kwargs)

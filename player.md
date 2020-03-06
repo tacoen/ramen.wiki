@@ -3,7 +3,7 @@ Base: [[ramen_object]]
 ### [banking](#player-banking)
 
 
-*Default parameters:*
+*Syntax and default parameters:*
 
 ``` python
 obj.banking(ammount=0,where=bank,to=cash)
@@ -12,7 +12,7 @@ obj.banking(ammount=0,where=bank,to=cash)
 ### [gain](#player-gain)
 
 
-*Default parameters:*
+*Syntax and default parameters:*
 
 ``` python
 obj.gain(what,value=1)
@@ -21,7 +21,7 @@ obj.gain(what,value=1)
 ### [load](#player-load)
 
 
-*Default parameters:*
+*Syntax and default parameters:*
 
 ``` python
 obj.load(id=None,**kwargs)
@@ -30,7 +30,7 @@ obj.load(id=None,**kwargs)
 ### [newname](#player-newname)
 
 
-*Default parameters:*
+*Syntax and default parameters:*
 
 ``` python
 obj.newname(name,lastname)
@@ -39,7 +39,7 @@ obj.newname(name,lastname)
 ### [pay](#player-pay)
 
 
-*Default parameters:*
+*Syntax and default parameters:*
 
 ``` python
 obj.pay(where,ammount)
@@ -49,7 +49,7 @@ obj.pay(where,ammount)
 see: ramu.limit()
 
 
-*Default parameters:*
+*Syntax and default parameters:*
 
 ``` python
 obj.set_limit(key,value=None)
