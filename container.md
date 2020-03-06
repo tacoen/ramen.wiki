@@ -1,6 +1,8 @@
 # container
 ### [setdata](#container-setdata)
-*Parameters and their default:*
+
+
+*Default parameters:*
 
 ``` python
 obj.setdata(what,**kwargs)

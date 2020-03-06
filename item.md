@@ -1,14 +1,18 @@
 # item
 Base: [[ramen_object]]
 ### [icon](#item-icon)
-*Parameters and their default:*
+
+
+*Default parameters:*
 
 ``` python
 obj.icon()
 ```
 
 ### [load](#item-load)
-*Parameters and their default:*
+
+
+*Default parameters:*
 
 ``` python
 obj.load(id=None,**kwargs)

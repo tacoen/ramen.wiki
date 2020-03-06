@@ -1,7 +1,9 @@
 # uiobj
 Base: [[ramen_object]]
 ### [load](#uiobj-load)
-*Parameters and their default:*
+
+
+*Default parameters:*
 
 ``` python
 obj.load(id=None,**kwargs)

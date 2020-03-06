@@ -5,7 +5,7 @@ Ramen use python datetime for it's game. It also support strftime(format) method
 ``` python
 wo = WorldTime(
     [2050, 1, 1, 8],
-    ['Midnight', 'Dusk', 'Morning', 'Noon', 'Evening', 'Night'],
+    ['midnight', 'dusk', 'morning', 'noon', 'evening', 'night'],
     ['dark', 'east', 'mid', 'west', 'dark']
 )        
 ```
@@ -19,7 +19,9 @@ See: [[scenery]]
 Ref: https://docs.python.org/2/library/datetime.html
 
 ### init
-*Parameters and their default:*
+
+
+*Default parameters:*
 
 ``` python
 obj = WorldTime(gamedate=[2016, 1, 18, 9],tword=[u'midnight', u'dusk', u'morning', u'morning', u'noon', u'evening', u'evening', u'night'],sword=[u'dark', u'dark', u'sun1', u'sun2', u'sun2', u'sun3', u'dark', u'dark'],wword=[u'monday', u'tuesday', u'wednesday', u'thrusday', u'friday', u'saturday', u'sunday'])
@@ -27,7 +29,9 @@ obj = WorldTime(gamedate=[2016, 1, 18, 9],tword=[u'midnight', u'dusk', u'morning
 
 ### [adv](#worldtime-adv)
 advance `a` hour(s), for half hours: `obj.adv(0.5)`. For 15 minuets: `obj.adv(0.25)`. To reverse the time, `obj.adv(-1)` also can be used, but beware.
-*Parameters and their default:*
+
+
+*Default parameters:*
 
 ``` python
 obj.adv(a=1,block=False)
@@ -35,7 +39,9 @@ obj.adv(a=1,block=False)
 
 ### [adv_day](#worldtime-adv_day)
 advance `a` day(s), equal `obj.adv(a x 24)`
-*Parameters and their default:*
+
+
+*Default parameters:*
 
 ``` python
 obj.adv_day(a=1,block=True)
@@ -43,7 +49,9 @@ obj.adv_day(a=1,block=True)
 
 ### [next_day](#worldtime-next_day)
 advance to `hour` at next day. let python do the math.
-*Parameters and their default:*
+
+
+*Default parameters:*
 
 ``` python
 obj.next_day(hour=6,block=True)
@@ -51,14 +59,18 @@ obj.next_day(hour=6,block=True)
 
 ### [seed](#worldtime-seed)
 get time seed, aka. time sync. mostly when restore/load saved game
-*Parameters and their default:*
+
+
+*Default parameters:*
 
 ``` python
 obj.seed(diff)
 ```
 
 ### [starttime](#worldtime-starttime)
-*Parameters and their default:*
+
+
+*Default parameters:*
 
 ``` python
 obj.starttime(gamedate)
@@ -88,7 +100,9 @@ populate the attribute, so we can use it in game.
 | cond | 'sword' + 'tword' list used mostly in renpy's conditionswitch | 
 | dayplay | the day of your game time | 
 | cycle | day of dayplay in 25 days, 2 cycle is 50 |
-*Parameters and their default:*
+
+
+*Default parameters:*
 
 ``` python
 obj.time_populate()

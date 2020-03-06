@@ -1,35 +1,45 @@
 # inventory
 Base: [[ramen_object]]
 ### init
-*Parameters and their default:*
+
+
+*Default parameters:*
 
 ``` python
 obj = inventory(store,max=24)
 ```
 
 ### [add](#inventory-add)
-*Parameters and their default:*
+
+
+*Default parameters:*
 
 ``` python
 obj.add(item)
 ```
 
 ### [drop](#inventory-drop)
-*Parameters and their default:*
+
+
+*Default parameters:*
 
 ``` python
 obj.drop(item_id)
 ```
 
 ### [transfer](#inventory-transfer)
-*Parameters and their default:*
+
+
+*Default parameters:*
 
 ``` python
 obj.transfer(item_id,store=storage)
 ```
 
 ### [use](#inventory-use)
-*Parameters and their default:*
+
+
+*Default parameters:*
 
 ``` python
 obj.use(item_id,who=None)
