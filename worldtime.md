@@ -77,7 +77,7 @@ obj.starttime(gamedate)
 ```
 
 ### [time_populate](#worldtime-time_populate)
-It's called everytime, when [adv][#worldtime-adv], adv_day, or next_day called.
+It's called everytime, when [[#worldtime-adv]], adv_day, or next_day called.
 
 populate the attribute, so we can use it in game.
 
