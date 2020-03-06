@@ -2,6 +2,7 @@
 ### [WorldTime](#worldtime)
 ref: https://docs.python.org/2/library/datetime.html
 
+### init
 
 ``` python
 obj = WorldTime(gamedate=[2016, 1, 18, 9],tword=[u'midnight', u'dusk', u'morning', u'morning', u'noon', u'evening', u'evening', u'night'],sword=[u'dark', u'dark', u'sun1', u'sun2', u'sun2', u'sun3', u'dark', u'dark'],wword=[u'monday', u'tuesday', u'wednesday', u'thrusday', u'friday', u'saturday', u'sunday'])
@@ -53,6 +54,7 @@ obj.setdata(what,**kwargs)
 
 
 ### [event](#event)
+### init
 
 ``` python
 obj = event(id,label,**kwargs)
@@ -85,6 +87,7 @@ obj.set_pass()
 
 ### [inventory](#inventory)
 Base: [[ramen_object]]
+### init
 
 ``` python
 obj = inventory(store,max=24)
@@ -312,6 +315,7 @@ obj.set_limit(key,value=None)
 
 
 ### [ramen_object](#ramen_object)
+### init
 
 ``` python
 obj = ramen_object(id=None,**param)
