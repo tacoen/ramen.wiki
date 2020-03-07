@@ -3,6 +3,20 @@
 # scenery
 Base: [[ramen_object]]
 ### [imagemaping](#scenery-imagemaping)
+Create and return imagemap for `scene_mapping` (screen) from `obj.map`
+
+Ref: https://www.renpy.org/doc/html/screens.html#imagemap-statements
+
+The action will be called in using this order 
+
+  - True if label `obj_floor_hscode` exist
+  - True if label `obj_hscode` exist
+  - True if label `hscode` exist
+  - True if label `obj_floor_keyfunc` exist
+  - True if label `obj_keyfunc` exist
+  - True if label `keyfunc` exist
+  - True if label `ramen_scene_keyfunc` exist
+  - False
 
 
 *Syntax and default parameters:*
@@ -21,6 +35,31 @@ obj.load(id=None,**kwargs)
 ```
 
 ### [mazing](#scenery-mazing)
+Maze setup for scenery imagemap
+
+| Keyword | Mark |
+| ---- | ---- |
+| floor | list of imgname for floor scene |
+| hs | `ways`: [ (x,y) , keyfunc, hscode, img ] |
+| add | `ways`: [ (x,y) , keyfunc, hscode, img ] |
+
+``` python:
+
+obj.mazing(
+    floor= [ 'f0','f1' ],
+    hs = {            
+        way : [ (x,y) , keyfunc, hscode, img ],
+        ...
+    }
+```
+
+| (x,y) | top,left pixel position for the hotspot image | hscode | img |
+| ---- | ---- | 
+| key/func | map, goto or yours own custom functions |
+| hscode | imgname for hotspot |
+| img | if imgname is not hscode |
+
+mazing will create `obj.map`
 
 
 *Syntax and default parameters:*
@@ -39,6 +78,7 @@ obj.random_image(prefix,scope=None)
 ```
 
 ### [scene_call](#scenery-scene_call)
+See: [[#scenery_imagemaping]]
 
 
 *Syntax and default parameters:*
