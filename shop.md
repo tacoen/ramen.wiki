@@ -3,6 +3,8 @@
 [[Home]] | [[Syntax Index|index]]
 
 Base: [[ramen_object]]
+
+
 ### add
 
 
@@ -11,6 +13,8 @@ Base: [[ramen_object]]
 ``` python
 obj.add(item)
 ```
+
+
 
 ### buy
 
@@ -21,6 +25,8 @@ obj.add(item)
 obj.buy(item)
 ```
 
+
+
 ### cart
 
 
@@ -29,6 +35,8 @@ obj.buy(item)
 ``` python
 obj.cart(item_id,check=False)
 ```
+
+
 
 ### checkout
 
@@ -39,6 +47,8 @@ obj.cart(item_id,check=False)
 obj.checkout()
 ```
 
+
+
 ### in_rbc
 
 
@@ -47,6 +57,8 @@ obj.checkout()
 ``` python
 obj.in_rbc(what)
 ```
+
+
 
 ### load
 
@@ -57,6 +69,8 @@ obj.in_rbc(what)
 obj.load(default=False,**kwargs)
 ```
 
+
+
 ### rbc
 
 
@@ -66,6 +80,8 @@ obj.load(default=False,**kwargs)
 obj.rbc(what,add=True)
 ```
 
+
+
 ### rbc_clear
 
 
@@ -74,6 +90,8 @@ obj.rbc(what,add=True)
 ``` python
 obj.rbc_clear()
 ```
+
+
 
 ### sell
 

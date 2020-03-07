@@ -12,6 +12,8 @@ Base: [[ramen_object]]
 obj = inventory(store,max=24)
 ```
 
+
+
 ### add
 
 
@@ -20,6 +22,8 @@ obj = inventory(store,max=24)
 ``` python
 obj.add(item)
 ```
+
+
 
 ### drop
 
@@ -30,6 +34,8 @@ obj.add(item)
 obj.drop(item_id)
 ```
 
+
+
 ### transfer
 
 
@@ -38,6 +44,8 @@ obj.drop(item_id)
 ``` python
 obj.transfer(item_id,store=storage)
 ```
+
+
 
 ### use
 

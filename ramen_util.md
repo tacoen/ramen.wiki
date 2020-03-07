@@ -2,6 +2,8 @@
 
 [[Home]] | [[Syntax Index|index]]
 
+
+
 ### buy
 
 
@@ -10,6 +12,8 @@
 ``` python
 obj.buy(price)
 ```
+
+
 
 ### coba
 
@@ -20,6 +24,8 @@ obj.buy(price)
 obj.coba(x,a=1,b=2,c=3)
 ```
 
+
+
 ### color_Brighten
 
 
@@ -28,6 +34,8 @@ obj.coba(x,a=1,b=2,c=3)
 ``` python
 obj.color_Brighten(hex_color,amount=0.2)
 ```
+
+
 
 ### color_Darken
 
@@ -38,6 +46,8 @@ obj.color_Brighten(hex_color,amount=0.2)
 obj.color_Darken(hex_color,ammount=0.2)
 ```
 
+
+
 ### color_random
 
 
@@ -46,6 +56,8 @@ obj.color_Darken(hex_color,ammount=0.2)
 ``` python
 obj.color_random(lo=0,hi=255)
 ```
+
+
 
 ### create_items
 
@@ -56,6 +68,8 @@ obj.color_random(lo=0,hi=255)
 obj.create_items(inventory,where,prefix,**kwargs)
 ```
 
+
+
 ### cycle
 
 
@@ -64,6 +78,8 @@ obj.create_items(inventory,where,prefix,**kwargs)
 ``` python
 obj.cycle(current,list)
 ```
+
+
 
 ### fn_ezy
 
@@ -75,6 +91,8 @@ obj.fn_ezy(file,ext=[u'.jpg', u'.png', u'.webp'])
 ```
 
 Get renpy.loadable [file] base on last-seen [extension-list]
+
+
 ### fn_files
 
 
@@ -85,6 +103,8 @@ obj.fn_files(where,key=False)
 ```
 
 Collect files from [where], and [keyword].
+
+
 ### fn_getdir
 
 
@@ -95,6 +115,8 @@ obj.fn_getdir()
 ```
 
 Get the directory of the scripts from renpy.get_filename_line
+
+
 ### fn_info
 
 
@@ -105,6 +127,8 @@ obj.fn_info(f)
 ```
 
 Get and extract the file information of the [file] as dict
+
+
 ### get_profilepic
 
 
@@ -113,6 +137,8 @@ Get and extract the file information of the [file] as dict
 ``` python
 obj.get_profilepic(whoid,size=(48, 48))
 ```
+
+
 
 ### get_sceneimg
 
@@ -123,6 +149,8 @@ obj.get_profilepic(whoid,size=(48, 48))
 obj.get_sceneimg(condition=None,bgr=None)
 ```
 
+
+
 ### json_file
 
 
@@ -131,6 +159,8 @@ obj.get_sceneimg(condition=None,bgr=None)
 ``` python
 obj.json_file(file)
 ```
+
+
 
 ### json_write
 
@@ -141,6 +171,8 @@ obj.json_file(file)
 obj.json_write(file,data)
 ```
 
+
+
 ### limit
 
 
@@ -150,6 +182,8 @@ obj.json_write(file,data)
 obj.limit(what,ov,value=1)
 ```
 
+
+
 ### ltoggle
 
 
@@ -158,6 +192,8 @@ obj.limit(what,ov,value=1)
 ``` python
 obj.ltoggle(what)
 ```
+
+
 
 ### nicenaming
 
@@ -169,6 +205,8 @@ obj.nicenaming(str_strip,name)
 ```
 
 Turn 'nice_name some' to 'nicenamesome'.
+
+
 ### notify
 
 
@@ -177,6 +215,8 @@ Turn 'nice_name some' to 'nicenamesome'.
 ``` python
 obj.notify(msg,icoram=None)
 ```
+
+
 
 ### random_color
 
@@ -187,6 +227,8 @@ obj.notify(msg,icoram=None)
 obj.random_color(lo=0,hi=255)
 ```
 
+
+
 ### random_int
 
 
@@ -195,6 +237,8 @@ obj.random_color(lo=0,hi=255)
 ``` python
 obj.random_int(min=0,max=1,array=False)
 ```
+
+
 
 ### random_of
 
@@ -205,6 +249,8 @@ obj.random_int(min=0,max=1,array=False)
 obj.random_of(array)
 ```
 
+
+
 ### random_shuffle
 
 
@@ -214,6 +260,8 @@ obj.random_of(array)
 obj.random_shuffle(array)
 ```
 
+
+
 ### safecolor_for_bgr
 
 
@@ -222,6 +270,8 @@ obj.random_shuffle(array)
 ``` python
 obj.safecolor_for_bgr(hex_color,bgr_hc)
 ```
+
+
 
 ### safeid
 
@@ -233,6 +283,8 @@ obj.safeid(id)
 ```
 
 Strip non-safecharacter for [id].
+
+
 ### screen_check
 
 
@@ -241,6 +293,8 @@ Strip non-safecharacter for [id].
 ``` python
 obj.screen_check(name)
 ```
+
+
 
 ### screen_hideby
 
@@ -251,6 +305,8 @@ obj.screen_check(name)
 obj.screen_hideby(prefix)
 ```
 
+
+
 ### sfx
 
 
@@ -260,6 +316,8 @@ obj.screen_hideby(prefix)
 obj.sfx(where,what,play=True,loop=False)
 ```
 
+
+
 ### theme_image
 
 
@@ -268,6 +326,8 @@ obj.sfx(where,what,play=True,loop=False)
 ``` python
 obj.theme_image(where,what)
 ```
+
+
 
 ### toggle
 

@@ -3,6 +3,8 @@
 [[Home]] | [[Syntax Index|index]]
 
 Base: [[ramen_object]]
+
+
 ### banking
 
 
@@ -11,6 +13,8 @@ Base: [[ramen_object]]
 ``` python
 obj.banking(ammount=0,where=bank,to=cash)
 ```
+
+
 
 ### gain
 
@@ -21,6 +25,8 @@ obj.banking(ammount=0,where=bank,to=cash)
 obj.gain(what,value=1)
 ```
 
+
+
 ### load
 
 
@@ -29,6 +35,8 @@ obj.gain(what,value=1)
 ``` python
 obj.load(id=None,**kwargs)
 ```
+
+
 
 ### newname
 
@@ -39,6 +47,8 @@ obj.load(id=None,**kwargs)
 obj.newname(name,lastname)
 ```
 
+
+
 ### pay
 
 
@@ -47,6 +57,8 @@ obj.newname(name,lastname)
 ``` python
 obj.pay(where,ammount)
 ```
+
+
 
 ### set_limit
 

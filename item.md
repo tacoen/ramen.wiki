@@ -3,6 +3,8 @@
 [[Home]] | [[Syntax Index|index]]
 
 Base: [[ramen_object]]
+
+
 ### icon
 
 
@@ -11,6 +13,8 @@ Base: [[ramen_object]]
 ``` python
 obj.icon()
 ```
+
+
 
 ### load
 

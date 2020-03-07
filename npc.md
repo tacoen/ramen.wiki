@@ -42,6 +42,8 @@ mia 'Shall we dance?'
 show mia dance
 ```
 
+
+
 ### chat_usingjson
 
 
@@ -51,6 +53,8 @@ show mia dance
 obj.chat_usingjson(key=None,use_pose=True,file=None,pose=None)
 ```
 
+
+
 ### create_sideimage
 
 
@@ -59,6 +63,8 @@ obj.chat_usingjson(key=None,use_pose=True,file=None,pose=None)
 ``` python
 obj.create_sideimage(img,temp_img,tag)
 ```
+
+
 
 ### define_byfile
 
@@ -70,6 +76,8 @@ obj.define_byfile(main=None)
 ```
 
 Called by init or load.
+
+
 ### dialing
 
 
@@ -78,6 +86,8 @@ Called by init or load.
 ``` python
 obj.dialing()
 ```
+
+
 
 ### extend
 
@@ -89,6 +99,8 @@ obj.extend()
 ```
 
 Extend the character object.
+
+
 ### gain
 
 
@@ -99,6 +111,8 @@ obj.gain(what=None,value=1)
 ```
 
 Set the character stats within its limits
+
+
 ### get_stat
 
 
@@ -109,6 +123,8 @@ obj.get_stat()
 ```
 
 All characters store their stat inside `player`(mc). if its not defined, it will be loaded from `defaults`
+
+
 ### load
 
 
@@ -143,6 +159,8 @@ in label:
 show joan hi
 joan "Hi, everyone! My name is [joan.name]."
 ```
+
+
 ### onphone
 
 
@@ -151,6 +169,8 @@ joan "Hi, everyone! My name is [joan.name]."
 ``` python
 obj.onphone(state=False)
 ```
+
+
 
 ### phonein
 
@@ -161,6 +181,8 @@ obj.onphone(state=False)
 obj.phonein(what=label,jl=None,jsonkey=None)
 ```
 
+
+
 ### phoneout
 
 
@@ -169,6 +191,8 @@ obj.phonein(what=label,jl=None,jsonkey=None)
 ``` python
 obj.phoneout(what=None,jl=None,jsonkey=None)
 ```
+
+
 
 ### play_audio
 
@@ -179,6 +203,8 @@ obj.phoneout(what=None,jl=None,jsonkey=None)
 obj.play_audio(name=None)
 ```
 
+
+
 ### play_video
 
 
@@ -188,6 +214,8 @@ obj.play_audio(name=None)
 obj.play_video(name=None,loops=-1)
 ```
 
+
+
 ### set_phonenum
 
 
@@ -196,6 +224,8 @@ obj.play_video(name=None,loops=-1)
 ``` python
 obj.set_phonenum(fourdig=None)
 ```
+
+
 
 ### set_stat
 
@@ -207,6 +237,8 @@ obj.set_stat(**kwargs)
 ```
 
 Set the character stats (dup?)
+
+
 ### spriteanim
 
 

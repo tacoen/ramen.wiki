@@ -11,6 +11,8 @@
 obj = ramen_object(id=None,**param)
 ```
 
+
+
 ### files
 
 
@@ -21,6 +23,8 @@ obj.files(key=None,scope=None)
 ```
 
 set object as files container
+
+
 ### get_dir
 
 
@@ -29,6 +33,8 @@ set object as files container
 ``` python
 obj.get_dir(p=0)
 ```
+
+
 
 ### index
 
@@ -39,6 +45,8 @@ obj.get_dir(p=0)
 obj.index(what,where=None,ext=rpy)
 ```
 
+
+
 ### index_update
 
 
@@ -47,6 +55,8 @@ obj.index(what,where=None,ext=rpy)
 ``` python
 obj.index_update(what=apps,**kwargs)
 ```
+
+
 
 ### load
 
@@ -58,6 +68,8 @@ obj.load(id=None,**kwargs)
 ```
 
 chain for child-class
+
+
 ### makegallery
 
 
@@ -66,6 +78,8 @@ chain for child-class
 ``` python
 obj.makegallery(what,where)
 ```
+
+
 
 ### makestyle
 
@@ -76,6 +90,8 @@ obj.makegallery(what,where)
 obj.makestyle(key,val)
 ```
 
+
+
 ### makestyle_area
 
 
@@ -85,6 +101,8 @@ obj.makestyle(key,val)
 obj.makestyle_area(key,val)
 ```
 
+
+
 ### makestyle_hbar
 
 
@@ -93,6 +111,8 @@ obj.makestyle_area(key,val)
 ``` python
 obj.makestyle_hbar(key,val)
 ```
+
+
 
 ### setdata
 
@@ -104,6 +124,8 @@ obj.setdata(key,**kwargs)
 ```
 
 set object as data container
+
+
 ### setdefault
 
 
@@ -112,6 +134,8 @@ set object as data container
 ``` python
 obj.setdefault(key,default,param=True)
 ```
+
+
 
 ### ui_set
 

@@ -3,6 +3,8 @@
 [[Home]] | [[Syntax Index|index]]
 
 Base: [[ramen_object]]
+
+
 ### hide
 
 
@@ -12,6 +14,8 @@ Base: [[ramen_object]]
 obj.hide()
 ```
 
+
+
 ### load
 
 
@@ -20,6 +24,8 @@ obj.hide()
 ``` python
 obj.load(id=None,**kwargs)
 ```
+
+
 
 ### pickup
 

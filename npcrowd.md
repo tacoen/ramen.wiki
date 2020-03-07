@@ -3,6 +3,8 @@
 [[Home]] | [[Syntax Index|index]]
 
 Base: [[ramen_object]]
+
+
 ### load
 
 
@@ -12,6 +14,8 @@ Base: [[ramen_object]]
 obj.load(id=None,**kwargs)
 ```
 
+
+
 ### makenpc_image
 
 
@@ -20,6 +24,8 @@ obj.load(id=None,**kwargs)
 ``` python
 obj.makenpc_image(who)
 ```
+
+
 
 ### meet
 

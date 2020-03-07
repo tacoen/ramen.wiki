@@ -11,6 +11,8 @@
 obj = event(id,label,**kwargs)
 ```
 
+
+
 ### is_pass
 
 
@@ -19,6 +21,8 @@ obj = event(id,label,**kwargs)
 ``` python
 obj.is_pass()
 ```
+
+
 
 ### occur
 
@@ -29,6 +33,8 @@ obj.is_pass()
 obj.occur()
 ```
 
+
+
 ### set_occur
 
 
@@ -37,6 +43,8 @@ obj.occur()
 ``` python
 obj.set_occur(**kwargs)
 ```
+
+
 
 ### set_pass
 

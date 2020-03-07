@@ -8,6 +8,8 @@ Base: [[ramen_object]]
 
 See: [[demo-scene.rpy|game-scene]] for full example.
 
+
+
 ### imagemaping
 
 
@@ -31,6 +33,8 @@ The action will be called in using this order
   - True if label `keyfunc` exist
   - True if label `ramen_scene_keyfunc` exist
   - False
+
+
 ### load
 
 
@@ -39,6 +43,8 @@ The action will be called in using this order
 ``` python
 obj.load(id=None,**kwargs)
 ```
+
+
 
 ### mazing
 
@@ -79,6 +85,8 @@ mansion.mazing(
 | img | if imgname is not hscode |
 
 `mazing` will create `obj.map`
+
+
 ### random_image
 
 
@@ -87,6 +95,8 @@ mansion.mazing(
 ``` python
 obj.random_image(prefix,scope=None)
 ```
+
+
 
 ### scene_call
 
@@ -98,6 +108,8 @@ obj.scene_call(what,id,f,d)
 ```
 
 See: [[scenery#imagemaping]]
+
+
 ### shortcut
 
 

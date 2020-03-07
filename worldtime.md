@@ -30,6 +30,8 @@ Ref: https://docs.python.org/2/library/datetime.html
 obj = WorldTime(gamedate=[2016, 1, 18, 9],tword=[u'midnight', u'dusk', u'morning', u'morning', u'noon', u'evening', u'evening', u'night'],sword=[u'dark', u'dark', u'sun1', u'sun2', u'sun2', u'sun3', u'dark', u'dark'],wword=[u'monday', u'tuesday', u'wednesday', u'thrusday', u'friday', u'saturday', u'sunday'])
 ```
 
+
+
 ### adv
 
 
@@ -40,6 +42,8 @@ obj.adv(a=1,block=False)
 ```
 
 advance `a` hour(s), for half hours: `obj.adv(0.5)`. For 15 minuets: `obj.adv(0.25)`. To reverse the time, `obj.adv(-1)` also can be used, but beware.
+
+
 ### adv_day
 
 
@@ -50,6 +54,8 @@ obj.adv_day(a=1,block=True)
 ```
 
 advance `a` day(s), equal `obj.adv(a x 24)`
+
+
 ### next_day
 
 
@@ -60,6 +66,8 @@ obj.next_day(hour=6,block=True)
 ```
 
 advance to `hour` at next day. let python do the math.
+
+
 ### seed
 
 
@@ -70,6 +78,8 @@ obj.seed(diff)
 ```
 
 get time seed, aka. time sync. mostly when restore/load saved game
+
+
 ### starttime
 
 
@@ -78,6 +88,8 @@ get time seed, aka. time sync. mostly when restore/load saved game
 ``` python
 obj.starttime(gamedate)
 ```
+
+
 
 ### time_populate
 
