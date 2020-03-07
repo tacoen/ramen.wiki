@@ -1,5 +1,14 @@
-Ramen Wiki
+# Ramen Wiki
 
- * [[game-init]] - How ramen being init
+Renpy according me, a modular approach.
 
-[[index]]
+[[Home]] | [[Syntax Index|index]]
+
+ * [[Syntax Index|index]]
+ * [[How ramen being init|game-init]] 
+
+ * [[demo-scene.rpy|game-scene]]
+
+---
+
+[[Home]] | [[Syntax Index|index]]
