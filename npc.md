@@ -1,6 +1,7 @@
 [[Home]] | [[index]]
 
 # npc
+Base: [[ramen_object]]
 
 Create a npc object. NPC, Non Player Character. a character of your renpy's visual novel. 
 
@@ -40,7 +41,6 @@ mia 'Shall we dance?'
 show mia dance
 ```
 
-Base: [[ramen_object]]
 ### [chat_usingjson](#npc-chat_usingjson)
 
 
