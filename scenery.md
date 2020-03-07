@@ -107,7 +107,7 @@ obj.random_image(prefix,scope=None)
 obj.scene_call(what,id,f,d)
 ```
 
-See: [[scenery:imagemaping]]
+See: [[scenery#imagemaping]]
 
 
 ### shortcut
