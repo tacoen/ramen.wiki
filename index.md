@@ -1,4 +1,6 @@
-# Ramen Syntax
+# Ramen Syntax Index
+
+[[Home]] | [[Syntax Index|index]]
 Generated inside renpy using ramen dev-tools: ramendoc().
 
 ## Class
@@ -17,3 +19,8 @@ Generated inside renpy using ramen dev-tools: ramendoc().
  * [[shop]]
  * [[uiobj]]
  * [[worldtime]]
+
+
+---
+
+[[Home]] | [[Syntax Index|index]]
