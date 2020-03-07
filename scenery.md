@@ -59,15 +59,17 @@ obj.mazing(
         way : [ (x,y) , keyfunc, hscode, img ],
         ...
     }
+
 ```
 
-| (x,y) | top,left pixel position for the hotspot image | hscode | img |
+
+| (x,y) | top,left pixel position for the hotspot image |
 | ---- | ---- | 
 | key/func | map, goto or yours own custom functions |
 | hscode | imgname for hotspot |
 | img | if imgname is not hscode |
 
-mazing will create `obj.map`
+`mazing` will create `obj.map`
 ### [random_image](#scenery-random_image)
 
 
