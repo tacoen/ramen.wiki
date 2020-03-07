@@ -10,6 +10,7 @@
  * [[player]]
  * [[ramen_object]]
  * [[ramen_util]]
+ * [[rn_obj]]
  * [[scenery]]
  * [[shop]]
  * [[uiobj]]
