@@ -1,5 +1,5 @@
-[[Home]] | [[index]]
-
+[[Home]] | [[Syntax Index|index]]
+---
 # scenery
 Base: [[ramen_object]]
 
@@ -106,4 +106,5 @@ See: [[#scenery_imagemaping]]
 obj.shortcut(id=None,**kwargs)
 ```
 
-[[Home]] | [[index]]
+---
+[[Home]] | [[Syntax Index|index]]

@@ -1,5 +1,5 @@
-[[Home]] | [[index]]
-
+[[Home]] | [[Syntax Index|index]]
+---
 # npcrowd
 Base: [[ramen_object]]
 ### [load](#npcrowd-load)
@@ -29,4 +29,5 @@ obj.makenpc_image(who)
 obj.meet(who,label=None,d=None)
 ```
 
-[[Home]] | [[index]]
+---
+[[Home]] | [[Syntax Index|index]]

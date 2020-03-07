@@ -1,5 +1,5 @@
-[[Home]] | [[index]]
-
+[[Home]] | [[Syntax Index|index]]
+---
 # item
 Base: [[ramen_object]]
 ### [icon](#item-icon)
@@ -20,4 +20,5 @@ obj.icon()
 obj.load(id=None,**kwargs)
 ```
 
-[[Home]] | [[index]]
+---
+[[Home]] | [[Syntax Index|index]]

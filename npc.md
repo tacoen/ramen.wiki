@@ -1,5 +1,5 @@
-[[Home]] | [[index]]
-
+[[Home]] | [[Syntax Index|index]]
+---
 # npc
 Base: [[ramen_object]]
 
@@ -215,4 +215,5 @@ Set the character stats (dup?)
 obj.spriteanim(name=None,list=None,tick=0.25)
 ```
 
-[[Home]] | [[index]]
+---
+[[Home]] | [[Syntax Index|index]]

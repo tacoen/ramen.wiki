@@ -1,5 +1,5 @@
-[[Home]] | [[index]]
-
+[[Home]] | [[Syntax Index|index]]
+---
 # event
 ### init
 
@@ -46,4 +46,5 @@ obj.set_occur(**kwargs)
 obj.set_pass()
 ```
 
-[[Home]] | [[index]]
+---
+[[Home]] | [[Syntax Index|index]]

@@ -1,7 +1,7 @@
 # Scenery example
 
-[[Home]] | [[index]]
-
+[[Home]] | [[Syntax Index|index]]
+---
 ## demo-scene.rpy
 
 ``` python
@@ -80,5 +80,5 @@ label sdemo_f1_r2:
     jump ramen_scene_map
 
 ```
-
-[[Home]] | [[index]]
+---
+[[Home]] | [[Syntax Index|index]]
