@@ -5,7 +5,7 @@ Base: [[ramen_object]]
 
 **From wikipedia:** Scenery is that which is used as a setting for a theatrical production. Scenery may be just about anything, from a single chair to an elaborately re-created street, no matter how large or how small, whether the item was custom-made or is the genuine item, appropriated for theatrical use.
 
-See: [[demo-scene.rpy|game-scene|]] for full example.
+See: [[demo-scene.rpy|game-scene]] for full example.
 
 ### [imagemaping](#scenery-imagemaping)
 
