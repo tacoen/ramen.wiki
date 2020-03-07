@@ -10,6 +10,7 @@ For them who are new in python and renpy. This is important.
 | -200 | Python libraries, ramen |
 | -100 | Define container, store, vars, playes |
 | -10  | Games functions, npc, inventory  |
+| -2 | Player |
 | -1 | renpy gui, screens, options |
 | 0 | game script |
 
@@ -21,6 +22,8 @@ For them who are new in python and renpy. This is important.
 ref: https://www.renpy.org/dev-doc/html/python.html#init-offset-statement
 
 ## Game Defined
+
+**From  `game/ramen/100-define.rpy`:**
 
 ``` python
 init -200 python:
@@ -55,14 +58,36 @@ init -2:
     ...
 ```
 
-**From  `100-define.rpy`**
  * ramen start at -200, [[ramen_util]] and [[container]] defined before that level.
  * `_ramen_container` defined as built-in storeable.object for controls, progress, dan multipurpose container that will be used shorthanded by `rbc` and its "converted" into renpy storable with `default _ramen_container = _ramen_container` at renpy init level -2
 
 ## Player
 
-Everything defined in init level, was not mean to be renpy a storeable, untill you `define` or make it `default` in renpy. Modify or define them in after the game start(in `label`) make them storeable.
+**From `game/define.rpy`:**
 
+``` python
+
+init -99 python:
+
+    wo=WorldTime([2020,1,18,8])
+
+    mc=player(
+        score=0,
+        level=0,
+        cash=200,
+    )
+
+    ...
+    
+    mc.pref= {}
+
+```
+
+So, Everything defined in init level, was not mean to be renpy a storeable, Its there untill you `define` or make it `default` in renpy. Modify or define them in after the game start(in `label`) make them storeable.
+
+* `mc=player()` on python init level -99
+* `default mc = mc` on renpy init level -2
+* In `label` after gamestart, you could use `$ mc.score += 100` to rewarding player with score, and it will be save.
 
 
 
