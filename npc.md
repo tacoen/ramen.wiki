@@ -80,30 +80,31 @@ obj.get_stat()
 ```
 
 ### [load](#npc-load)
+`load` is chained to __init__ at parent class
+
 Create a npc object. NPC, Non Player Character. a character of your renpy's visual novel. This will define Character() and its images.
 
 ``` python
 joan = npc('joan', name='Joana', lastname='Hurry', callname='An')
-````
-
-in label:
-```
-show joan hi
-joan "Hi, everyone!"
 ```
 
 kwargs:
 
 | keyword | argument/value |
-| --- | --- |
+| ---- | ---- |
 | color | Color for character name in dialog. hexcolor or will be randomize |
 | wcolor | Color for character text in dialog, hexcolor or will be `#d0d0d0` |
-| name | Character name of will retrieve from id, textag: \[joan.name\] |
-| callname | Character call name of will retrieve from name, textag: \[joan.callname\] |
-| lastname | Character last name or will be empty string, textag: \[joan.lastname\]. `fullname` will be name + lastname |
+| name | Character name of will retrieve from id, textag: [joan.name] |
+| callname | Character call name of will retrieve from name, textag: [joan.callname] |
+| lastname | Character last name or will be empty string, textag: [joan.lastname]. `fullname` will be name + lastname |
 | gender | just a value, realy! |
 
-All attribute can be use as textag when it possible.
+in label:
+
+``` python
+show joan hi
+joan "Hi, everyone! My name is [joan.name]."
+```
 
 
 *Syntax and default parameters:*
