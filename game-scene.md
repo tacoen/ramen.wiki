@@ -2,10 +2,6 @@
 
 [[Home]] | [[Syntax Index|index]]
 
----
-
-## demo-scene.rpy
-
 ``` python
 
 init python:

@@ -2,10 +2,18 @@
 
 Renpy according me, a modular approach.
 
+## Example:
+
  * [[Syntax Index|index]]
+
+## Howto:
+
  * [[How ramen being init|game-init]] 
 
- * [[demo-scene.rpy|game-scene]]
+## Example:
+
+ * [[scene|game-scene]]
+ * [[uiobj|game-hud]]
 
 ---
 
