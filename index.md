@@ -1,6 +1,8 @@
 # Ramen Syntax
 Generated inside renpy using ramen dev-tools: ramendoc().
 
+## Class
+
  * [[container]]
  * [[event]]
  * [[inventory]]
