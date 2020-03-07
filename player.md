@@ -48,7 +48,6 @@ obj.pay(where,ammount)
 ```
 
 ### [set_limit](#player-set_limit)
-see: ramu.limit()
 
 
 *Syntax and default parameters:*
@@ -57,4 +56,5 @@ see: ramu.limit()
 obj.set_limit(key,value=None)
 ```
 
+see: ramu.limit()
 [[Home]] | [[index]]

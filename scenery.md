@@ -3,6 +3,14 @@
 # scenery
 Base: [[ramen_object]]
 ### [imagemaping](#scenery-imagemaping)
+
+
+*Syntax and default parameters:*
+
+``` python
+obj.imagemaping(floor,bgr=None)
+```
+
 Create and return imagemap for `scene_mapping` (screen) from `obj.map`
 
 Ref: https://www.renpy.org/doc/html/screens.html#imagemap-statements
@@ -17,14 +25,6 @@ The action will be called in using this order
   - True if label `keyfunc` exist
   - True if label `ramen_scene_keyfunc` exist
   - False
-
-
-*Syntax and default parameters:*
-
-``` python
-obj.imagemaping(floor,bgr=None)
-```
-
 ### [load](#scenery-load)
 
 
@@ -35,6 +35,14 @@ obj.load(id=None,**kwargs)
 ```
 
 ### [mazing](#scenery-mazing)
+
+
+*Syntax and default parameters:*
+
+``` python
+obj.mazing(**kwargs)
+```
+
 Maze setup for scenery imagemap
 
 | Keyword | Mark |
@@ -60,14 +68,6 @@ obj.mazing(
 | img | if imgname is not hscode |
 
 mazing will create `obj.map`
-
-
-*Syntax and default parameters:*
-
-``` python
-obj.mazing(**kwargs)
-```
-
 ### [random_image](#scenery-random_image)
 
 
@@ -78,7 +78,6 @@ obj.random_image(prefix,scope=None)
 ```
 
 ### [scene_call](#scenery-scene_call)
-See: [[#scenery_imagemaping]]
 
 
 *Syntax and default parameters:*
@@ -87,6 +86,7 @@ See: [[#scenery_imagemaping]]
 obj.scene_call(what,id,f,d)
 ```
 
+See: [[#scenery_imagemaping]]
 ### [shortcut](#scenery-shortcut)
 
 

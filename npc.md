@@ -60,7 +60,6 @@ obj.create_sideimage(img,temp_img,tag)
 ```
 
 ### [define_byfile](#npc-define_byfile)
-Called by init or load.
 
 
 *Syntax and default parameters:*
@@ -69,6 +68,7 @@ Called by init or load.
 obj.define_byfile(main=None)
 ```
 
+Called by init or load.
 ### [dialing](#npc-dialing)
 
 
@@ -79,7 +79,6 @@ obj.dialing()
 ```
 
 ### [extend](#npc-extend)
-Extend the character object.
 
 
 *Syntax and default parameters:*
@@ -88,8 +87,8 @@ Extend the character object.
 obj.extend()
 ```
 
+Extend the character object.
 ### [gain](#npc-gain)
-Set the character stats within its limits
 
 
 *Syntax and default parameters:*
@@ -98,8 +97,8 @@ Set the character stats within its limits
 obj.gain(what=None,value=1)
 ```
 
+Set the character stats within its limits
 ### [get_stat](#npc-get_stat)
-All characters store their stat inside `player`(mc). if its not defined, it will be loaded from `defaults`
 
 
 *Syntax and default parameters:*
@@ -108,7 +107,16 @@ All characters store their stat inside `player`(mc). if its not defined, it will
 obj.get_stat()
 ```
 
+All characters store their stat inside `player`(mc). if its not defined, it will be loaded from `defaults`
 ### [load](#npc-load)
+
+
+*Syntax and default parameters:*
+
+``` python
+obj.load(id=None,**kwargs)
+```
+
 `load` is chained to __init__ at parent class
 
 Define Character() and its images.
@@ -134,14 +142,6 @@ in label:
 show joan hi
 joan "Hi, everyone! My name is [joan.name]."
 ```
-
-
-*Syntax and default parameters:*
-
-``` python
-obj.load(id=None,**kwargs)
-```
-
 ### [onphone](#npc-onphone)
 
 
@@ -197,7 +197,6 @@ obj.set_phonenum(fourdig=None)
 ```
 
 ### [set_stat](#npc-set_stat)
-Set the character stats (dup?)
 
 
 *Syntax and default parameters:*
@@ -206,6 +205,7 @@ Set the character stats (dup?)
 obj.set_stat(**kwargs)
 ```
 
+Set the character stats (dup?)
 ### [spriteanim](#npc-spriteanim)
 
 

@@ -30,7 +30,6 @@ obj = WorldTime(gamedate=[2016, 1, 18, 9],tword=[u'midnight', u'dusk', u'morning
 ```
 
 ### [adv](#worldtime-adv)
-advance `a` hour(s), for half hours: `obj.adv(0.5)`. For 15 minuets: `obj.adv(0.25)`. To reverse the time, `obj.adv(-1)` also can be used, but beware.
 
 
 *Syntax and default parameters:*
@@ -39,8 +38,8 @@ advance `a` hour(s), for half hours: `obj.adv(0.5)`. For 15 minuets: `obj.adv(0.
 obj.adv(a=1,block=False)
 ```
 
+advance `a` hour(s), for half hours: `obj.adv(0.5)`. For 15 minuets: `obj.adv(0.25)`. To reverse the time, `obj.adv(-1)` also can be used, but beware.
 ### [adv_day](#worldtime-adv_day)
-advance `a` day(s), equal `obj.adv(a x 24)`
 
 
 *Syntax and default parameters:*
@@ -49,8 +48,8 @@ advance `a` day(s), equal `obj.adv(a x 24)`
 obj.adv_day(a=1,block=True)
 ```
 
+advance `a` day(s), equal `obj.adv(a x 24)`
 ### [next_day](#worldtime-next_day)
-advance to `hour` at next day. let python do the math.
 
 
 *Syntax and default parameters:*
@@ -59,8 +58,8 @@ advance to `hour` at next day. let python do the math.
 obj.next_day(hour=6,block=True)
 ```
 
+advance to `hour` at next day. let python do the math.
 ### [seed](#worldtime-seed)
-get time seed, aka. time sync. mostly when restore/load saved game
 
 
 *Syntax and default parameters:*
@@ -69,6 +68,7 @@ get time seed, aka. time sync. mostly when restore/load saved game
 obj.seed(diff)
 ```
 
+get time seed, aka. time sync. mostly when restore/load saved game
 ### [starttime](#worldtime-starttime)
 
 
@@ -79,6 +79,14 @@ obj.starttime(gamedate)
 ```
 
 ### [time_populate](#worldtime-time_populate)
+
+
+*Syntax and default parameters:*
+
+``` python
+obj.time_populate()
+```
+
 It's called everytime, when `adv`, `adv_day`, or `next_day` called.
 
 populate the attribute, so we can use it in game.
@@ -102,12 +110,4 @@ populate the attribute, so we can use it in game.
 | cond | 'sword' + 'tword' list used mostly in renpy's conditionswitch | 
 | dayplay | the day of your game time | 
 | cycle | day of dayplay in 25 days, 2 cycle is 50 |
-
-
-*Syntax and default parameters:*
-
-``` python
-obj.time_populate()
-```
-
 [[Home]] | [[index]]

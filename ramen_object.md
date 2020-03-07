@@ -11,7 +11,6 @@ obj = ramen_object(id=None,**param)
 ```
 
 ### [files](#ramen_object-files)
-set object as files container
 
 
 *Syntax and default parameters:*
@@ -20,6 +19,7 @@ set object as files container
 obj.files(key=None,scope=None)
 ```
 
+set object as files container
 ### [get_dir](#ramen_object-get_dir)
 
 
@@ -48,7 +48,6 @@ obj.index_update(what=apps,**kwargs)
 ```
 
 ### [load](#ramen_object-load)
-chain for child-class
 
 
 *Syntax and default parameters:*
@@ -57,6 +56,7 @@ chain for child-class
 obj.load(id=None,**kwargs)
 ```
 
+chain for child-class
 ### [makegallery](#ramen_object-makegallery)
 
 
@@ -94,7 +94,6 @@ obj.makestyle_hbar(key,val)
 ```
 
 ### [setdata](#ramen_object-setdata)
-set object as data container
 
 
 *Syntax and default parameters:*
@@ -103,6 +102,7 @@ set object as data container
 obj.setdata(key,**kwargs)
 ```
 
+set object as data container
 ### [setdefault](#ramen_object-setdefault)
 
 

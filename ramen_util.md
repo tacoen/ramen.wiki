@@ -65,7 +65,6 @@ obj.cycle(current,list)
 ```
 
 ### [fn_ezy](#ramen_util-fn_ezy)
-Get renpy.loadable [file] base on last-seen [extension-list]
 
 
 *Syntax and default parameters:*
@@ -74,8 +73,8 @@ Get renpy.loadable [file] base on last-seen [extension-list]
 obj.fn_ezy(file,ext=[u'.jpg', u'.png', u'.webp'])
 ```
 
+Get renpy.loadable [file] base on last-seen [extension-list]
 ### [fn_files](#ramen_util-fn_files)
-Collect files from [where], and [keyword].
 
 
 *Syntax and default parameters:*
@@ -84,8 +83,8 @@ Collect files from [where], and [keyword].
 obj.fn_files(where,key=False)
 ```
 
+Collect files from [where], and [keyword].
 ### [fn_getdir](#ramen_util-fn_getdir)
-Get the directory of the scripts from renpy.get_filename_line
 
 
 *Syntax and default parameters:*
@@ -94,8 +93,8 @@ Get the directory of the scripts from renpy.get_filename_line
 obj.fn_getdir()
 ```
 
+Get the directory of the scripts from renpy.get_filename_line
 ### [fn_info](#ramen_util-fn_info)
-Get and extract the file information of the [file] as dict
 
 
 *Syntax and default parameters:*
@@ -104,6 +103,7 @@ Get and extract the file information of the [file] as dict
 obj.fn_info(f)
 ```
 
+Get and extract the file information of the [file] as dict
 ### [get_profilepic](#ramen_util-get_profilepic)
 
 
@@ -159,7 +159,6 @@ obj.ltoggle(what)
 ```
 
 ### [nicenaming](#ramen_util-nicenaming)
-Turn 'nice_name some' to 'nicenamesome'.
 
 
 *Syntax and default parameters:*
@@ -168,6 +167,7 @@ Turn 'nice_name some' to 'nicenamesome'.
 obj.nicenaming(str_strip,name)
 ```
 
+Turn 'nice_name some' to 'nicenamesome'.
 ### [notify](#ramen_util-notify)
 
 
@@ -223,7 +223,6 @@ obj.safecolor_for_bgr(hex_color,bgr_hc)
 ```
 
 ### [safeid](#ramen_util-safeid)
-Strip non-safecharacter for [id].
 
 
 *Syntax and default parameters:*
@@ -232,6 +231,7 @@ Strip non-safecharacter for [id].
 obj.safeid(id)
 ```
 
+Strip non-safecharacter for [id].
 ### [screen_check](#ramen_util-screen_check)
 
 
