@@ -2,13 +2,42 @@
 
 # npc
 
+Create a npc object. NPC, Non Player Character. a character of your renpy's visual novel. 
+
 ## How to Create a NPC
 
+### Namespace
+
 ``` bash
-game/joan/joan.rpy
-game/joan/pose/smile.jpg
-game/joan/pose/sad.jpg
-game/joan/pose/bored.jpg
+game/mia/mia.rpy
+game/mia/sprite/s0.png
+game/mia/sprite/s1.png
+game/mia/sprite/s2.png
+game/mia/sprite/s3.png
+game/mia/sprite/s4.png
+game/mia/pose/smile.jpg
+game/mia/pose/sad.jpg
+game/mia/pose/bored.jpg
+game/mia/audio/
+game/mia/video/
+game/mia/part/
+```
+
+### python code
+
+``` python 
+mia = npc('mia',name='Mia',lastname='Oranama')
+mia.spriteanim('dance',('s0','s1','s3','s4','s3'),(0.25,1,1,1,1))
+mia.set_phonenum()
+mia.gain('love',10)
+```
+
+### renpy
+
+``` python
+show mia smile
+mia 'Shall we dance?'
+show mia dance
 ```
 
 Base: [[ramen_object]]
@@ -82,7 +111,7 @@ obj.get_stat()
 ### [load](#npc-load)
 `load` is chained to __init__ at parent class
 
-Create a npc object. NPC, Non Player Character. a character of your renpy's visual novel. This will define Character() and its images.
+Define Character() and its images.
 
 ``` python
 joan = npc('joan', name='Joana', lastname='Hurry', callname='An')
