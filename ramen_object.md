@@ -11,7 +11,7 @@
 obj = ramen_object(id=None,**param)
 ```
 
-### [files](#ramen_object-files)
+### [files]
 
 
 *Syntax and default parameters:*
@@ -21,7 +21,7 @@ obj.files(key=None,scope=None)
 ```
 
 set object as files container
-### [get_dir](#ramen_object-get_dir)
+### [get_dir]
 
 
 *Syntax and default parameters:*
@@ -30,7 +30,7 @@ set object as files container
 obj.get_dir(p=0)
 ```
 
-### [index](#ramen_object-index)
+### [index]
 
 
 *Syntax and default parameters:*
@@ -39,7 +39,7 @@ obj.get_dir(p=0)
 obj.index(what,where=None,ext=rpy)
 ```
 
-### [index_update](#ramen_object-index_update)
+### [index_update]
 
 
 *Syntax and default parameters:*
@@ -48,7 +48,7 @@ obj.index(what,where=None,ext=rpy)
 obj.index_update(what=apps,**kwargs)
 ```
 
-### [load](#ramen_object-load)
+### [load]
 
 
 *Syntax and default parameters:*
@@ -58,7 +58,7 @@ obj.load(id=None,**kwargs)
 ```
 
 chain for child-class
-### [makegallery](#ramen_object-makegallery)
+### [makegallery]
 
 
 *Syntax and default parameters:*
@@ -67,7 +67,7 @@ chain for child-class
 obj.makegallery(what,where)
 ```
 
-### [makestyle](#ramen_object-makestyle)
+### [makestyle]
 
 
 *Syntax and default parameters:*
@@ -76,7 +76,7 @@ obj.makegallery(what,where)
 obj.makestyle(key,val)
 ```
 
-### [makestyle_area](#ramen_object-makestyle_area)
+### [makestyle_area]
 
 
 *Syntax and default parameters:*
@@ -85,7 +85,7 @@ obj.makestyle(key,val)
 obj.makestyle_area(key,val)
 ```
 
-### [makestyle_hbar](#ramen_object-makestyle_hbar)
+### [makestyle_hbar]
 
 
 *Syntax and default parameters:*
@@ -94,7 +94,7 @@ obj.makestyle_area(key,val)
 obj.makestyle_hbar(key,val)
 ```
 
-### [setdata](#ramen_object-setdata)
+### [setdata]
 
 
 *Syntax and default parameters:*
@@ -104,7 +104,7 @@ obj.setdata(key,**kwargs)
 ```
 
 set object as data container
-### [setdefault](#ramen_object-setdefault)
+### [setdefault]
 
 
 *Syntax and default parameters:*
@@ -113,7 +113,7 @@ set object as data container
 obj.setdefault(key,default,param=True)
 ```
 
-### [ui_set](#ramen_object-ui_set)
+### [ui_set]
 
 
 *Syntax and default parameters:*

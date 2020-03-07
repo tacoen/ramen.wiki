@@ -2,8 +2,6 @@
 
 Renpy according me, a modular approach.
 
-[[Home]] | [[Syntax Index|index]]
-
  * [[Syntax Index|index]]
  * [[How ramen being init|game-init]] 
 

@@ -42,7 +42,7 @@ mia 'Shall we dance?'
 show mia dance
 ```
 
-### [chat_usingjson](#npc-chat_usingjson)
+### [chat_usingjson]
 
 
 *Syntax and default parameters:*
@@ -51,7 +51,7 @@ show mia dance
 obj.chat_usingjson(key=None,use_pose=True,file=None,pose=None)
 ```
 
-### [create_sideimage](#npc-create_sideimage)
+### [create_sideimage]
 
 
 *Syntax and default parameters:*
@@ -60,7 +60,7 @@ obj.chat_usingjson(key=None,use_pose=True,file=None,pose=None)
 obj.create_sideimage(img,temp_img,tag)
 ```
 
-### [define_byfile](#npc-define_byfile)
+### [define_byfile]
 
 
 *Syntax and default parameters:*
@@ -70,7 +70,7 @@ obj.define_byfile(main=None)
 ```
 
 Called by init or load.
-### [dialing](#npc-dialing)
+### [dialing]
 
 
 *Syntax and default parameters:*
@@ -79,7 +79,7 @@ Called by init or load.
 obj.dialing()
 ```
 
-### [extend](#npc-extend)
+### [extend]
 
 
 *Syntax and default parameters:*
@@ -89,7 +89,7 @@ obj.extend()
 ```
 
 Extend the character object.
-### [gain](#npc-gain)
+### [gain]
 
 
 *Syntax and default parameters:*
@@ -99,7 +99,7 @@ obj.gain(what=None,value=1)
 ```
 
 Set the character stats within its limits
-### [get_stat](#npc-get_stat)
+### [get_stat]
 
 
 *Syntax and default parameters:*
@@ -109,7 +109,7 @@ obj.get_stat()
 ```
 
 All characters store their stat inside `player`(mc). if its not defined, it will be loaded from `defaults`
-### [load](#npc-load)
+### [load]
 
 
 *Syntax and default parameters:*
@@ -143,7 +143,7 @@ in label:
 show joan hi
 joan "Hi, everyone! My name is [joan.name]."
 ```
-### [onphone](#npc-onphone)
+### [onphone]
 
 
 *Syntax and default parameters:*
@@ -152,7 +152,7 @@ joan "Hi, everyone! My name is [joan.name]."
 obj.onphone(state=False)
 ```
 
-### [phonein](#npc-phonein)
+### [phonein]
 
 
 *Syntax and default parameters:*
@@ -161,7 +161,7 @@ obj.onphone(state=False)
 obj.phonein(what=label,jl=None,jsonkey=None)
 ```
 
-### [phoneout](#npc-phoneout)
+### [phoneout]
 
 
 *Syntax and default parameters:*
@@ -170,7 +170,7 @@ obj.phonein(what=label,jl=None,jsonkey=None)
 obj.phoneout(what=None,jl=None,jsonkey=None)
 ```
 
-### [play_audio](#npc-play_audio)
+### [play_audio]
 
 
 *Syntax and default parameters:*
@@ -179,7 +179,7 @@ obj.phoneout(what=None,jl=None,jsonkey=None)
 obj.play_audio(name=None)
 ```
 
-### [play_video](#npc-play_video)
+### [play_video]
 
 
 *Syntax and default parameters:*
@@ -188,7 +188,7 @@ obj.play_audio(name=None)
 obj.play_video(name=None,loops=-1)
 ```
 
-### [set_phonenum](#npc-set_phonenum)
+### [set_phonenum]
 
 
 *Syntax and default parameters:*
@@ -197,7 +197,7 @@ obj.play_video(name=None,loops=-1)
 obj.set_phonenum(fourdig=None)
 ```
 
-### [set_stat](#npc-set_stat)
+### [set_stat]
 
 
 *Syntax and default parameters:*
@@ -207,7 +207,7 @@ obj.set_stat(**kwargs)
 ```
 
 Set the character stats (dup?)
-### [spriteanim](#npc-spriteanim)
+### [spriteanim]
 
 
 *Syntax and default parameters:*

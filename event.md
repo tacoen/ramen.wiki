@@ -11,7 +11,7 @@
 obj = event(id,label,**kwargs)
 ```
 
-### [is_pass](#event-is_pass)
+### [is_pass]
 
 
 *Syntax and default parameters:*
@@ -20,7 +20,7 @@ obj = event(id,label,**kwargs)
 obj.is_pass()
 ```
 
-### [occur](#event-occur)
+### [occur]
 
 
 *Syntax and default parameters:*
@@ -29,7 +29,7 @@ obj.is_pass()
 obj.occur()
 ```
 
-### [set_occur](#event-set_occur)
+### [set_occur]
 
 
 *Syntax and default parameters:*
@@ -38,7 +38,7 @@ obj.occur()
 obj.set_occur(**kwargs)
 ```
 
-### [set_pass](#event-set_pass)
+### [set_pass]
 
 
 *Syntax and default parameters:*
