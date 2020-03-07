@@ -1,7 +1,6 @@
 # ramen_object
 
 [[Home]] | [[Syntax Index|index]]
----
 
 ### init
 

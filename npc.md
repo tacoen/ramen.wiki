@@ -1,7 +1,6 @@
 # npc
 
 [[Home]] | [[Syntax Index|index]]
----
 
 Base: [[ramen_object]]
 

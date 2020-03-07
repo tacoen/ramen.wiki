@@ -1,7 +1,6 @@
 # shop
 
 [[Home]] | [[Syntax Index|index]]
----
 
 Base: [[ramen_object]]
 ### [add](#shop-add)

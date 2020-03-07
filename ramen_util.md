@@ -1,7 +1,6 @@
 # ramen_util
 
 [[Home]] | [[Syntax Index|index]]
----
 
 ### [buy](#ramen_util-buy)
 

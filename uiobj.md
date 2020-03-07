@@ -1,7 +1,6 @@
 # uiobj
 
 [[Home]] | [[Syntax Index|index]]
----
 
 Base: [[ramen_object]]
 ### [load](#uiobj-load)

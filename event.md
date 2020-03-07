@@ -1,7 +1,6 @@
 # event
 
 [[Home]] | [[Syntax Index|index]]
----
 
 ### init
 

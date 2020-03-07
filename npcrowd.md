@@ -1,7 +1,6 @@
 # npcrowd
 
 [[Home]] | [[Syntax Index|index]]
----
 
 Base: [[ramen_object]]
 ### [load](#npcrowd-load)

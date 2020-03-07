@@ -1,7 +1,6 @@
 # item
 
 [[Home]] | [[Syntax Index|index]]
----
 
 Base: [[ramen_object]]
 ### [icon](#item-icon)

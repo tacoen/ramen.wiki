@@ -1,7 +1,6 @@
 # phone
 
 [[Home]] | [[Syntax Index|index]]
----
 
 Base: [[ramen_object]]
 ### [hide](#phone-hide)

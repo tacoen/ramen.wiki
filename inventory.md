@@ -1,7 +1,6 @@
 # inventory
 
 [[Home]] | [[Syntax Index|index]]
----
 
 Base: [[ramen_object]]
 ### init

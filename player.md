@@ -1,7 +1,6 @@
 # player
 
 [[Home]] | [[Syntax Index|index]]
----
 
 Base: [[ramen_object]]
 ### [banking](#player-banking)
