@@ -1,6 +1,8 @@
+# shop
+
 [[Home]] | [[Syntax Index|index]]
 ---
-# shop
+
 Base: [[ramen_object]]
 ### [add](#shop-add)
 
@@ -83,5 +85,8 @@ obj.rbc_clear()
 obj.sell(item,price,cash=True)
 ```
 
+
+
 ---
+
 [[Home]] | [[Syntax Index|index]]

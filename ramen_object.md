@@ -1,6 +1,8 @@
+# ramen_object
+
 [[Home]] | [[Syntax Index|index]]
 ---
-# ramen_object
+
 ### init
 
 
@@ -121,5 +123,8 @@ obj.setdefault(key,default,param=True)
 obj.ui_set(noparam=False,**kwargs)
 ```
 
+
+
 ---
+
 [[Home]] | [[Syntax Index|index]]

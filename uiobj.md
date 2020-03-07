@@ -1,6 +1,8 @@
+# uiobj
+
 [[Home]] | [[Syntax Index|index]]
 ---
-# uiobj
+
 Base: [[ramen_object]]
 ### [load](#uiobj-load)
 
@@ -11,5 +13,8 @@ Base: [[ramen_object]]
 obj.load(id=None,**kwargs)
 ```
 
+
+
 ---
+
 [[Home]] | [[Syntax Index|index]]

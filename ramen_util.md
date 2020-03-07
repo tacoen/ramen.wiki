@@ -1,6 +1,8 @@
+# ramen_util
+
 [[Home]] | [[Syntax Index|index]]
 ---
-# ramen_util
+
 ### [buy](#ramen_util-buy)
 
 
@@ -277,5 +279,8 @@ obj.theme_image(where,what)
 obj.toggle(what,sfx=True)
 ```
 
+
+
 ---
+
 [[Home]] | [[Syntax Index|index]]

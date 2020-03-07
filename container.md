@@ -1,6 +1,8 @@
+# container
+
 [[Home]] | [[Syntax Index|index]]
 ---
-# container
+
 ### [setdata](#container-setdata)
 
 
@@ -10,5 +12,8 @@
 obj.setdata(what,**kwargs)
 ```
 
+
+
 ---
+
 [[Home]] | [[Syntax Index|index]]

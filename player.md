@@ -1,6 +1,8 @@
+# player
+
 [[Home]] | [[Syntax Index|index]]
 ---
-# player
+
 Base: [[ramen_object]]
 ### [banking](#player-banking)
 
@@ -57,5 +59,8 @@ obj.set_limit(key,value=None)
 ```
 
 see: ramu.limit()
+
+
 ---
+
 [[Home]] | [[Syntax Index|index]]

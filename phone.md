@@ -1,6 +1,8 @@
+# phone
+
 [[Home]] | [[Syntax Index|index]]
 ---
-# phone
+
 Base: [[ramen_object]]
 ### [hide](#phone-hide)
 
@@ -29,5 +31,8 @@ obj.load(id=None,**kwargs)
 obj.pickup(appname=False)
 ```
 
+
+
 ---
+
 [[Home]] | [[Syntax Index|index]]

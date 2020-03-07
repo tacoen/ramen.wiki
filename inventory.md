@@ -1,6 +1,8 @@
+# inventory
+
 [[Home]] | [[Syntax Index|index]]
 ---
-# inventory
+
 Base: [[ramen_object]]
 ### init
 
@@ -47,5 +49,8 @@ obj.transfer(item_id,store=storage)
 obj.use(item_id,who=None)
 ```
 
+
+
 ---
+
 [[Home]] | [[Syntax Index|index]]

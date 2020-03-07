@@ -1,6 +1,8 @@
+# event
+
 [[Home]] | [[Syntax Index|index]]
 ---
-# event
+
 ### init
 
 
@@ -46,5 +48,8 @@ obj.set_occur(**kwargs)
 obj.set_pass()
 ```
 
+
+
 ---
+
 [[Home]] | [[Syntax Index|index]]

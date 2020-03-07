@@ -1,6 +1,8 @@
+# npc
+
 [[Home]] | [[Syntax Index|index]]
 ---
-# npc
+
 Base: [[ramen_object]]
 
 Create a npc object. NPC, Non Player Character. a character of your renpy's visual novel. 
@@ -215,5 +217,8 @@ Set the character stats (dup?)
 obj.spriteanim(name=None,list=None,tick=0.25)
 ```
 
+
+
 ---
+
 [[Home]] | [[Syntax Index|index]]
