@@ -3,7 +3,7 @@
 [[Home]] | [[Syntax Index|index]]
 
 Base: [[ramen_object]]
-### [load]
+### load
 
 
 *Syntax and default parameters:*

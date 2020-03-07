@@ -3,7 +3,7 @@
 [[Home]] | [[Syntax Index|index]]
 
 Base: [[ramen_object]]
-### [add]
+### add
 
 
 *Syntax and default parameters:*
@@ -12,7 +12,7 @@ Base: [[ramen_object]]
 obj.add(item)
 ```
 
-### [buy]
+### buy
 
 
 *Syntax and default parameters:*
@@ -21,7 +21,7 @@ obj.add(item)
 obj.buy(item)
 ```
 
-### [cart]
+### cart
 
 
 *Syntax and default parameters:*
@@ -30,7 +30,7 @@ obj.buy(item)
 obj.cart(item_id,check=False)
 ```
 
-### [checkout]
+### checkout
 
 
 *Syntax and default parameters:*
@@ -39,7 +39,7 @@ obj.cart(item_id,check=False)
 obj.checkout()
 ```
 
-### [in_rbc]
+### in_rbc
 
 
 *Syntax and default parameters:*
@@ -48,7 +48,7 @@ obj.checkout()
 obj.in_rbc(what)
 ```
 
-### [load]
+### load
 
 
 *Syntax and default parameters:*
@@ -57,7 +57,7 @@ obj.in_rbc(what)
 obj.load(default=False,**kwargs)
 ```
 
-### [rbc]
+### rbc
 
 
 *Syntax and default parameters:*
@@ -66,7 +66,7 @@ obj.load(default=False,**kwargs)
 obj.rbc(what,add=True)
 ```
 
-### [rbc_clear]
+### rbc_clear
 
 
 *Syntax and default parameters:*
@@ -75,7 +75,7 @@ obj.rbc(what,add=True)
 obj.rbc_clear()
 ```
 
-### [sell]
+### sell
 
 
 *Syntax and default parameters:*

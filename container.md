@@ -2,7 +2,7 @@
 
 [[Home]] | [[Syntax Index|index]]
 
-### [setdata]
+### setdata
 
 
 *Syntax and default parameters:*

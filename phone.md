@@ -3,7 +3,7 @@
 [[Home]] | [[Syntax Index|index]]
 
 Base: [[ramen_object]]
-### [hide]
+### hide
 
 
 *Syntax and default parameters:*
@@ -12,7 +12,7 @@ Base: [[ramen_object]]
 obj.hide()
 ```
 
-### [load]
+### load
 
 
 *Syntax and default parameters:*
@@ -21,7 +21,7 @@ obj.hide()
 obj.load(id=None,**kwargs)
 ```
 
-### [pickup]
+### pickup
 
 
 *Syntax and default parameters:*

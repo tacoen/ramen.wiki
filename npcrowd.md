@@ -3,7 +3,7 @@
 [[Home]] | [[Syntax Index|index]]
 
 Base: [[ramen_object]]
-### [load]
+### load
 
 
 *Syntax and default parameters:*
@@ -12,7 +12,7 @@ Base: [[ramen_object]]
 obj.load(id=None,**kwargs)
 ```
 
-### [makenpc_image]
+### makenpc_image
 
 
 *Syntax and default parameters:*
@@ -21,7 +21,7 @@ obj.load(id=None,**kwargs)
 obj.makenpc_image(who)
 ```
 
-### [meet]
+### meet
 
 
 *Syntax and default parameters:*

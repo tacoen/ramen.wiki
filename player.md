@@ -3,7 +3,7 @@
 [[Home]] | [[Syntax Index|index]]
 
 Base: [[ramen_object]]
-### [banking]
+### banking
 
 
 *Syntax and default parameters:*
@@ -12,7 +12,7 @@ Base: [[ramen_object]]
 obj.banking(ammount=0,where=bank,to=cash)
 ```
 
-### [gain]
+### gain
 
 
 *Syntax and default parameters:*
@@ -21,7 +21,7 @@ obj.banking(ammount=0,where=bank,to=cash)
 obj.gain(what,value=1)
 ```
 
-### [load]
+### load
 
 
 *Syntax and default parameters:*
@@ -30,7 +30,7 @@ obj.gain(what,value=1)
 obj.load(id=None,**kwargs)
 ```
 
-### [newname]
+### newname
 
 
 *Syntax and default parameters:*
@@ -39,7 +39,7 @@ obj.load(id=None,**kwargs)
 obj.newname(name,lastname)
 ```
 
-### [pay]
+### pay
 
 
 *Syntax and default parameters:*
@@ -48,7 +48,7 @@ obj.newname(name,lastname)
 obj.pay(where,ammount)
 ```
 
-### [set_limit]
+### set_limit
 
 
 *Syntax and default parameters:*
