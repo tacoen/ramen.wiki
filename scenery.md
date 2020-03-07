@@ -2,6 +2,11 @@
 
 # scenery
 Base: [[ramen_object]]
+
+**From wikipedia:** Scenery is that which is used as a setting for a theatrical production. Scenery may be just about anything, from a single chair to an elaborately re-created street, no matter how large or how small, whether the item was custom-made or is the genuine item, appropriated for theatrical use.
+
+See: [[game-scene|scene.rpy]] for full example.
+
 ### [imagemaping](#scenery-imagemaping)
 
 
@@ -53,18 +58,21 @@ Maze setup for scenery imagemap
 
 ``` python:
 
-obj.mazing(
-    floor= [ 'f0','f1' ],
-    hs = {            
-        way : [ (x,y) , keyfunc, hscode, img ],
-        ...
-    }
+mansion = scenery(id='mansion',main='f0')
+    
+mansion.mazing(
+    floor=['f0','f1' ],
+    hs = {
+        'r1':[(63,228),'goto'],
+        'r2':[(655,228),'red_room'],
+        'r3':[(909,228),'goto'],
+    },
 
 ```
 
-
-| (x,y) | top,left pixel position for the hotspot image |
+| Keyword | Mark |
 | ---- | ---- | 
+| (x,y) | top,left pixel position for the hotspot image |
 | key/func | map, goto or yours own custom functions |
 | hscode | imgname for hotspot |
 | img | if imgname is not hscode |

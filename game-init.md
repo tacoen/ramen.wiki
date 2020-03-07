@@ -1,5 +1,6 @@
 # Game Init
 
+[[Home]] | [[index]]
 
 ## Init level
 
@@ -90,4 +91,4 @@ So, Everything defined in init level, was not mean to be renpy a storeable, Its 
 * In `label` after gamestart, you could use `$ mc.score += 100` to rewarding player with score, and it will be save.
 
 
-
+[[Home]] | [[index]]
