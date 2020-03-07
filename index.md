@@ -1,6 +1,7 @@
 # Ramen Syntax Index
 
 [[Home]] | [[Syntax Index|index]]
+
 Generated inside renpy using ramen dev-tools: ramendoc().
 
 ## Class
