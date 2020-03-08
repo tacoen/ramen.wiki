@@ -2,9 +2,8 @@
 
 
 
----
-
-[[Home]] | [[Syntax Index|index]] | [[Function|func]]Base: [[ramen_object]]
+[[Home]] | [[Syntax Index|index]] | [[Function|func]]
+Base: [[ramen_object]]
 ### init
 
 
@@ -59,7 +58,5 @@ obj.use(item_id,who=None)
 ```
 
 
-
----
 
 [[Home]] | [[Syntax Index|index]] | [[Function|func]]

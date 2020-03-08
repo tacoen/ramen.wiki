@@ -2,9 +2,8 @@
 
 
 
----
-
-[[Home]] | [[Syntax Index|index]] | [[Function|func]]Base: [[ramen_object]]
+[[Home]] | [[Syntax Index|index]] | [[Function|func]]
+Base: [[ramen_object]]
 
 
 ### load
@@ -17,7 +16,5 @@ obj.load(id=None,**kwargs)
 ```
 
 
-
----
 
 [[Home]] | [[Syntax Index|index]] | [[Function|func]]

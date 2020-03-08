@@ -17,6 +17,4 @@
  * [[worldtime]]
 
 
----
-
 [[Home]] | [[Syntax Index|index]] | [[Function|func]]

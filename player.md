@@ -2,9 +2,8 @@
 
 
 
----
-
-[[Home]] | [[Syntax Index|index]] | [[Function|func]]Base: [[ramen_object]]
+[[Home]] | [[Syntax Index|index]] | [[Function|func]]
+Base: [[ramen_object]]
 
 
 ### banking
@@ -73,7 +72,5 @@ obj.set_limit(key,value=None)
 
 see: ramu.limit()
 
-
----
 
 [[Home]] | [[Syntax Index|index]] | [[Function|func]]

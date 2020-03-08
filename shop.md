@@ -2,9 +2,8 @@
 
 
 
----
-
-[[Home]] | [[Syntax Index|index]] | [[Function|func]]Base: [[ramen_object]]
+[[Home]] | [[Syntax Index|index]] | [[Function|func]]
+Base: [[ramen_object]]
 
 
 ### add
@@ -105,7 +104,5 @@ obj.sell(item,price,cash=True)
 ```
 
 
-
----
 
 [[Home]] | [[Syntax Index|index]] | [[Function|func]]

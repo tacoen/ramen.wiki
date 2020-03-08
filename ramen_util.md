@@ -2,9 +2,8 @@
 
 
 
----
-
 [[Home]] | [[Syntax Index|index]] | [[Function|func]]
+
 
 ### buy
 
@@ -341,7 +340,5 @@ obj.toggle(what,sfx=True)
 ```
 
 
-
----
 
 [[Home]] | [[Syntax Index|index]] | [[Function|func]]

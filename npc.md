@@ -2,9 +2,8 @@
 
 
 
----
-
-[[Home]] | [[Syntax Index|index]] | [[Function|func]]Base: [[ramen_object]]
+[[Home]] | [[Syntax Index|index]] | [[Function|func]]
+Base: [[ramen_object]]
 
 Create a npc object. NPC, Non Player Character. a character of your renpy's visual novel. 
 
@@ -251,7 +250,5 @@ obj.spriteanim(name=None,list=None,tick=0.25)
 ```
 
 
-
----
 
 [[Home]] | [[Syntax Index|index]] | [[Function|func]]

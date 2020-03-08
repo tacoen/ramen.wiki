@@ -2,9 +2,8 @@
 
 
 
----
-
-[[Home]] | [[Syntax Index|index]] | [[Function|func]]### init
+[[Home]] | [[Syntax Index|index]] | [[Function|func]]
+### init
 
 
 *Syntax and default parameters:*
@@ -71,7 +70,5 @@ obj.set_pass()
 ```
 
 
-
----
 
 [[Home]] | [[Syntax Index|index]] | [[Function|func]]
