@@ -19,4 +19,4 @@
 
 ---
 
-[[Home]] | [[Syntax Index|index]]
+[[Home]] | [[Syntax Index|index]] | [[Function|func]]

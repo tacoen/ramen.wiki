@@ -1,8 +1,10 @@
 # player
 
-[[Home]] | [[Syntax Index|index]]
 
-Base: [[ramen_object]]
+
+---
+
+[[Home]] | [[Syntax Index|index]] | [[Function|func]]Base: [[ramen_object]]
 
 
 ### banking
@@ -74,4 +76,4 @@ see: ramu.limit()
 
 ---
 
-[[Home]] | [[Syntax Index|index]]
+[[Home]] | [[Syntax Index|index]] | [[Function|func]]

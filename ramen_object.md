@@ -1,8 +1,10 @@
 # ramen_object
 
-[[Home]] | [[Syntax Index|index]]
 
-### init
+
+---
+
+[[Home]] | [[Syntax Index|index]] | [[Function|func]]### init
 
 
 *Syntax and default parameters:*
@@ -152,4 +154,4 @@ See: [[uiobj example|game-hud]]
 
 ---
 
-[[Home]] | [[Syntax Index|index]]
+[[Home]] | [[Syntax Index|index]] | [[Function|func]]

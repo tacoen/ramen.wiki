@@ -1,8 +1,10 @@
 # WorldTime
 
-[[Home]] | [[Syntax Index|index]]
 
 
+---
+
+[[Home]] | [[Syntax Index|index]] | [[Function|func]]
 Ramen use python datetime for it's game. It also support strftime(format) method, to create a string representing the time under the control of an explicit format string. 
 
 ``` python
@@ -127,4 +129,4 @@ populate the attribute, so we can use it in game.
 
 ---
 
-[[Home]] | [[Syntax Index|index]]
+[[Home]] | [[Syntax Index|index]] | [[Function|func]]

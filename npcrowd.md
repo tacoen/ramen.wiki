@@ -1,8 +1,10 @@
 # npcrowd
 
-[[Home]] | [[Syntax Index|index]]
 
-Base: [[ramen_object]]
+
+---
+
+[[Home]] | [[Syntax Index|index]] | [[Function|func]]Base: [[ramen_object]]
 
 
 ### load
@@ -40,4 +42,4 @@ obj.meet(who,label=None,d=None)
 
 ---
 
-[[Home]] | [[Syntax Index|index]]
+[[Home]] | [[Syntax Index|index]] | [[Function|func]]

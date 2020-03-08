@@ -1,8 +1,10 @@
 # phone
 
-[[Home]] | [[Syntax Index|index]]
 
-Base: [[ramen_object]]
+
+---
+
+[[Home]] | [[Syntax Index|index]] | [[Function|func]]Base: [[ramen_object]]
 
 
 ### hide
@@ -40,4 +42,4 @@ obj.pickup(appname=False)
 
 ---
 
-[[Home]] | [[Syntax Index|index]]
+[[Home]] | [[Syntax Index|index]] | [[Function|func]]
