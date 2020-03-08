@@ -11,6 +11,19 @@
 obj = event(id,label,**kwargs)
 ```
 
+Create and set an event
+
+``` python
+event_test = event( 'test', 'white_room',
+    day=2,
+    hour=9,
+    sun=1,
+    require={
+        'hygiene': 2
+        },
+    call='eventest'
+    )
+```
 
 
 ### is_pass

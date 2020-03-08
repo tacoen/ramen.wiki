@@ -2,7 +2,7 @@
 
 Renpy according me, a modular approach.
 
-## Example:
+## Reference:
 
  * [[Syntax Index|index]]
 
