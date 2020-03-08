@@ -1,0 +1,210 @@
+
+
+### ambient
+
+File: ambient/ambient.rpy
+
+ * ramen_ambient(what=None)
+
+
+### asv-bucket
+
+File: asv/asv-bucket.rpy
+
+ * rai_bucket_param()
+ * rai_bucket_worldtime()
+ * rai_event_param(obj_id, var=None)
+
+
+### asv-npc
+
+File: asv/asv-npc.rpy
+
+ * rai_profile(obj_id, var=None)
+ * rai_asset_npc(obj_id, var=None)
+ * rai_testpose(img)
+
+
+### asv-ramen
+
+File: asv/asv-ramen.rpy
+
+ * rai_ramen_ico()
+ * rai_ramen_vars()
+ * rai_ramen_gui()
+
+
+### asv-scene
+
+File: asv/asv-scene.rpy
+
+ * rai_asset_scene(obj_id, var=None)
+ * rai_scenetest(obj_id, tag)
+
+
+### asv
+
+File: asv/asv.rpy
+
+ * ramen_ai_menu()
+ * rai_viewertab(tab)
+ * rai_routecontent(tab, obj_id, view, var)
+ * rai_param(obj_id, var=None)
+ * rai_menu(tab)
+ * rai_asset_npc(obj_id, var=None)
+ * rai_testpose(img)
+ * rai_ctlheader(title=None)
+
+
+### atm
+
+File: atm/atm.rpy
+
+ * atm(dscr=None)
+ * atm_pin(text)
+ * atm_balance()
+ * atm_payment()
+ * atm_withdrawn()
+ * atm_mainmenu()
+
+
+### hud-define
+
+File: hud/hud-define.rpy
+
+ * hc_debug(msg)
+ * hc_hbar_pos(obj, topic, val, sty, tcolor="#fff", legend=True, xy=(24,config.screen_height-200))
+ * hc_hbar(obj, topic, val, sty, tcolor="#000", legend=True)
+ * hc_tbar(element,title='')
+
+
+### hud
+
+File: hud/hud.rpy
+
+ * hud_toolbar()
+ * hud_status()
+ * hud_init()
+ * hud_stats()
+ * hud_inventory()
+ * hbox_item(what,value)
+ * hc_item(item)
+ * hud_legend()
+
+
+### taskme
+
+File: 1-task/taskme.rpy
+
+ * phone_app_task(data=False)
+
+
+### money
+
+File: 3-money/money.rpy
+
+ * phone_app_money(data=False)
+
+
+### relationme
+
+File: 5-relation/relationme.rpy
+
+ * smp_app_relationme()
+ * smp_app_relationme_glance(who)
+ * smp_app_relationme_details(who)
+
+
+### phone
+
+File: 7-phone/phone.rpy
+
+ * smp_app_phone()
+
+
+### phone-call
+
+File: sphone/phone-call.rpy
+
+ * phone_incoming_notice(who)
+
+
+### phone
+
+File: sphone/phone.rpy
+
+ * smp_backbutton(bucket, title='')
+ * smp_ui(apps=None)
+ * smp_main(apps=None)
+ * smp_item(a)
+
+
+### tv
+
+File: asset/tv.rpy
+
+ * tvshow(list,s=3,loop=True)
+ * tv(obj,what,channel=None,length=None,second=3,loop=True)
+
+
+### c_puzzle
+
+File: c_puzzle/c_puzzle.rpy
+
+ * cable_puzzle(rp)
+ * rowpuzzle(vars='co')
+
+
+### 010-commons
+
+File: ramen/010-commons.rpy
+
+ * bar_example()
+ * ramen_woclock()
+ * ramen_vsdisplay(img, sec=1, bounce=False)
+ * scene_mapping(obj, scene_id, img=None, overlays=None, shortcut_position=None,ambient=None)
+ * scene_shortcut(scene_id, shorts, position=None)
+ * _iblays(obj_id, vars, ontop)
+ * _overlays(obj_id, vars, ontop=False)
+ * ingame_notify(msg='', icoram=None, who=None)
+
+
+### 200-inventory-shop
+
+File: ramen/200-inventory-shop.rpy
+
+ * shop_ui(obj)
+ * shop_item(obj, item, width=180)
+
+
+### screens
+
+File: theme/screens.rpy
+
+ * say(who, what)
+ * input(prompt)
+ * choice(items)
+ * quick_menu()
+ * real_quick_menu()
+ * navigation()
+ * main_menu()
+ * game_menu(title, scroll=None, yinitial=0.0)
+ * about()
+ * save()
+ * load()
+ * file_slots(title)
+ * preferences()
+ * history()
+ * help()
+ * keyboard_help()
+ * mouse_help()
+ * gamepad_help()
+ * confirm(message, yes_action, no_action)
+ * skip_indicator()
+ * notify(message)
+ * nvl(dialogue, items=None)
+ * nvl_dialogue(dialogue)
+ * quick_menu()
+
+
+[[Home]] | [[Syntax Index|index]] | [[Function|func]]

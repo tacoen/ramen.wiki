@@ -16,17 +16,6 @@ obj.buy(price)
 
 
 
-### coba
-
-
-*Syntax and default parameters:*
-
-``` python
-obj.coba(x,a=1,b=2,c=3)
-```
-
-
-
 ### color_Brighten
 
 
