@@ -14,6 +14,8 @@ Renpy according me, a modular approach.
 
  * [[scene|game-scene]]
  * [[uiobj|game-hud]]
+ * [[function|func]]
+ * [[screens|screen]]
 
 ---
 
