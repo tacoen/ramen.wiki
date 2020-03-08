@@ -5,6 +5,8 @@ Renpy according me, a modular approach.
 ## Reference:
 
  * [[Syntax Index|index]]
+ * [[Function List|func]]
+ * [[Screens List|screen]]
 
 ## Howto:
 
@@ -14,9 +16,7 @@ Renpy according me, a modular approach.
 
  * [[scene|game-scene]]
  * [[uiobj|game-hud]]
- * [[function|func]]
- * [[screens|screen]]
-
+ 
 ---
 
 [[Home]] | [[Syntax Index|index]]
