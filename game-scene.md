@@ -1,7 +1,5 @@
 # Scenery example
 
-[[Home]] | [[Syntax Index|index]]
-
 ``` python
 
 init python:
@@ -78,7 +76,3 @@ label sdemo_f1_r2:
     jump ramen_scene_map
 
 ```
-
----
-
-[[Home]] | [[Syntax Index|index]]

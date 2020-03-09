@@ -1,8 +1,5 @@
 # uiobj example
 
-[[Home]] | [[Syntax Index|index]]
-
-
 ``` python
 
 init -98 python:
@@ -302,7 +299,3 @@ init python:
     config.overlay_screens.append("hud_init")
 
 ```
-
----
-
-[[Home]] | [[Syntax Index|index]]

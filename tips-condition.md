@@ -1,5 +1,3 @@
-[[Home]] | [[Syntax Index|index]]
-
 # DRY, Eventually
 
 Don't Repeat Yourself. Branched it eventually.
@@ -50,8 +48,3 @@ label start:
    * create alternatives for multiple story lines. (what if...)
         
 And, thats renpy according me.
-
-
----
-
-[[Home]] | [[Syntax Index|index]]

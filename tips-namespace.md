@@ -1,5 +1,3 @@
-[[Home]] | [[Syntax Index|index]]
-
 # Namespace
 
 **From wikipedia**: In computing, a namespace is a set of symbols that are used to organize objects of various kinds, so that these objects may be referred to by name. A namespace ensures that all the identifiers within it have unique names so that they can be easily identified.
@@ -75,6 +73,3 @@ See: [[game-npc]]
 
 Just like [[npc]], both [[npc]] and [[scenery]] class is base on [[ramen_object]] class
 
----
-
-[[Home]] | [[Syntax Index|index]]
