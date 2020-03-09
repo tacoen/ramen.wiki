@@ -16,4 +16,4 @@ obj.setdata(what,**kwargs)
 
 
 
-[[Home]] | [[Syntax Index|index]] | [[Function|func]]
+[[Home]] | [[Syntax Index|index]] | [[Function|function]]

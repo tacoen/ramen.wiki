@@ -17,4 +17,4 @@ obj.load(id=None,**kwargs)
 
 
 
-[[Home]] | [[Syntax Index|index]] | [[Function|func]]
+[[Home]] | [[Syntax Index|index]] | [[Function|function]]

@@ -340,4 +340,4 @@ obj.toggle(what,sfx=True)
 
 
 
-[[Home]] | [[Syntax Index|index]] | [[Function|func]]
+[[Home]] | [[Syntax Index|index]] | [[Function|function]]

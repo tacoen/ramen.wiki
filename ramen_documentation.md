@@ -105,4 +105,4 @@ obj.write(mdfile,strs)
 
 
 
-[[Home]] | [[Syntax Index|index]] | [[Function|func]]
+[[Home]] | [[Syntax Index|index]] | [[Function|function]]

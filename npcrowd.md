@@ -39,4 +39,4 @@ obj.meet(who,label=None,d=None)
 
 
 
-[[Home]] | [[Syntax Index|index]] | [[Function|func]]
+[[Home]] | [[Syntax Index|index]] | [[Function|function]]

@@ -210,4 +210,4 @@ File: theme/theme/screens.rpy
 
 
 
-[[Home]] | [[Syntax Index|index]] | [[Function|func]]
+[[Home]] | [[Syntax Index|index]] | [[Function|function]]

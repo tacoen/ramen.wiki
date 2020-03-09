@@ -126,4 +126,4 @@ populate the attribute, so we can use it in game.
 
 
 
-[[Home]] | [[Syntax Index|index]] | [[Function|func]]
+[[Home]] | [[Syntax Index|index]] | [[Function|function]]
