@@ -105,7 +105,7 @@ When you 'jump lake', you move the story to location lake, and it's always in ni
 label start:
     scene lake
     show frog
-    "Once upon a time, there is a frog in the lake."
+    "[lake.condition], there is a [frog.condition] in the lake."
 ```
 
  * create a world
