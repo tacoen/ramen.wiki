@@ -12,7 +12,7 @@ Renpy according me, a modular approach. It is renpy framework to help you creati
 
 Say, we create a npc named `Lucy`
 
-<table><td><td>
+<table><tr><td>
 
 ### Scenario 1
 
