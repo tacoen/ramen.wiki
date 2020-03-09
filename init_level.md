@@ -3,7 +3,7 @@
 Ramen init level inspection
 
 | level | code | file |
- | ---- | ---- | ---- |
+| ---- | ---- | ---- |
 | -208 | python | ramen/200-function.rpy |
 | -205 | python | ramen/200-worldtime.rpy |
 | -204 | python | ramen/200-ramenobject.rpy |
