@@ -45,11 +45,11 @@ $ ln -s asset \myrenpy\ramen\game\asset
 
 Now you shall see:
 
-  +-- ladymoo/
-	+-- game/
-		+ ramen/
-		+ theme/
-		+ asset/
+	+-- ladymoo/
+		+-- game/
+			+ ramen/
+			+ theme/
+			+ asset/
 
 
 Along with the file that came from renpy launcher.
