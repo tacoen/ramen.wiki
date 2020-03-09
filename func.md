@@ -3,17 +3,19 @@
 
 #### atm_drawn
 
+#### cpuzzle_vars
+
 #### ico
 
    Translate Ramen Ico Webfont 
-
-#### mval
 
 #### phone_is_dialing
 
 #### phone_is_hangup
 
 #### rai_dict_unpack
+
+#### rai_mval
 
 #### ramen_ambient
 
@@ -60,8 +62,6 @@ Every 2 hours, reduce `hygiene` and `vital` from `mc.stat`
 #### ramendoc_ndx
 
 #### ramendoc_screen
-
-#### rp_vars
 
 #### smp_comboclose
 
