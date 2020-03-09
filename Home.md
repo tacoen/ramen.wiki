@@ -9,20 +9,20 @@ Renpy according me, a modular approach. It is renpy framework to help you creati
 
 ## tips
 
- * [[tips-condition|DRY, Eventually]]
- * [[tips-namespace|Namespace]]
+ * [[DRY, Eventually|tips-condition]]
+ * [[Namespace|tips-namespace]]
 
 
 ## howto
 
- * [[howto-plugins|How to make plugins-alike]]
+ * [[How to make plugins-alike|howto-plugins]]
 
 
 ## game
 
- * [[game-hud|uiobj example]]
- * [[game-init|Game Init]]
- * [[game-scene|Scenery example]]
+ * [[uiobj example|game-hud]]
+ * [[Game Init|game-init]]
+ * [[Scenery example|game-scene]]
 
 
 
