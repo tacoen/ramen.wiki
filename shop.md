@@ -105,4 +105,4 @@ obj.sell(item,price,cash=True)
 
 
 
-[[Home]] | [[Syntax Index|index]] | [[Function|function]]
+[[Home]] | [[Class Index|index]] | [[Function|function]]

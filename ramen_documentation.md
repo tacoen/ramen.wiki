@@ -68,6 +68,17 @@ obj.getfunc()
 
 
 
+### mdindex
+
+
+*Syntax and default parameters:*
+
+``` python
+obj.mdindex(what,str)
+```
+
+
+
 ### setting
 
 
@@ -105,4 +116,4 @@ obj.write(mdfile,strs)
 
 
 
-[[Home]] | [[Syntax Index|index]] | [[Function|function]]
+[[Home]] | [[Class Index|index]] | [[Function|function]]

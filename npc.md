@@ -251,4 +251,4 @@ obj.spriteanim(name=None,list=None,tick=0.25)
 
 
 
-[[Home]] | [[Syntax Index|index]] | [[Function|function]]
+[[Home]] | [[Class Index|index]] | [[Function|function]]

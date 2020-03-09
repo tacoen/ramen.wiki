@@ -1,32 +1,22 @@
-# Ramen
+#Ramen
+Renpy according me, a modular approach. It is renpy framework to help you creating of visual novell game
 
-Renpy according me, a modular approach. It is renpy framework to help you creating of visual novell game.
 
- * Use [[namespace|tips-namespace]]
- * DRY! Make in [[Eventually|tips-condition]]/conditionallly
- * waypoint location mapping
+## tips
 
-|||---|||
+ * [[tips-condition|tips-condition]] * [[tips-namespace|tips-namespace]]
 
-## Reference:
+## howto
 
- * [[Syntax Index|index]]
- * [[Function List|func]]
- * [[Screens List|screen]]
+ * [[howto-plugins|howto-plugins]]
 
-|||---|||
-## Howto and tips:
+## game
 
- * [[How ramen being init|game-init]] 
- * [[Make it Conditional|tips-condition]] 
+ * [[game-hud|game-hud]] * [[game-init|game-init]] * [[game-scene|game-scene]]
 
-|||---|||
-## Example:
 
- * [[scene|game-scene]]
- * [[uiobj|game-hud]]
- 
 ---
 
 
-[[Home]] | [[Syntax Index|index]]
+
+[[Home]] | [[Class Index|index]] | [[Function|function]]

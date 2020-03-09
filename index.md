@@ -1,4 +1,4 @@
-# Syntax Index
+# Class Index
 
  * [[container]]
  * [[event]]
@@ -22,4 +22,4 @@
 
 
 
-[[Home]] | [[Syntax Index|index]] | [[Function|function]]
+[[Home]] | [[Class Index|index]] | [[Function|function]]

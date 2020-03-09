@@ -59,4 +59,4 @@ obj.use(item_id,who=None)
 
 
 
-[[Home]] | [[Syntax Index|index]] | [[Function|function]]
+[[Home]] | [[Class Index|index]] | [[Function|function]]

@@ -122,4 +122,4 @@ obj.shortcut(id=None,**kwargs)
 
 
 
-[[Home]] | [[Syntax Index|index]] | [[Function|function]]
+[[Home]] | [[Class Index|index]] | [[Function|function]]
