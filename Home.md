@@ -16,40 +16,40 @@ Say, we create a npc named `Lucy`
 
 You character `lucy` defined anywhere in 'game/'
 
-+-- lucy.rpy
-+-- lucy/
-    +-- 01.webp
-    +-- 02.webp
-    +-- 03.webp
-    +-- sprite/
-        +-- d1.webp
-        +-- d2.webp
-        +-- d3.webp
-    +-- expression/
-        +-- smile.webp
-        +-- frown.webp
-        +-- idle.webp
+    +-- lucy.rpy
+    +-- lucy/
+        +-- 01.webp
+        +-- 02.webp
+        +-- 03.webp
+        +-- sprite/
+            +-- d1.webp
+            +-- d2.webp
+            +-- d3.webp
+        +-- expression/
+            +-- smile.webp
+            +-- frown.webp
+            +-- idle.webp
         
 
 ### Scenario 2
 
-You put all npc in npc/
+You put all npc in `npc/` where `lucy` is:
 
-+-- npc/
-+-- lucy/
-    +-- lucy.rpy
-    +-- pose/
-        +-- 01.webp
-        +-- 02.webp
-        +-- 03.webp
-    +-- sprite/
-        +-- d1.webp
-        +-- d2.webp
-        +-- d3.webp
-    +-- expression/
-        +-- smile.webp
-        +-- frown.webp
-        +-- idle.webp
+    +-- npc/
+    +-- lucy/
+        +-- lucy.rpy
+        +-- pose/
+            +-- 01.webp
+            +-- 02.webp
+            +-- 03.webp
+        +-- sprite/
+            +-- d1.webp
+            +-- d2.webp
+            +-- d3.webp
+        +-- expression/
+            +-- smile.webp
+            +-- frown.webp
+            +-- idle.webp
 
 
 ### Inside your game
