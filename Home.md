@@ -108,17 +108,17 @@ label start:
     "Once upon a time, there is a frog in the lake."
 ```
 
-    * create a world
-        * use timing system
-        * scene use condition
-    * create a npc
-        * conditional pose
-        * random routine dialog
-        * facial expression / gesture
-        * conditional dialog
-        * make them little bit smarter
-    * evaluate your story 
-    * create alternatives for multiple story lines.
+ * create a world
+   * use timing system
+   * scene use condition
+ * create a npc
+   * conditional pose
+   * random routine dialog
+   * facial expression / gesture
+   * conditional dialog
+   * make them little bit smarter
+ * evaluate your story 
+   * create alternatives for multiple story lines.
         
 And, thats renpy according me.
 
