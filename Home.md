@@ -1,5 +1,5 @@
 #Ramen
-Renpy according me, a modular approach. It is renpy framework to help you creating of visual novell game
+Renpy according me, a modular approach. It is renpy framework to help you creating of visual novell game.
 
 ## Reference:
 
@@ -9,26 +9,20 @@ Renpy according me, a modular approach. It is renpy framework to help you creati
 
 ## tips
 
- * [[tips-condition|DRY, Eventually
-]]
- * [[tips-namespace|Namespace
-]]
+ * [[tips-condition|DRY, Eventually]]
+ * [[tips-namespace|Namespace]]
 
 
 ## howto
 
- * [[howto-plugins|How to make plugins-alike:
-]]
+ * [[howto-plugins|How to make plugins-alike]]
 
 
 ## game
 
- * [[game-hud|uiobj example
-]]
- * [[game-init|Game Init
-]]
- * [[game-scene|Scenery example
-]]
+ * [[game-hud|uiobj example]]
+ * [[game-init|Game Init]]
+ * [[game-scene|Scenery example]]
 
 
 
