@@ -47,9 +47,9 @@ Now you shall see:
 
 	+-- ladymoo/
 		+-- game/
-			+ ramen/
-			+ theme/
-			+ asset/
+			+ -- ramen/
+			+ -- theme/
+			+ -- asset/
 
 
 Along with the file that came from renpy launcher.
