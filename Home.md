@@ -1,4 +1,4 @@
-# Ramen Wiki
+# Ramen
 
 Renpy according me, a modular approach. It is renpy framework to help you creating of visual novell game.
 
@@ -76,5 +76,6 @@ You put all npc in npc/
  * [[uiobj|game-hud]]
  
 ---
+
 
 [[Home]] | [[Syntax Index|index]]
