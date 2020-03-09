@@ -30,7 +30,7 @@ obj.build()
 *Syntax and default parameters:*
 
 ``` python
-obj.class_index(filename,ndx,ndx_str,footer)
+obj.class_index(filename,ndx,ndx_st,footer)
 ```
 
 
@@ -41,7 +41,7 @@ obj.class_index(filename,ndx,ndx_str,footer)
 *Syntax and default parameters:*
 
 ``` python
-obj.collect(what,str)
+obj.collect(what,st)
 ```
 
 
@@ -68,13 +68,24 @@ obj.getfunc()
 
 
 
+### geth1
+
+
+*Syntax and default parameters:*
+
+``` python
+obj.geth1(mdfile)
+```
+
+
+
 ### mdindex
 
 
 *Syntax and default parameters:*
 
 ``` python
-obj.mdindex(what,str)
+obj.mdindex(what,st)
 ```
 
 
@@ -96,7 +107,7 @@ obj.setting(**kwagrs)
 *Syntax and default parameters:*
 
 ``` python
-obj.wrapper(strs)
+obj.wrapper(sts)
 ```
 
 
@@ -107,7 +118,7 @@ obj.wrapper(strs)
 *Syntax and default parameters:*
 
 ``` python
-obj.write(mdfile,strs)
+obj.write(mdfile,sts)
 ```
 
 
