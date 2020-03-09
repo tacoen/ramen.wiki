@@ -1,8 +1,4 @@
 # ramen_object
-
-
-
-[[Home]] | [[Syntax Index|index]] | [[Function|func]]
 ### init
 
 
@@ -149,6 +145,10 @@ obj.ui_set(noparam=False,**kwargs)
 
 Set the 'ramen_object' as `uiobj`. it can be retrieved by `obj.ui`. `uiobj` was base on `rn_obj`.
 See: [[uiobj example|game-hud]]
+
+
+---
+
 
 
 [[Home]] | [[Syntax Index|index]] | [[Function|func]]

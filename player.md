@@ -1,8 +1,4 @@
 # player
-
-
-
-[[Home]] | [[Syntax Index|index]] | [[Function|func]]
 Base: [[ramen_object]]
 
 
@@ -71,6 +67,10 @@ obj.set_limit(key,value=None)
 ```
 
 see: ramu.limit()
+
+
+---
+
 
 
 [[Home]] | [[Syntax Index|index]] | [[Function|func]]

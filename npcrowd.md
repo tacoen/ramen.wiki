@@ -1,8 +1,4 @@
 # npcrowd
-
-
-
-[[Home]] | [[Syntax Index|index]] | [[Function|func]]
 Base: [[ramen_object]]
 
 
@@ -36,6 +32,10 @@ obj.makenpc_image(who)
 ``` python
 obj.meet(who,label=None,d=None)
 ```
+
+
+
+---
 
 
 

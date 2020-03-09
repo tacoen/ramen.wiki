@@ -1,9 +1,5 @@
 # WorldTime
 
-
-
-[[Home]] | [[Syntax Index|index]] | [[Function|func]]
-
 Ramen use python datetime for it's game. It also support strftime(format) method, to create a string representing the time under the control of an explicit format string. 
 
 ``` python
@@ -124,6 +120,10 @@ populate the attribute, so we can use it in game.
 | cond | 'sword' + 'tword' list used mostly in renpy's conditionswitch | 
 | dayplay | the day of your game time | 
 | cycle | day of dayplay in 25 days, 2 cycle is 50 |
+
+
+---
+
 
 
 [[Home]] | [[Syntax Index|index]] | [[Function|func]]

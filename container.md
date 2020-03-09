@@ -1,10 +1,6 @@
 # container
 
 
-
-[[Home]] | [[Syntax Index|index]] | [[Function|func]]
-
-
 ### setdata
 
 
@@ -13,6 +9,10 @@
 ``` python
 obj.setdata(what,**kwargs)
 ```
+
+
+
+---
 
 
 

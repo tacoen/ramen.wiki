@@ -1,8 +1,4 @@
 # phone
-
-
-
-[[Home]] | [[Syntax Index|index]] | [[Function|func]]
 Base: [[ramen_object]]
 
 
@@ -36,6 +32,10 @@ obj.load(id=None,**kwargs)
 ``` python
 obj.pickup(appname=False)
 ```
+
+
+
+---
 
 
 

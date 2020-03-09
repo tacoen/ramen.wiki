@@ -1,8 +1,4 @@
 # item
-
-
-
-[[Home]] | [[Syntax Index|index]] | [[Function|func]]
 Base: [[ramen_object]]
 
 
@@ -25,6 +21,10 @@ obj.icon()
 ``` python
 obj.load(id=None,**kwargs)
 ```
+
+
+
+---
 
 
 

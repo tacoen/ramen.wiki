@@ -1,8 +1,4 @@
 # shop
-
-
-
-[[Home]] | [[Syntax Index|index]] | [[Function|func]]
 Base: [[ramen_object]]
 
 
@@ -102,6 +98,10 @@ obj.rbc_clear()
 ``` python
 obj.sell(item,price,cash=True)
 ```
+
+
+
+---
 
 
 

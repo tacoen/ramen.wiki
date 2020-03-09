@@ -1,10 +1,6 @@
 # ramen_util
 
 
-
-[[Home]] | [[Syntax Index|index]] | [[Function|func]]
-
-
 ### buy
 
 
@@ -337,6 +333,10 @@ obj.theme_image(where,what)
 ``` python
 obj.toggle(what,sfx=True)
 ```
+
+
+
+---
 
 
 

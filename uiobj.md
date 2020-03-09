@@ -1,8 +1,4 @@
 # uiobj
-
-
-
-[[Home]] | [[Syntax Index|index]] | [[Function|func]]
 Base: [[ramen_object]]
 
 
@@ -14,6 +10,10 @@ Base: [[ramen_object]]
 ``` python
 obj.load(id=None,**kwargs)
 ```
+
+
+
+---
 
 
 
