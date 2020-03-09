@@ -10,6 +10,7 @@ Renpy according me, a modular approach. It is renpy framework to help you creati
 ## Tips
 
  * [[DRY, Eventually|tips-condition]]
+ * [[Developing with ramen|tips-develope]]
  * [[Namespace|tips-namespace]]
 
 
