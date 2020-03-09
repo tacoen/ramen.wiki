@@ -119,6 +119,9 @@ label beach_extending:
 
 ### Tips
 
-  1. What the init level
+  1. Watch the init level, extending one shall lower than the original one, so renpy could detect them.
   2. Each label can only be extended one time. If label 'beach' has 'beach_extending' it stop there.
-  3. `$ goto('beach','chapter1')` is `jump beach`
+  3. `$ goto('beach','chapter1')` is `jump beach` but without checking if there is a 'beach_extending'
+
+
+A modular approach!
