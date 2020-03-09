@@ -159,7 +159,6 @@ File: c_puzzle/c_puzzle.rpy
 
 File: ramen/010-commons.rpy
 
- * bar_example()
  * ramen_woclock()
  * ramen_vsdisplay(img, sec=1, bounce=False)
  * scene_mapping(obj, scene_id, img=None, overlays=None, shortcut_position=None,ambient=None)

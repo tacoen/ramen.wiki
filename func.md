@@ -19,6 +19,14 @@
 
 #### ramen_ambient
 
+   It's a shortcut to
+
+``` python
+$ renpy.show_screen('ramen_ambient',what=what)
+```
+
+See [[Ambient|asset-ambient]]
+
 #### ramen_cot
 
    Cost of time. Make game harder using `rbc.tick` 

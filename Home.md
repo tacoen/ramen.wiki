@@ -10,7 +10,16 @@ Renpy according me, a modular approach.
 
 ## Howto:
 
- * [[How ramen being init|game-init]] 
+ * [[How ramen being init|howto-init]] 
+ * [[How ramen being init|howto-init]] 
+
+### Asset
+
+Ramen Asset its a plug-ins for your renpy's games
+
+ * [[Ambient|asset-ambient]]
+ * [[HUD|asset-hud]]
+
 
 ## Example:
 
