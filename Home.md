@@ -83,7 +83,7 @@ Just like [[npc]], both [[npc]] and [[scenery]] class is base on [[ramen_object]
 
 ## DRY, Eventually
 
-Don't Repeat Yourself. Branche it eventually.
+Don't Repeat Yourself. Branched it eventually.
 
 If you build a some games with renpy, you should be aware of `start`. a special labels where your game start. There is a reason why it named `start` not `home` or `base`, because renpy label was a event, and you start within a event, not a locations. It's programmatically.
 
@@ -120,7 +120,7 @@ label start:
     * evaluate your story 
     * create alternatives for multiple story lines.
         
-
+And, thats renpy according me.
 
 
 
