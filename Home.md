@@ -12,28 +12,25 @@ Renpy according me, a modular approach. It is renpy framework to help you creati
 
 Say, we create a npc named `Lucy`
 
-<table><tr><td>
+### Scenario 1
 
-    ### Scenario 1
+You character `lucy` defined anywhere in 'game/'
 
-    You character `lucy` defined anywhere in 'game/'
-
-    .
-    +-- lucy.rpy
-    +-- lucy/
-        +-- 01.webp
-        +-- 02.webp
-        +-- 03.webp
-        +-- sprite/
-            +-- d1.webp
-            +-- d2.webp
-            +-- d3.webp
-        +-- expression/
-            +-- smile.webp
-            +-- frown.webp
-            +-- idle.webp
+.
++-- lucy.rpy
++-- lucy/
+    +-- 01.webp
+    +-- 02.webp
+    +-- 03.webp
+    +-- sprite/
+        +-- d1.webp
+        +-- d2.webp
+        +-- d3.webp
+    +-- expression/
+        +-- smile.webp
+        +-- frown.webp
+        +-- idle.webp
         
-</td><td>        
 
 ### Scenario 2
 
@@ -57,8 +54,7 @@ You put all npc in npc/
         +-- idle.webp
 
 
-</td></tr></table>
-
+### Inside your game
 
 ``` python
     init -1 python:
