@@ -111,12 +111,13 @@ label start:
  * create a world
    * use timing system/
    * scene use condition (dark when is night, bright when is midday, etc.)
+   * use ambient
  * create a npc
-   * conditional pose (uh, a sexy frog)
+   * conditional pose (uh, a sexy frog at night, lazy frog in the morning.)
    * random routine dialog (she say hi, she greets, she do gossip)
    * facial expression / gesture (happy, inlove, hate)
    * conditional dialog (when it's night, he sleepy)
-   * make them little bit smarter (that frog can read my mind.)
+   * make them little bit smarter (Shit! that frog can read my mind.)
  * evaluate your story 
    * create alternatives for multiple story lines. (what if...)
         
