@@ -1,4 +1,4 @@
-# Syntax Index
+# Class Index
 
  * [[container]]
  * [[event]]
@@ -8,6 +8,7 @@
  * [[npcrowd]]
  * [[phone]]
  * [[player]]
+ * [[ramen_documentation]]
  * [[ramen_object]]
  * [[ramen_util]]
  * [[rn_obj]]
@@ -17,4 +18,8 @@
  * [[worldtime]]
 
 
-[[Home]] | [[Syntax Index|index]] | [[Function|func]]
+---
+
+
+
+[[Home]] | [[Class Index|index]] | [[Function|function]]

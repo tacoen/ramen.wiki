@@ -1,8 +1,4 @@
 # event
-
-
-
-[[Home]] | [[Syntax Index|index]] | [[Function|func]]
 ### init
 
 
@@ -71,4 +67,8 @@ obj.set_pass()
 
 
 
-[[Home]] | [[Syntax Index|index]] | [[Function|func]]
+---
+
+
+
+[[Home]] | [[Class Index|index]] | [[Function|function]]

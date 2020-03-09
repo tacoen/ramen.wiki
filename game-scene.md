@@ -1,7 +1,5 @@
 # Scenery example
 
-[[Home]] | [[Syntax Index|index]]
-
 ``` python
 
 init python:
@@ -79,6 +77,9 @@ label sdemo_f1_r2:
 
 ```
 
+
 ---
 
-[[Home]] | [[Syntax Index|index]]
+
+
+[[Home]] | [[Class Index|index]] | [[Function|function]]

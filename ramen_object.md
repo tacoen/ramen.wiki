@@ -1,8 +1,4 @@
 # ramen_object
-
-
-
-[[Home]] | [[Syntax Index|index]] | [[Function|func]]
 ### init
 
 
@@ -151,4 +147,8 @@ Set the 'ramen_object' as `uiobj`. it can be retrieved by `obj.ui`. `uiobj` was 
 See: [[uiobj example|game-hud]]
 
 
-[[Home]] | [[Syntax Index|index]] | [[Function|func]]
+---
+
+
+
+[[Home]] | [[Class Index|index]] | [[Function|function]]

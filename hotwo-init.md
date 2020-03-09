@@ -1,10 +1,5 @@
 # Game Init
 
-
-[[Home]] | [[Syntax Index|index]]
-
----
-
 ## Init level
 
 For them who are new in python and renpy. This is important.
@@ -94,6 +89,9 @@ So, Everything defined in init level, was not mean to be renpy a storeable, Its 
 * In `label` after gamestart, you could use `$ mc.score += 100` to rewarding player with score, and it will be save.
 
 
+
 ---
 
-[[Home]] | [[Syntax Index|index]]
+
+
+[[Home]] | [[Class Index|index]] | [[Function|function]]

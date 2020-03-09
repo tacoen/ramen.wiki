@@ -1,8 +1,5 @@
 # uiobj example
 
-[[Home]] | [[Syntax Index|index]]
-
-
 ``` python
 
 init -98 python:
@@ -303,6 +300,9 @@ init python:
 
 ```
 
+
 ---
 
-[[Home]] | [[Syntax Index|index]]
+
+
+[[Home]] | [[Class Index|index]] | [[Function|function]]
