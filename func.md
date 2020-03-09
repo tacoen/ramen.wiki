@@ -3,15 +3,9 @@
 
 #### atm_drawn
 
-#### cost_of_time
-
-#### gui_propCollect
-
-#### hud_toggle
-
 #### ico
 
-#### mdwrite
+   Translate Ramen Ico Webfont 
 
 #### mval
 
@@ -23,11 +17,25 @@
 
 #### ramen_ambient
 
+#### ramen_cot
+
+   Cost of time. Make game harder using `rbc.tick` 
+
+#### Example:
+
+``` python
+    ramen_cot(2,hygiene=0.5,vital=0.25)
+```
+
+Every 2 hours, reduce `hygiene` and `vital` from `mc.stat`
+
 #### ramen_dev
 
 #### ramen_event_isoccur
 
 #### ramen_event_occuring
+
+#### ramen_hud_toggle
 
 #### ramen_ingamenotify
 
@@ -37,6 +45,8 @@
 
 #### ramen_phone_dering
 
+#### ramendev_gui_propCollect
+
 #### ramendoc
 
 #### ramendoc_class
@@ -45,13 +55,13 @@
 
    bikin ini
 
+#### ramendoc_mdwrite
+
 #### ramendoc_ndx
 
 #### ramendoc_screen
 
 #### rp_vars
-
-#### sceneimg
 
 #### smp_comboclose
 
