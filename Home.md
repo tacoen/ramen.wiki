@@ -109,16 +109,16 @@ label start:
 ```
 
  * create a world
-   * use timing system
-   * scene use condition
+   * use timing system/
+   * scene use condition (dark when is night, bright when is midday, etc.)
  * create a npc
-   * conditional pose
-   * random routine dialog
-   * facial expression / gesture
-   * conditional dialog
-   * make them little bit smarter
+   * conditional pose (uh, a sexy frog)
+   * random routine dialog (she say hi, she greets, she do gossip)
+   * facial expression / gesture (happy, inlove, hate)
+   * conditional dialog (when it's night, he sleepy)
+   * make them little bit smarter (that frog can read my mind.)
  * evaluate your story 
-   * create alternatives for multiple story lines.
+   * create alternatives for multiple story lines. (what if...)
         
 And, thats renpy according me.
 
