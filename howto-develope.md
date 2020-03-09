@@ -19,7 +19,6 @@ After this step you will see 'ramen' inside your renpy launcher. You should rest
 
 ## 2. Create your project using renpy launcher, let said we call it "ladymoo"; a visual novel of lady who moo. :)
 
-
 Inside that project ('\myrenpy\ladymoo\game'), make a softlink to ramen
 
 windows:
@@ -42,7 +41,6 @@ $ ln -s asset \myrenpy\ramen\game\asset
 
 `theme` and `asset` are optional
 
-
 Now you shall see:
 
 	+-- ladymoo/
@@ -51,9 +49,7 @@ Now you shall see:
 			+ -- theme/
 			+ -- asset/
 
-
 Along with the file that came from renpy launcher.
-
 
 If you use 'theme`, please delete 'screen.rpy' and 'gui.rpy', which now inside 'theme/'
 
@@ -62,11 +58,9 @@ Please copy 'define.rpy' from 'ramen/' which you need to nuts and bolts your ram
 
 That's it.
 
-
 ## 3. Updating ramen
 
 When you need to update your ramen clone.
-
 
 ```
 $ cd ramen/game
@@ -75,9 +69,7 @@ $ git pull origin master
 ```
 
 
-
 ---
 
 
-
-[[Home]] | [[Class Index|index]] | [[Function|function]]
+[[Home]] | [[Class Index|index]] | [[Function|function]] | [[Init level|init_level]]

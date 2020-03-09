@@ -1,6 +1,5 @@
 # Function
 
-
 #### atm_drawn
 
 #### cpuzzle_vars
@@ -29,7 +28,7 @@ See [[Ambient|asset-ambient]]
 
 #### ramen_cot
 
-   Cost of time. Make game harder using `rbc.tick` 
+   Cost of time. Make game harder using `rbc.tick`
 
 #### Example:
 
@@ -61,9 +60,7 @@ Every 2 hours, reduce `hygiene` and `vital` from `mc.stat`
 
 #### start_guicollect
 
-
 ---
 
 
-
-[[Home]] | [[Class Index|index]] | [[Function|function]]
+[[Home]] | [[Class Index|index]] | [[Function|function]] | [[Init level|init_level]]

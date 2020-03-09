@@ -17,9 +17,7 @@
  * [[uiobj]]
  * [[worldtime]]
 
-
 ---
 
 
-
-[[Home]] | [[Class Index|index]] | [[Function|function]]
+[[Home]] | [[Class Index|index]] | [[Function|function]] | [[Init level|init_level]]

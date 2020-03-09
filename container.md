@@ -1,8 +1,6 @@
 # container
 
-
 ### setdata
-
 
 *Syntax and default parameters:*
 
@@ -11,9 +9,7 @@ obj.setdata(what,**kwargs)
 ```
 
 
-
 ---
 
 
-
-[[Home]] | [[Class Index|index]] | [[Function|function]]
+[[Home]] | [[Class Index|index]] | [[Function|function]] | [[Init level|init_level]]

@@ -2,7 +2,6 @@
 Base: [[ramen_object]]
 ### init
 
-
 *Syntax and default parameters:*
 
 ``` python
@@ -10,9 +9,7 @@ obj = inventory(store,max=24)
 ```
 
 
-
 ### add
-
 
 *Syntax and default parameters:*
 
@@ -21,9 +18,7 @@ obj.add(item)
 ```
 
 
-
 ### drop
-
 
 *Syntax and default parameters:*
 
@@ -32,9 +27,7 @@ obj.drop(item_id)
 ```
 
 
-
 ### transfer
-
 
 *Syntax and default parameters:*
 
@@ -43,9 +36,7 @@ obj.transfer(item_id,store=storage)
 ```
 
 
-
 ### use
-
 
 *Syntax and default parameters:*
 
@@ -54,9 +45,7 @@ obj.use(item_id,who=None)
 ```
 
 
-
 ---
 
 
-
-[[Home]] | [[Class Index|index]] | [[Function|function]]
+[[Home]] | [[Class Index|index]] | [[Function|function]] | [[Init level|init_level]]

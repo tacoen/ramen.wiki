@@ -1,9 +1,7 @@
 # phone
 Base: [[ramen_object]]
 
-
 ### hide
-
 
 *Syntax and default parameters:*
 
@@ -12,9 +10,7 @@ obj.hide()
 ```
 
 
-
 ### load
-
 
 *Syntax and default parameters:*
 
@@ -23,9 +19,7 @@ obj.load(id=None,**kwargs)
 ```
 
 
-
 ### pickup
-
 
 *Syntax and default parameters:*
 
@@ -34,9 +28,7 @@ obj.pickup(appname=False)
 ```
 
 
-
 ---
 
 
-
-[[Home]] | [[Class Index|index]] | [[Function|function]]
+[[Home]] | [[Class Index|index]] | [[Function|function]] | [[Init level|init_level]]

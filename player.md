@@ -1,9 +1,7 @@
 # player
 Base: [[ramen_object]]
 
-
 ### banking
-
 
 *Syntax and default parameters:*
 
@@ -12,9 +10,7 @@ obj.banking(ammount=0,where=bank,to=cash)
 ```
 
 
-
 ### gain
-
 
 *Syntax and default parameters:*
 
@@ -23,9 +19,7 @@ obj.gain(what,value=1)
 ```
 
 
-
 ### load
-
 
 *Syntax and default parameters:*
 
@@ -34,9 +28,7 @@ obj.load(id=None,**kwargs)
 ```
 
 
-
 ### newname
-
 
 *Syntax and default parameters:*
 
@@ -45,9 +37,7 @@ obj.newname(name,lastname)
 ```
 
 
-
 ### pay
-
 
 *Syntax and default parameters:*
 
@@ -56,9 +46,7 @@ obj.pay(where,ammount)
 ```
 
 
-
 ### set_limit
-
 
 *Syntax and default parameters:*
 
@@ -68,9 +56,7 @@ obj.set_limit(key,value=None)
 
 see: ramu.limit()
 
-
 ---
 
 
-
-[[Home]] | [[Class Index|index]] | [[Function|function]]
+[[Home]] | [[Class Index|index]] | [[Function|function]] | [[Init level|init_level]]

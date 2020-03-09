@@ -1,7 +1,7 @@
 # npc
 Base: [[ramen_object]]
 
-Create a npc object. NPC, Non Player Character. a character of your renpy's visual novel. 
+Create a npc object. NPC, Non Player Character. a character of your renpy's visual novel.
 
 ## How to Create a NPC
 
@@ -24,7 +24,7 @@ game/mia/part/
 
 ### python code
 
-``` python 
+``` python
 mia = npc('mia',name='Mia',lastname='Oranama')
 mia.spriteanim('dance',('s0','s1','s3','s4','s3'),(0.25,1,1,1,1))
 mia.set_phonenum()
@@ -40,9 +40,7 @@ show mia dance
 ```
 
 
-
 ### chat_usingjson
-
 
 *Syntax and default parameters:*
 
@@ -51,9 +49,7 @@ obj.chat_usingjson(key=None,use_pose=True,file=None,pose=None)
 ```
 
 
-
 ### create_sideimage
-
 
 *Syntax and default parameters:*
 
@@ -62,9 +58,7 @@ obj.create_sideimage(img,temp_img,tag)
 ```
 
 
-
 ### define_byfile
-
 
 *Syntax and default parameters:*
 
@@ -74,9 +68,7 @@ obj.define_byfile(main=None)
 
 Called by init or load.
 
-
 ### dialing
-
 
 *Syntax and default parameters:*
 
@@ -85,9 +77,7 @@ obj.dialing()
 ```
 
 
-
 ### extend
-
 
 *Syntax and default parameters:*
 
@@ -97,9 +87,7 @@ obj.extend()
 
 Extend the character object.
 
-
 ### gain
-
 
 *Syntax and default parameters:*
 
@@ -109,9 +97,7 @@ obj.gain(what=None,value=1)
 
 Set the character stats within its limits
 
-
 ### get_stat
-
 
 *Syntax and default parameters:*
 
@@ -121,9 +107,7 @@ obj.get_stat()
 
 All characters store their stat inside `player`(mc). if its not defined, it will be loaded from `defaults`
 
-
 ### load
-
 
 *Syntax and default parameters:*
 
@@ -157,9 +141,7 @@ show joan hi
 joan "Hi, everyone! My name is [joan.name]."
 ```
 
-
 ### onphone
-
 
 *Syntax and default parameters:*
 
@@ -168,9 +150,7 @@ obj.onphone(state=False)
 ```
 
 
-
 ### phonein
-
 
 *Syntax and default parameters:*
 
@@ -179,9 +159,7 @@ obj.phonein(what=label,jl=None,jsonkey=None)
 ```
 
 
-
 ### phoneout
-
 
 *Syntax and default parameters:*
 
@@ -190,9 +168,7 @@ obj.phoneout(what=None,jl=None,jsonkey=None)
 ```
 
 
-
 ### play_audio
-
 
 *Syntax and default parameters:*
 
@@ -201,9 +177,7 @@ obj.play_audio(name=None)
 ```
 
 
-
 ### play_video
-
 
 *Syntax and default parameters:*
 
@@ -212,9 +186,7 @@ obj.play_video(name=None,loops=-1)
 ```
 
 
-
 ### set_phonenum
-
 
 *Syntax and default parameters:*
 
@@ -223,9 +195,7 @@ obj.set_phonenum(fourdig=None)
 ```
 
 
-
 ### set_stat
-
 
 *Syntax and default parameters:*
 
@@ -235,9 +205,7 @@ obj.set_stat(**kwargs)
 
 Set the character stats (dup?)
 
-
 ### spriteanim
-
 
 *Syntax and default parameters:*
 
@@ -246,9 +214,7 @@ obj.spriteanim(name=None,list=None,tick=0.25)
 ```
 
 
-
 ---
 
 
-
-[[Home]] | [[Class Index|index]] | [[Function|function]]
+[[Home]] | [[Class Index|index]] | [[Function|function]] | [[Init level|init_level]]

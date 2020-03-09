@@ -1,15 +1,13 @@
 
 ### ambient
 
-
-File: asset/ambient/ambient/ambient.rpy
+File: asset/ambient/ambient.rpy
 
  * ramen_ambient(what=None)
 
 ### asv-bucket
 
-
-File: asset/asv/asv/asv-bucket.rpy
+File: asset/asv/asv-bucket.rpy
 
  * rai_bucket_param()
  * rai_bucket_worldtime()
@@ -17,8 +15,7 @@ File: asset/asv/asv/asv-bucket.rpy
 
 ### asv-npc
 
-
-File: asset/asv/asv/asv-npc.rpy
+File: asset/asv/asv-npc.rpy
 
  * rai_profile(obj_id, var=None)
  * rai_asset_npc(obj_id, var=None)
@@ -26,8 +23,7 @@ File: asset/asv/asv/asv-npc.rpy
 
 ### asv-ramen
 
-
-File: asset/asv/asv/asv-ramen.rpy
+File: asset/asv/asv-ramen.rpy
 
  * rai_ramen_ico()
  * rai_ramen_vars()
@@ -35,16 +31,14 @@ File: asset/asv/asv/asv-ramen.rpy
 
 ### asv-scene
 
-
-File: asset/asv/asv/asv-scene.rpy
+File: asset/asv/asv-scene.rpy
 
  * rai_asset_scene(obj_id, var=None)
  * rai_scenetest(obj_id, tag)
 
 ### asv
 
-
-File: asset/asv/asv/asv.rpy
+File: asset/asv/asv.rpy
 
  * ramen_ai_menu()
  * rai_viewertab(tab)
@@ -57,8 +51,7 @@ File: asset/asv/asv/asv.rpy
 
 ### atm
 
-
-File: asset/atm/atm/atm.rpy
+File: asset/atm/atm.rpy
 
  * atm(dscr=None)
  * atm_pin(text)
@@ -69,8 +62,7 @@ File: asset/atm/atm/atm.rpy
 
 ### hud-define
 
-
-File: asset/hud/hud/hud-define.rpy
+File: asset/hud/hud-define.rpy
 
  * hc_debug(msg)
  * hc_hbar_pos(obj, topic, val, sty, tcolor="#fff", legend=True, xy=(24,config.screen_height-200))
@@ -79,8 +71,7 @@ File: asset/hud/hud/hud-define.rpy
 
 ### hud
 
-
-File: asset/hud/hud/hud.rpy
+File: asset/hud/hud.rpy
 
  * hud_toolbar()
  * hud_status()
@@ -91,24 +82,27 @@ File: asset/hud/hud/hud.rpy
  * hc_item(item)
  * hud_legend()
 
+### ramendoc
+
+File: asset/ramendoc/ramendoc.rpy
+
+ * rai_ramen_compile_md()
+
 ### taskme
 
-
-File: asset/sphone/apps/1-task/1-task/taskme.rpy
+File: asset/sphone/apps/1-task/taskme.rpy
 
  * phone_app_task(data=False)
 
 ### money
 
-
-File: asset/sphone/apps/3-money/3-money/money.rpy
+File: asset/sphone/apps/3-money/money.rpy
 
  * phone_app_money(data=False)
 
 ### relationme
 
-
-File: asset/sphone/apps/5-relation/5-relation/relationme.rpy
+File: asset/sphone/apps/5-relation/relationme.rpy
 
  * smp_app_relationme()
  * smp_app_relationme_glance(who)
@@ -116,22 +110,19 @@ File: asset/sphone/apps/5-relation/5-relation/relationme.rpy
 
 ### phone
 
-
-File: asset/sphone/apps/7-phone/7-phone/phone.rpy
+File: asset/sphone/apps/7-phone/phone.rpy
 
  * smp_app_phone()
 
 ### phone-call
 
-
-File: asset/sphone/sphone/phone-call.rpy
+File: asset/sphone/phone-call.rpy
 
  * phone_incoming_notice(who)
 
 ### phone
 
-
-File: asset/sphone/sphone/phone.rpy
+File: asset/sphone/phone.rpy
 
  * smp_backbutton(bucket, title='')
  * smp_ui(apps=None)
@@ -140,31 +131,25 @@ File: asset/sphone/sphone/phone.rpy
 
 ### tv
 
+File: asset/tv.rpy
 
-File: asset/asset/tv.rpy
-
- * tvshow(list,s=3,loop=True)
- * tv(obj,what,channel=None,length=None,second=3,loop=True)
+ * tvshow(list, s=3, loop=True)
+ * tv(obj, what, channel=None, length=None, second=3, loop=True)
 
 ### c_puzzle
 
-
-File: minigames/c_puzzle/c_puzzle/c_puzzle.rpy
+File: minigames/c_puzzle/c_puzzle.rpy
 
  * cable_puzzle(rp)
  * rowpuzzle(vars='co')
 
 ### 010-commons
 
+File: ramen/010-commons.rpy
 
-<<<<<<< HEAD
-=======
-File: ramen/ramen/010-commons.rpy
-
->>>>>>> 479ecf2e0aca87e6d76a369d1444fceaf79de5a0
  * ramen_woclock()
  * ramen_vsdisplay(img, sec=1, bounce=False)
- * scene_mapping(obj, scene_id, img=None, overlays=None, shortcut_position=None,ambient=None)
+ * scene_mapping(obj, scene_id, img=None, overlays=None, shortcut_position=None, ambient=None)
  * scene_shortcut(scene_id, shorts, position=None)
  * _iblays(obj_id, vars, ontop)
  * _overlays(obj_id, vars, ontop=False)
@@ -172,16 +157,14 @@ File: ramen/ramen/010-commons.rpy
 
 ### 200-inventory-shop
 
-
-File: ramen/ramen/200-inventory-shop.rpy
+File: ramen/200-inventory-shop.rpy
 
  * shop_ui(obj)
  * shop_item(obj, item, width=180)
 
 ### screens
 
-
-File: theme/theme/screens.rpy
+File: theme/screens.rpy
 
  * say(who, what)
  * input(prompt)
@@ -208,9 +191,7 @@ File: theme/theme/screens.rpy
  * nvl_dialogue(dialogue)
  * quick_menu()
 
-
 ---
 
 
-
-[[Home]] | [[Class Index|index]] | [[Function|function]]
+[[Home]] | [[Class Index|index]] | [[Function|function]] | [[Init level|init_level]]

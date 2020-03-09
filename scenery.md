@@ -6,9 +6,7 @@ Base: [[ramen_object]]
 See: [[scene example|game-scene]]
 
 
-
 ### imagemaping
-
 
 *Syntax and default parameters:*
 
@@ -20,7 +18,7 @@ Create and return imagemap for `scene_mapping` (screen) from `obj.map`
 
 Ref: https://www.renpy.org/doc/html/screens.html#imagemap-statements
 
-The action will be called in using this order 
+The action will be called in using this order
 
   - True if label `obj_floor_hscode` exist
   - True if label `obj_hscode` exist
@@ -31,9 +29,7 @@ The action will be called in using this order
   - True if label `ramen_scene_keyfunc` exist
   - False
 
-
 ### load
-
 
 *Syntax and default parameters:*
 
@@ -42,9 +38,7 @@ obj.load(id=None,**kwargs)
 ```
 
 
-
 ### mazing
-
 
 *Syntax and default parameters:*
 
@@ -63,7 +57,7 @@ Maze setup for scenery imagemap
 ``` python:
 
 mansion = scenery(id='mansion',main='f0')
-    
+
 mansion.mazing(
     floor=['f0','f1' ],
     hs = {
@@ -75,7 +69,7 @@ mansion.mazing(
 ```
 
 | Keyword | Mark |
-| ---- | ---- | 
+| ---- | ---- |
 | (x,y) | top,left pixel position for the hotspot image |
 | key/func | map, goto or yours own custom functions |
 | hscode | imgname for hotspot |
@@ -83,9 +77,7 @@ mansion.mazing(
 
 `mazing` will create `obj.map`
 
-
 ### random_image
-
 
 *Syntax and default parameters:*
 
@@ -94,9 +86,7 @@ obj.random_image(prefix,scope=None)
 ```
 
 
-
 ### scene_call
-
 
 *Syntax and default parameters:*
 
@@ -106,9 +96,7 @@ obj.scene_call(what,id,f,d)
 
 See: [imagemaping](#imagemaping)
 
-
 ### shortcut
-
 
 *Syntax and default parameters:*
 
@@ -117,9 +105,7 @@ obj.shortcut(id=None,**kwargs)
 ```
 
 
-
 ---
 
 
-
-[[Home]] | [[Class Index|index]] | [[Function|function]]
+[[Home]] | [[Class Index|index]] | [[Function|function]] | [[Init level|init_level]]

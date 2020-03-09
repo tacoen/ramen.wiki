@@ -27,7 +27,6 @@ init python:
             }
         )
 
-
 label scenery_demo:
 
     $ rbc.setdata('scene_map',id='sdemo',f='f0',d='f0')
@@ -77,9 +76,7 @@ label sdemo_f1_r2:
 
 ```
 
-
 ---
 
 
-
-[[Home]] | [[Class Index|index]] | [[Function|function]]
+[[Home]] | [[Class Index|index]] | [[Function|function]] | [[Init level|init_level]]
