@@ -28,7 +28,9 @@ We love DLC!
 
 In this version (1.0) You could extending a npc, scenery, and events.
 
-### Original release: Chapter 1 - Beach
+### Chapter 1 - Beach
+
+This your original release
 
 
 ```
@@ -64,6 +66,8 @@ label beach:
 * you could only see east and west on the beach
 
 ### DLC: Chapter 2 - Hotel
+
+This is your DLC
 
 
 ```	
