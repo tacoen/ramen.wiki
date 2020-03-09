@@ -3,22 +3,22 @@ Renpy according me, a modular approach. It is renpy framework to help you creati
 
 ## Reference:
 
- * [[Syntax Index|index]]
+ * [[Class Index|index]]
  * [[Function List|function]]
  * [[Screens List|screen]]
 
-## tips
+## Tips
 
  * [[DRY, Eventually|tips-condition]]
  * [[Namespace|tips-namespace]]
 
 
-## howto
+## Howto
 
  * [[How to make plugins-alike|howto-plugins]]
 
 
-## game
+## Example
 
  * [[uiobj example|game-hud]]
  * [[Game Init|game-init]]
