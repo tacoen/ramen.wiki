@@ -80,7 +80,7 @@ obj.cycle(current,list)
 obj.fn_ezy(file,ext=[u'.jpg', u'.png', u'.webp'])
 ```
 
-Get renpy.loadable [file] base on last-seen [extension-list]
+Get renpy.loadable [file] base on last-seen [ext] extension-list
 
 
 ### fn_files
@@ -117,6 +117,16 @@ obj.fn_info(f)
 ```
 
 Get and extract the file information of the [file] as dict
+
+f = "e:/yourproject/game/npc/girls_of_90/alpha/lucy smile.png"
+
+| key | mark | example |
+| ---- | ---- | ---- |
+| file | filename | lucy smile.png | 
+| name | name | lucy smile | 
+| ext | extension | png |
+| dir  | where the file was | npc/girl_of_90 | " 
+| path | path | alpha |
 
 
 ### get_profilepic
