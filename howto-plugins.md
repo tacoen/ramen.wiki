@@ -1,3 +1,6 @@
+[[Home]] | [[Syntax Index|index]]
+
+# How to make plugins-alike:
 
 Say we want to make **asset-viewer** plugins for [[ramen|Home]]
 
@@ -17,3 +20,7 @@ init python:
 init -196 python:
 
 ```
+
+
+---
+[[Home]] | [[Syntax Index|index]]
