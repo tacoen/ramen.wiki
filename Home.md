@@ -16,7 +16,6 @@ Say, we create a npc named `Lucy`
 
 You character `lucy` defined anywhere in 'game/'
 
-.
 +-- lucy.rpy
 +-- lucy/
     +-- 01.webp
@@ -36,7 +35,6 @@ You character `lucy` defined anywhere in 'game/'
 
 You put all npc in npc/
 
-.
 +-- npc/
 +-- lucy/
     +-- lucy.rpy
