@@ -85,7 +85,7 @@ obj.geth1(mdfile)
 *Syntax and default parameters:*
 
 ``` python
-obj.mdindex(what,st,suffix=_wraped)
+obj.mdindex(what,st)
 ```
 
 
