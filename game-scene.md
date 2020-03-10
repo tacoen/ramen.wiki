@@ -78,5 +78,3 @@ label sdemo_f1_r2:
 
 ---
 
-
-[[Home]] | [[Class Index|index]] | [[Function|function]] | [[Init level|init_level]]

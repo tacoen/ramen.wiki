@@ -30,5 +30,3 @@ obj.meet(who,label=None,d=None)
 
 ---
 
-
-[[Home]] | [[Class Index|index]] | [[Function|function]] | [[Init level|init_level]]

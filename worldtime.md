@@ -109,5 +109,3 @@ populate the attribute, so we can use it in game.
 
 ---
 
-
-[[Home]] | [[Class Index|index]] | [[Function|function]] | [[Init level|init_level]]

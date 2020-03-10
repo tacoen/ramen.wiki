@@ -93,5 +93,3 @@ So, Everything defined in init level, was not mean to be renpy a storeable, Its 
 
 ---
 
-
-[[Home]] | [[Class Index|index]] | [[Function|function]] | [[Init level|init_level]]

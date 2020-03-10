@@ -71,5 +71,3 @@ $ git pull origin master
 
 ---
 
-
-[[Home]] | [[Class Index|index]] | [[Function|function]] | [[Init level|init_level]]

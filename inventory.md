@@ -47,5 +47,3 @@ obj.use(item_id,who=None)
 
 ---
 
-
-[[Home]] | [[Class Index|index]] | [[Function|function]] | [[Init level|init_level]]

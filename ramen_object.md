@@ -123,5 +123,3 @@ See: [[uiobj example|game-hud]]
 
 ---
 
-
-[[Home]] | [[Class Index|index]] | [[Function|function]] | [[Init level|init_level]]

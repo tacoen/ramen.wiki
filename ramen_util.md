@@ -279,5 +279,3 @@ obj.toggle(what,sfx=True)
 
 ---
 
-
-[[Home]] | [[Class Index|index]] | [[Function|function]] | [[Init level|init_level]]

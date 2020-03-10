@@ -107,5 +107,3 @@ obj.shortcut(id=None,**kwargs)
 
 ---
 
-
-[[Home]] | [[Class Index|index]] | [[Function|function]] | [[Init level|init_level]]

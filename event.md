@@ -59,5 +59,3 @@ obj.set_pass()
 
 ---
 
-
-[[Home]] | [[Class Index|index]] | [[Function|function]] | [[Init level|init_level]]

@@ -62,5 +62,3 @@ Every 2 hours, reduce `hygiene` and `vital` from `mc.stat`
 
 ---
 
-
-[[Home]] | [[Class Index|index]] | [[Function|function]] | [[Init level|init_level]]

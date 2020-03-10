@@ -112,5 +112,3 @@ obj.write(mdfile,sts)
 
 ---
 
-
-[[Home]] | [[Class Index|index]] | [[Function|function]] | [[Init level|init_level]]

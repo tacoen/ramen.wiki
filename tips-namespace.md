@@ -75,5 +75,3 @@ Just like [[npc]], both [[npc]] and [[scenery]] class is base on [[ramen_object]
 
 ---
 
-
-[[Home]] | [[Class Index|index]] | [[Function|function]] | [[Init level|init_level]]

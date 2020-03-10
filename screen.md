@@ -155,6 +155,12 @@ File: ramen/010-commons.rpy
  * _overlays(obj_id, vars, ontop=False)
  * ingame_notify(msg='', icoram=None, who=None)
 
+### 100-npc
+
+File: ramen/100-npc.rpy
+
+ * ramen_npc_expression(img,atl)
+
 ### 200-inventory-shop
 
 File: ramen/200-inventory-shop.rpy
@@ -193,5 +199,3 @@ File: theme/screens.rpy
 
 ---
 
-
-[[Home]] | [[Class Index|index]] | [[Function|function]] | [[Init level|init_level]]

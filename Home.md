@@ -27,5 +27,3 @@ Renpy according me, a modular approach. It is renpy framework to help you creati
 
 ---
 
-
-[[Home]] | [[Class Index|index]] | [[Function|function]] | [[Init level|init_level]]

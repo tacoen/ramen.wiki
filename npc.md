@@ -8,18 +8,20 @@ Create a npc object. NPC, Non Player Character. a character of your renpy's visu
 ### Namespace
 
 ``` bash
-game/mia/mia.rpy
-game/mia/sprite/s0.png
-game/mia/sprite/s1.png
-game/mia/sprite/s2.png
-game/mia/sprite/s3.png
-game/mia/sprite/s4.png
-game/mia/pose/smile.jpg
-game/mia/pose/sad.jpg
-game/mia/pose/bored.jpg
-game/mia/audio/
-game/mia/video/
-game/mia/part/
+. mia.rpy
++ -- /sprite/
+     +-- s0.png
+     +-- s1.png
+     +-- s2.png
+     +-- s3.png
+     +-- s4.png
++-- /pose/
+     +-- smile.jpg
+     +-- sad.jpg
+     +-- bored.jpg
++-- audio/
++-- video/
++-- expression/
 ```
 
 ### python code
@@ -76,6 +78,31 @@ Called by init or load.
 obj.dialing()
 ```
 
+
+### express
+
+*Syntax and default parameters:*
+
+``` python
+obj.express(xy,expimg=None)
+```
+
+Put Expression to your NPC, inside the game.
+
+``` python
+init python:
+    tina = npc('tina')
+
+label start:
+    show tina standing
+    $ tina.express( (70,125), 'smile')
+```
+
+* 'tina standing' is faceless
+* (70,125) is (x,y) pos relative to the image
+* the size and ATL will be retrieved from 'tina standing'
+* use `None` to remove/hide it: `$ tina.express(None)`
+* the list of expressions in on `tina.expression`
 
 ### extend
 
@@ -216,5 +243,3 @@ obj.spriteanim(name=None,list=None,tick=0.25)
 
 ---
 
-
-[[Home]] | [[Class Index|index]] | [[Function|function]] | [[Init level|init_level]]
