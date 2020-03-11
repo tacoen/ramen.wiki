@@ -1,4 +1,5 @@
 
-**Collected**: [[Functions|function]] | [[label|labels]] | [[init level|init_level]]
+**Collected**: [[Functions|function]] | [[Label|labels]] | [[Init level|init_level]]
+
 **Index**: [[ Home ]] | [[Syntaxs|index]] 
 
