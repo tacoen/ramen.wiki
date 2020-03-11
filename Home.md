@@ -8,7 +8,7 @@ Renpy according me, a modular approach. It is renpy framework to help you creati
  * [[Functions|function]]
  * [[Screens|screen]]
  * [[Styles|style]]
- * [[Labels|labels]]
+ * [[Labels|label]]
  * [[Transform|transform]]
  * [[Init level|init_level]]
 
