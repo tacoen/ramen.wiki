@@ -1,4 +1,6 @@
 
+# label
+
 ### asv-ramen
 
 File: asset/asv/asv-ramen.rpy
