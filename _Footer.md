@@ -1,5 +1,12 @@
+<table><tr><td>
 
-**Collected**: [[Functions|function]] | [[Label|labels]] | [[Init level|init_level]]
+* [[Home]] 
+* [[Syntaxs|index]] 
 
-**Index**: [[Home]] | [[Syntaxs|index]] 
+</td><td>
 
+* [[Functions|function]] 
+* [[Label|labels]] 
+* [[Init level|init_level]]
+
+</td></tr></table>
