@@ -1,7 +1,6 @@
 # event
 ### init
 
-
 *Syntax and default parameters:*
 
 ``` python
@@ -22,9 +21,7 @@ event_test = event( 'test', 'white_room',
     )
 ```
 
-
 ### is_pass
-
 
 *Syntax and default parameters:*
 
@@ -33,9 +30,7 @@ obj.is_pass()
 ```
 
 
-
 ### occur
-
 
 *Syntax and default parameters:*
 
@@ -44,9 +39,7 @@ obj.occur()
 ```
 
 
-
 ### set_occur
-
 
 *Syntax and default parameters:*
 
@@ -55,9 +48,7 @@ obj.set_occur(**kwargs)
 ```
 
 
-
 ### set_pass
-
 
 *Syntax and default parameters:*
 
@@ -66,9 +57,5 @@ obj.set_pass()
 ```
 
 
-
 ---
 
-
-
-[[Home]] | [[Class Index|index]] | [[Function|function]]

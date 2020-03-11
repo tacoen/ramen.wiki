@@ -178,7 +178,6 @@ screen hud_stats():
                 for topic in sorted(hud.ui.hbar.keys()):
                     use hc_hbar(hud, topic, mc.stat[topic], style['hud']['area']['stats'], hud.ui.fgcolor[rbc.hud_set] )
 
-
 style hudinventory is empty
 
 python:
@@ -300,9 +299,5 @@ init python:
 
 ```
 
-
 ---
 
-
-
-[[Home]] | [[Class Index|index]] | [[Function|function]]

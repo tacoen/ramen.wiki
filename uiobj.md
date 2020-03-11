@@ -1,9 +1,7 @@
 # uiobj
 Base: [[ramen_object]]
 
-
 ### load
-
 
 *Syntax and default parameters:*
 
@@ -12,9 +10,5 @@ obj.load(id=None,**kwargs)
 ```
 
 
-
 ---
 
-
-
-[[Home]] | [[Class Index|index]] | [[Function|function]]

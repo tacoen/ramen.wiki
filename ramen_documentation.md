@@ -4,7 +4,6 @@ Create a md documentations from __doc__. base on pydoc but customized for renpy/
 
 ### init
 
-
 *Syntax and default parameters:*
 
 ``` python
@@ -12,20 +11,16 @@ obj = ramen_documentation(**kwagrs)
 ```
 
 
-
 ### build
-
 
 *Syntax and default parameters:*
 
 ``` python
-obj.build()
+obj.build(rprint=True)
 ```
 
 
-
 ### class_index
-
 
 *Syntax and default parameters:*
 
@@ -34,9 +29,7 @@ obj.class_index(filename,ndx,ndx_st,footer)
 ```
 
 
-
 ### collect
-
 
 *Syntax and default parameters:*
 
@@ -45,9 +38,16 @@ obj.collect(what,st)
 ```
 
 
+### collect_init
+
+*Syntax and default parameters:*
+
+``` python
+obj.collect_init(st)
+```
+
 
 ### getclass
-
 
 *Syntax and default parameters:*
 
@@ -56,9 +56,7 @@ obj.getclass()
 ```
 
 
-
 ### getfunc
-
 
 *Syntax and default parameters:*
 
@@ -67,9 +65,7 @@ obj.getfunc()
 ```
 
 
-
 ### geth1
-
 
 *Syntax and default parameters:*
 
@@ -78,9 +74,7 @@ obj.geth1(mdfile)
 ```
 
 
-
 ### mdindex
-
 
 *Syntax and default parameters:*
 
@@ -89,9 +83,7 @@ obj.mdindex(what,st)
 ```
 
 
-
 ### setting
-
 
 *Syntax and default parameters:*
 
@@ -100,9 +92,7 @@ obj.setting(**kwagrs)
 ```
 
 
-
 ### wrapper
-
 
 *Syntax and default parameters:*
 
@@ -111,9 +101,7 @@ obj.wrapper(sts)
 ```
 
 
-
 ### write
-
 
 *Syntax and default parameters:*
 
@@ -122,9 +110,5 @@ obj.write(mdfile,sts)
 ```
 
 
-
 ---
 
-
-
-[[Home]] | [[Class Index|index]] | [[Function|function]]

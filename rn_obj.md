@@ -4,7 +4,6 @@ Ramen Native Object. It's just like [[ramen_object]] but without functions. The 
 
 ### init
 
-
 *Syntax and default parameters:*
 
 ``` python
@@ -12,9 +11,7 @@ obj = rn_obj(default=False,**kwargs)
 ```
 
 
-
 ### load
-
 
 *Syntax and default parameters:*
 
@@ -24,9 +21,7 @@ obj.load(id=None,**kwargs)
 
 chain for child-class
 
-
 ### set
-
 
 *Syntax and default parameters:*
 
@@ -35,9 +30,5 @@ obj.set(**kwargs)
 ```
 
 
-
 ---
 
-
-
-[[Home]] | [[Class Index|index]] | [[Function|function]]

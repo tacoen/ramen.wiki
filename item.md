@@ -1,9 +1,7 @@
 # item
 Base: [[ramen_object]]
 
-
 ### icon
-
 
 *Syntax and default parameters:*
 
@@ -12,9 +10,7 @@ obj.icon()
 ```
 
 
-
 ### load
-
 
 *Syntax and default parameters:*
 
@@ -23,9 +19,5 @@ obj.load(id=None,**kwargs)
 ```
 
 
-
 ---
 
-
-
-[[Home]] | [[Class Index|index]] | [[Function|function]]

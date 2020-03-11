@@ -21,7 +21,6 @@ init python:
   2. Open it, find 'asv.rpa' inside 'game/'
   3. If your game build in same enviroment, like ramen framework and you consider its **dependency** enough. it will works.
 
-
 ## DLC; extending your game
 
 We love DLC!
@@ -31,7 +30,6 @@ In this version (1.0) You could extending a npc, scenery, and events.
 ### Chapter 1 - Beach
 
 This your original release
-
 
 ```
 	+-- chapter1/
@@ -69,7 +67,6 @@ label beach:
 
 This is your DLC
 
-
 ```	
 	+-- chapter2/
 	+-- alex_at_hotel.rpy
@@ -86,9 +83,7 @@ This is your DLC
 				+ angry.png
 ```
 
-
 inside 'alex_at_hotel.rpy':
-
 
 ``` python
 
@@ -96,7 +91,6 @@ init -2 python:
 	hotel = scenery('hotel')
 	alex.extend()
 	beach.extend()
-
 
 label beach_extending:
 	show scene beach north
@@ -109,13 +103,11 @@ label beach_extending:
 		"Let see the hotel":
 			jump hotel
 
-
 ```
 
 * alex can pose hapy, sad, and **angry** 
 * scene location beach and **hotel**
 * you could also go **north** and **south** in the beach
-
 
 ### Tips
 
@@ -123,12 +115,7 @@ label beach_extending:
   2. Each label can only be extended one time. If label 'beach' has 'beach_extending' it stop there.
   3. `$ goto('beach','chapter1')` is `jump beach` but without checking if there is a 'beach_extending'
 
-
 A modular approach!
-
 
 ---
 
-
-
-[[Home]] | [[Class Index|index]] | [[Function|function]]

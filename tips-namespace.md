@@ -45,7 +45,6 @@ You put all npc in `npc/` where `lucy` is:
             +-- frown.webp
             +-- idle.webp
 
-
 ### Inside your game
 
 ``` python
@@ -74,9 +73,5 @@ See: [[game-npc]]
 Just like [[npc]], both [[npc]] and [[scenery]] class is base on [[ramen_object]] class
 
 
-
 ---
 
-
-
-[[Home]] | [[Class Index|index]] | [[Function|function]]

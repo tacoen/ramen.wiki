@@ -1,4 +1,5 @@
-#Ramen
+# Ramen
+
 Renpy according me, a modular approach. It is renpy framework to help you creating of visual novell game.
 
 ## Reference:
@@ -12,12 +13,10 @@ Renpy according me, a modular approach. It is renpy framework to help you creati
  * [[DRY, Eventually|tips-condition]]
  * [[Namespace|tips-namespace]]
 
-
 ## Howto
 
  * [[Developing with ramen|howto-develope]]
  * [[Plugins and DLC|howto-plugins]]
-
 
 ## Example
 
@@ -26,9 +25,5 @@ Renpy according me, a modular approach. It is renpy framework to help you creati
  * [[Scenery example|game-scene]]
 
 
-
 ---
 
-
-
-[[Home]] | [[Class Index|index]] | [[Function|function]]

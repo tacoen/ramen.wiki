@@ -1,9 +1,7 @@
 # shop
 Base: [[ramen_object]]
 
-
 ### add
-
 
 *Syntax and default parameters:*
 
@@ -12,9 +10,7 @@ obj.add(item)
 ```
 
 
-
 ### buy
-
 
 *Syntax and default parameters:*
 
@@ -23,9 +19,7 @@ obj.buy(item)
 ```
 
 
-
 ### cart
-
 
 *Syntax and default parameters:*
 
@@ -34,9 +28,7 @@ obj.cart(item_id,check=False)
 ```
 
 
-
 ### checkout
-
 
 *Syntax and default parameters:*
 
@@ -45,9 +37,7 @@ obj.checkout()
 ```
 
 
-
 ### in_rbc
-
 
 *Syntax and default parameters:*
 
@@ -56,9 +46,7 @@ obj.in_rbc(what)
 ```
 
 
-
 ### load
-
 
 *Syntax and default parameters:*
 
@@ -67,9 +55,7 @@ obj.load(default=False,**kwargs)
 ```
 
 
-
 ### rbc
-
 
 *Syntax and default parameters:*
 
@@ -78,9 +64,7 @@ obj.rbc(what,add=True)
 ```
 
 
-
 ### rbc_clear
-
 
 *Syntax and default parameters:*
 
@@ -89,9 +73,7 @@ obj.rbc_clear()
 ```
 
 
-
 ### sell
-
 
 *Syntax and default parameters:*
 
@@ -100,9 +82,5 @@ obj.sell(item,price,cash=True)
 ```
 
 
-
 ---
 
-
-
-[[Home]] | [[Class Index|index]] | [[Function|function]]

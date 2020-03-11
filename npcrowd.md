@@ -1,9 +1,7 @@
 # npcrowd
 Base: [[ramen_object]]
 
-
 ### load
-
 
 *Syntax and default parameters:*
 
@@ -12,9 +10,7 @@ obj.load(id=None,**kwargs)
 ```
 
 
-
 ### makenpc_image
-
 
 *Syntax and default parameters:*
 
@@ -23,9 +19,7 @@ obj.makenpc_image(who)
 ```
 
 
-
 ### meet
-
 
 *Syntax and default parameters:*
 
@@ -34,9 +28,5 @@ obj.meet(who,label=None,d=None)
 ```
 
 
-
 ---
 
-
-
-[[Home]] | [[Class Index|index]] | [[Function|function]]
