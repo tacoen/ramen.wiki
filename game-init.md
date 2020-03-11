@@ -18,6 +18,8 @@ For them who are new in python and renpy. This is important.
  * You can create `npc` from -99 to 0. Unless its require something that should defined bellow its init number
  * If you dig the renpy source-code you shall find that renpy use < -1000 as their init level.
 
+See: [Ramen Init Level|init_level], which created by ramendoc()
+
 ref: https://www.renpy.org/dev-doc/html/python.html#init-offset-statement
 
 ## Game Defined
