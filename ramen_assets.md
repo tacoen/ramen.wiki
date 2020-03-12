@@ -40,7 +40,7 @@ Set the component, and to get the component use _component.
 
 ``` python
 
-ramen_asset.component(
+ram.component(
     'asv',
     title = "Ramen Object Inspector",
     version = "1.0",
