@@ -1,1 +1,2 @@
-73.05.606
+ [[Home]] | [[Syntaxs|index]] | [[Functions|function]] 
+ 
