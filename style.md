@@ -7,8 +7,7 @@
 | asset/atm/atm.rpy | atm is default<br>atm_frame<br>atm_text is abel_font<br>atm_button is gui_button<br>atm_button_text is atm_text |
 | asset/hud/hud-define.rpy | hud is default<br>hud_toolbar<br>hud_icon is icoram<br>hud_icon_text is icoram<br>hud_sunico is icoram<br>hud_sunico_text is icoram<br>hud_text is gui_text<br>hud_score is default<br>hud_score_text is abel_font<br>hud_label is abel_font<br>hud_title is abel_font |
 | asset/hud/hud.rpy | hudinventory is empty |
-| asset/sphone/phone-call.rpy | phone_notif is default<br>phone_notif_text is abel_font<br>phone_notif_frame<br>phone_notif_name is phone_notif_text<br>phone_btn<br>phone_btn_text is abel_font<br>phone_btn_green_text is abel_font<br>phone_btn_red_text is abel_font<br>phone_btn_green is phone_btn<br>phone_btn_red is phone_btn |
-| asset/sphone/phone.rpy | phone_ui is default<br>phone_ui_text is abel_font<br>style['smp']['area']['display'] |
+| asset/sphone/phone.rpy | smp_ui is default<br>smp_ui_text is abel_font<br>style['smp']['area']['display']<br>phone_notif is default<br>phone_notif_text is abel_font<br>phone_notif_frame<br>phone_notif_name is phone_notif_text<br>phone_btn<br>phone_btn_text is abel_font<br>phone_btn_green_text is abel_font<br>phone_btn_red_text is abel_font<br>phone_btn_green is phone_btn<br>phone_btn_red is phone_btn |
 | ramen/010-commons.rpy | shortcut_icon is icoram<br>shortcut_icon_text is icoram<br>shortcut is gui_text<br>shortcut_text is default<br>ingame_notify_frame<br>ingame_notify_text<br>ingame_notify_icon is ram_ico |
 | ramen/200-inventory-shop.rpy | shopui_button |
 | ramen/200-ramenobject.rpy | style[self.id] |

@@ -116,12 +116,6 @@ File: asset/sphone/apps/7-phone/phone.rpy
 
  * smp_app_phone()
 
-### phone-call
-
-File: asset/sphone/phone-call.rpy
-
- * phone_incoming_notice(who)
-
 ### phone
 
 File: asset/sphone/phone.rpy
@@ -130,10 +124,11 @@ File: asset/sphone/phone.rpy
  * smp_ui(apps=None)
  * smp_main(apps=None)
  * smp_item(a)
+ * phone_incoming_notice(who)
 
 ### tv
 
-File: asset/tv.rpy
+File: asset/tv/tv.rpy
 
  * tvshow(list, s=3, loop=True)
  * tv(obj, what, channel=None, length=None, second=3, loop=True)

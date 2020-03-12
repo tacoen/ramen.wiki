@@ -29,7 +29,6 @@ File: demo/npc.rpy
 
 File: demo/scene.rpy
 
- * ramen_test
  * demo
  * demo_scenery
  * demo_floor1
@@ -70,6 +69,7 @@ File: ramen/100-scene.rpy
 File: /script.rpy
 
  * start
+ * other
 
 ---
 

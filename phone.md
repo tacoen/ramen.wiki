@@ -1,6 +1,9 @@
 # phone
 Base: [[ramen_object]]
 
+phone class is deprecated, use ramen_object instead
+
+
 ### hide
 
 *Syntax and default parameters:*

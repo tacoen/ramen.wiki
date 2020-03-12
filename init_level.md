@@ -17,9 +17,9 @@ Ramen init level inspection
 | -197 | python | theme/fonticon/icoram.rpy |
 | -103 | python | asset/ambient/ambient.rpy |
 | -103 | renpy | asset/ambient/ambient.rpy |
-| -102 | python | asset/sphone/phone-call.rpy <br>asset/sphone/phone-func.rpy |
+| -102 | python | asset/sphone/phone-func.rpy |
 | -100 | python | asset/ramendoc/ramendoc.rpy <br>asset/sphone/phone.rpy <br>ramen/100-define.rpy <br>ramen/100-npc.rpy |
-| -99 | python | asset/hud/hud-define.rpy <br>/define.rpy <br>ramen/100-scene.rpy <br>theme/theme-define.rpy |
+| -99 | python | asset/hud/hud-define.rpy <br>asset/sphone/phone-define.rpy <br>/define.rpy <br>ramen/100-scene.rpy <br>theme/theme-define.rpy |
 | -99 | renpy | theme/fonts/font-define.rpy |
 | -98 | python | asset/hud/hud.rpy |
 | -96 | python | ramen/200-etc.rpy |
@@ -32,7 +32,7 @@ Ramen init level inspection
 | -2 | python | asset/atm/atm.rpy |
 | -2 | renpy | ramen/100-define.rpy |
 | -1 | python | asset/sphone/apps/1-task/taskme.rpy <br>asset/sphone/apps/3-money/money.rpy <br>asset/sphone/apps/5-relation/relationme.rpy <br>asset/sphone/apps/8-sms/sms.rpy <br>demo/npc.rpy <br>demo/scene.rpy |
-| -1 | renpy | asset/hud/hud-define.rpy |
+| -1 | renpy | asset/hud/hud-define.rpy <br>asset/sphone/phone.rpy |
 | 0 | python | asset/hud/hud.rpy <br>asset/sphone/apps/7-phone/phone.rpy <br>/options.rpy <br>ramen/100-npc.rpy <br>theme/gui.rpy <br>theme/gui.rpy <br>theme/screens.rpy <br>theme/screens.rpy |
 | 0 | renpy | asset/sphone/apps/1-task/taskme.rpy |
 

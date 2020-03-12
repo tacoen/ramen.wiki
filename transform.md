@@ -9,21 +9,16 @@ File: asset/hud/hud-define.rpy
  * pulse_dying
  * pulldown
 
-### phone-call
-
-File: asset/sphone/phone-call.rpy
-
- * ringging
-
 ### phone
 
 File: asset/sphone/phone.rpy
 
- * pullup
+ * smp_pullup
+ * phone_ringging
 
 ### tv
 
-File: asset/tv.rpy
+File: asset/tv/tv.rpy
 
  * slide_pause(s)
 
