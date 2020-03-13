@@ -39,8 +39,6 @@ obj.index(what,where=None,ext=rpy,suffix=None)
 
 Make and set ramen_object as screen aplication index/list
 
-See: (#index_update)
-
 ### index_update
 
 *Syntax and default parameters:*
@@ -49,42 +47,6 @@ See: (#index_update)
 obj.index_update(what=apps,**kwargs)
 ```
 
-Set the apps as part of the screens aplication index/list.
-
-in game/phone/phone.rpy
-
-``` python
-smp = ramen_object(id='smp')            
-smp.index('apps', 'apps', 'rpy')
-
-```
-
-in game/phone/apps/mytask.rpy:
-
-``` python
-smp.index_update(
-    title='My Task',
-    hcolor='#c11',
-    order=1,
-)
-
-````
-
-in game/herphone/apps/secret.rpy:
-
-``` python
-smp.index_update(
-    title='Secret Revealer',
-    hcolor='#900',
-    order=5,
-    active=False
-)
-
-````
-
-* both aplication with shown in `smp`. But 'Secret Notes' not active.
-* to make it active `smp.apps['secret']['active']=True`
-* 'secret' retrieved from its filename (secret.rpy)
 
 ### load
 

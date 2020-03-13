@@ -26,6 +26,7 @@ Renpy according me, a modular approach. It is renpy framework to help you creati
 ## Example
 
  * [[uiobj example|game-hud]]
+ * [[Screen apps|game-indexing]]
  * [[Game Init|game-init]]
  * [[Scenery example|game-scene]]
 

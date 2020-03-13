@@ -1,0 +1,53 @@
+# Screen apps
+
+Set the apps as part of the screens aplication index/list.
+
+
+1. Create ramen_object as container
+
+in game/phone/phone.rpy:
+
+``` python
+	init -100:
+		smp = ramen_object(id='smp')            
+		smp.index('apps', 'apps', 'rpy')
+```
+
+2. Create screen apps:
+
+in game/phone/apps/mytask.rpy:
+
+``` python
+	smp.index_update(
+		title='My Task',
+		hcolor='#c11',
+		order=1,
+	)
+
+````
+
+in game/herphone/apps/secret.rpy:
+
+``` python
+	smp.index_update(
+		title='Secret Revealer',
+		hcolor='#900',
+		order=5,
+		active=False
+	)
+````
+
+* both aplication with shown in `smp`. But 'Secret Notes' not active.
+* to make it active `smp.apps['secret']['active']=True`
+* 'secret' retrieved from its filename (secret.rpy)
+
+
+3. screen namespace:
+
+Use 'smp_app_' as prefix
+
+* when you select 'secret revealer' in 'phone' it will redirect you to `screen smp_app_secret():`
+* when you select 'my task' in 'phone' it will redirect you to `screen smp_app_mytask()`:`
+
+
+
