@@ -1,0 +1,57 @@
+# The Basic idea of Ramen Asset
+
+This script shown a _very basic_ asset creations for ramen.
+
+See: [[ramen_assets]]
+
+
+File: 'ambient-def.rpy'
+
+``` python:
+
+init -80 python:
+
+    ram.component(
+        'asv',
+        title = "Ramen Ambient Screens",
+        version = "1.0",
+        author = "tacoen",
+        author_url = 'https://github.com/tacoen/ramen',
+        desc = "Add ambient as screen. you need to add layer 'ambient'.",
+    )
+    
+    def ramen_ambient(what=None):
+        if what is None:
+            renpy.hide_screen('ramen_ambient')
+        else:
+            renpy.show_screen('ramen_ambient',what=what)
+    
+init -81:
+
+    screen ramen_ambient(what=None):
+    
+        layer 'ambient'
+        
+        python:
+            if what is None: what = 'indoor'
+            img = (ramu.fn_ezy(ram._component['ambient']['dir']+"/"+what))
+
+        if img:
+            hbox xpos 0 ypos 0:
+                add (img)
+
+```
+
+Somewhere in your game:
+
+``` python
+    scene forest
+    $ ramen_ambient('black')
+    "You wonder, why you in dark forest in the night?"
+```
+
+* When the 'ambient-def.rpy' inside your game. the 'ramen_ambient' will be avaliable.
+* When its not, an error will occured, yes?
+* So, you could use `ram._call('ramen_ambient',what='black')`
+
+Ramen Asset is works like plugins. It's a plugins. In fact everything in renpy cloud be a plugins.

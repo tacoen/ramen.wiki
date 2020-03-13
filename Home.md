@@ -19,6 +19,7 @@ Renpy according me, a modular approach. It is renpy framework to help you creati
 
 ## Howto
 
+ * [[The Basic idea of Ramen Asset|howto-asset1]]
  * [[Developing with ramen|howto-develope]]
  * [[Plugins and DLC|howto-plugins]]
 
