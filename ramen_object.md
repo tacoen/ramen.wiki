@@ -39,7 +39,7 @@ obj.index(what,where=None,ext=rpy,suffix=None)
 
 Make and set ramen_object as screen aplication index/list
 
-See: [[#index_update]]
+See: (#index_update)
 
 ### index_update
 
@@ -56,6 +56,7 @@ in game/phone/phone.rpy
 ``` python
 smp = ramen_object(id='smp')            
 smp.index('apps', 'apps', 'rpy')
+
 ```
 
 in game/phone/apps/mytask.rpy:
@@ -66,6 +67,7 @@ smp.index_update(
     hcolor='#c11',
     order=1,
 )
+
 ````
 
 in game/herphone/apps/secret.rpy:
@@ -77,6 +79,7 @@ smp.index_update(
     order=5,
     active=False
 )
+
 ````
 
 * both aplication with shown in `smp`. But 'Secret Notes' not active.

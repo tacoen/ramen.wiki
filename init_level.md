@@ -17,14 +17,14 @@ Ramen init level inspection
 | -197 | python | theme/fonticon/icoram.rpy |
 | -105 | python | ramen/100-assets.rpy |
 | -102 | python | asset/sphone/phone-func-ext.rpy |
-| -100 | python | asset/ramendoc/ramendoc-def.rpy <br>asset/sphone/phone-def.rpy <br>ramen/100-define.rpy <br>ramen/100-npc.rpy |
+| -100 | python | asset/sphone/phone-def.rpy <br>ramen/100-define.rpy <br>ramen/100-npc.rpy |
 | -99 | python | asset/hud/hud.rpy <br>asset/sphone/phone.rpy <br>/define.rpy <br>ramen/100-scene.rpy <br>theme/theme-define.rpy |
 | -99 | renpy | theme/fonts/font-define.rpy |
 | -98 | python | asset/hud/hud-def.rpy |
 | -96 | python | ramen/200-etc.rpy |
 | -90 | python | asset/assets.rpy <br>ramen/100-assets.rpy |
 | -81 | renpy | asset/ambient/ambient-def.rpy |
-| -80 | python | asset/ambient/ambient-def.rpy |
+| -80 | python | asset/ambient/ambient-def.rpy <br>asset/ramendoc/ramendoc-def.rpy <br>asset/tv/tv-def.rpy |
 | -12 | python | theme/theme-define.rpy |
 | -11 | renpy | theme/gui.rpy |
 | -10 | python | asset/asv/asv-def.rpy <br>ramen/100-assets.rpy |
