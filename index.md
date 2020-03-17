@@ -10,6 +10,7 @@
  * [[player]]
  * [[ramen_assets]]
  * [[ramen_documentation]]
+ * [[ramen_episodes]]
  * [[ramen_object]]
  * [[ramen_util]]
  * [[rn_obj]]

@@ -15,27 +15,31 @@ Ramen init level inspection
 | -199 | renpy | ramen/200-transform.rpy |
 | -198 | renpy | theme/fonticon/icoram.rpy |
 | -197 | python | theme/fonticon/icoram.rpy |
-| -105 | python | ramen/100-assets.rpy |
+| -190 | python | theme/theme-define.rpy |
+| -105 | python | ramen/100-assetsman.rpy <br>ramen/100-storyman.rpy |
 | -102 | python | asset/sphone/phone-func-ext.rpy |
 | -100 | python | asset/sphone/phone-def.rpy <br>ramen/100-define.rpy <br>ramen/100-npc.rpy |
 | -99 | python | asset/hud/hud.rpy <br>asset/sphone/phone.rpy <br>/define.rpy <br>ramen/100-scene.rpy <br>theme/theme-define.rpy |
-| -99 | renpy | theme/fonts/font-define.rpy |
 | -98 | python | asset/hud/hud-def.rpy |
 | -96 | python | ramen/200-etc.rpy |
-| -90 | python | asset/assets.rpy <br>ramen/100-assets.rpy |
+| -90 | python | asset/assets.rpy <br>asset/map/map-def.rpy <br>ramen/100-assetsman.rpy |
 | -81 | renpy | asset/ambient/ambient-def.rpy |
 | -80 | python | asset/ambient/ambient-def.rpy <br>asset/ramendoc/ramendoc-def.rpy <br>asset/tv/tv-def.rpy |
-| -12 | python | theme/theme-define.rpy |
-| -11 | renpy | theme/gui.rpy |
-| -10 | python | asset/asv/asv-def.rpy <br>ramen/100-assets.rpy |
-| -9 | python | minigames/c_puzzle/c_puzzle.rpy |
-| -9 | renpy | theme/screens.rpy |
+| -78 | python | asset/card78/card78-def.rpy |
+| -77 | python | asset/card78/dealer.rpy |
+| -21 | python | theme/fonts/font-define.rpy |
+| -20 | renpy | theme/fonts/font-define.rpy |
+| -19 | python | theme/ramen-gui.rpy |
+| -18 | renpy | theme/ramen-gui.rpy |
+| -10 | python | asset/asv/asv-def.rpy <br>ramen/100-assetsman.rpy |
+| -9 | python | asset/rowpuzzle/rowpuzzle-def.rpy |
+| -9 | renpy | theme/ramen-screens.rpy |
 | -4 | python | ramen/010-commons.rpy |
-| -2 | python | asset/atm/atm-def.rpy |
+| -2 | python | asset/atm/atm-def.rpy <br>asset/map/map-def.rpy |
 | -2 | renpy | ramen/100-define.rpy |
-| -1 | python | asset/sphone/apps/1-task/taskme.rpy <br>asset/sphone/apps/3-money/money.rpy <br>asset/sphone/apps/5-relation/relationme.rpy <br>asset/sphone/apps/8-sms/sms.rpy <br>demo/npc.rpy <br>demo/scene.rpy |
+| -1 | python | asset/sphone/apps/1-task/taskme.rpy <br>asset/sphone/apps/3-money/money.rpy <br>asset/sphone/apps/5-relation/relationme.rpy <br>asset/sphone/apps/8-sms/sms.rpy <br>demo/npc.rpy <br>demo/scene.rpy <br>story/1/darknight.rpy <br>story/2/test.rpy |
 | -1 | renpy | asset/hud/hud.rpy <br>asset/sphone/phone-def.rpy |
-| 0 | python | asset/hud/hud-def.rpy <br>asset/sphone/apps/7-phone/phone.rpy <br>/options.rpy <br>ramen/100-npc.rpy <br>theme/gui.rpy <br>theme/gui.rpy <br>theme/screens.rpy <br>theme/screens.rpy |
+| 0 | python | asset/hud/hud-def.rpy <br>asset/sphone/apps/7-phone/phone.rpy <br>/options.rpy <br>ramen/100-npc.rpy <br>theme/ramen-gui.rpy <br>theme/ramen-screens.rpy <br>theme/ramen-screens.rpy |
 | 0 | renpy | asset/sphone/apps/1-task/taskme.rpy |
 
 

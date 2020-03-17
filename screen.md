@@ -62,6 +62,14 @@ File: asset/atm/atm-def.rpy
  * atm_withdrawn()
  * atm_mainmenu()
 
+### card78-def
+
+File: asset/card78/card78-def.rpy
+
+ * c78_score()
+ * c78_bet()
+ * c78(rpa,rpo)
+
 ### hud-def
 
 File: asset/hud/hud-def.rpy
@@ -84,11 +92,24 @@ File: asset/hud/hud.rpy
  * hc_hbar(obj, topic, val, sty, tcolor="#000", legend=True)
  * hc_tbar(element,title='')
 
+### map-def
+
+File: asset/map/map-def.rpy
+
+ * map_screen(obj)
+
 ### ramendoc-def
 
 File: asset/ramendoc/ramendoc-def.rpy
 
  * rai_ramen_compile_md()
+
+### rowpuzzle-def
+
+File: asset/rowpuzzle/rowpuzzle-def.rpy
+
+ * cable_puzzle(rp)
+ * rowpuzzle(vars='co')
 
 ### taskme
 
@@ -133,13 +154,6 @@ File: asset/tv/tv-def.rpy
  * tvshow(list, s=3, loop=True)
  * tv(obj, what, channel=None, length=None, second=3, loop=True)
 
-### c_puzzle
-
-File: minigames/c_puzzle/c_puzzle.rpy
-
- * cable_puzzle(rp)
- * rowpuzzle(vars='co')
-
 ### 010-commons
 
 File: ramen/010-commons.rpy
@@ -153,6 +167,13 @@ File: ramen/010-commons.rpy
  * _overlays(obj_id, vars, ontop=False)
  * ingame_notify(msg='', icoram=None, who=None)
 
+### 100-storyman
+
+File: ramen/100-storyman.rpy
+
+ * ramen_episode_menu()
+ * rast_menuitem(story)
+
 ### 200-inventory-shop
 
 File: ramen/200-inventory-shop.rpy
@@ -160,9 +181,9 @@ File: ramen/200-inventory-shop.rpy
  * shop_ui(obj)
  * shop_item(obj, item, width=180)
 
-### screens
+### ramen-screens
 
-File: theme/screens.rpy
+File: theme/ramen-screens.rpy
 
  * say(who, what)
  * input(prompt)

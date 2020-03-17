@@ -17,6 +17,7 @@ obj.buy(price)
 obj.color_Brighten(hex_color,amount=0.2)
 ```
 
+Utilize renpy color.rpy.
 
 ### color_Darken
 
@@ -26,6 +27,7 @@ obj.color_Brighten(hex_color,amount=0.2)
 obj.color_Darken(hex_color,ammount=0.2)
 ```
 
+Utilize renpy color.rpy.
 
 ### color_random
 
@@ -35,6 +37,7 @@ obj.color_Darken(hex_color,ammount=0.2)
 obj.color_random(lo=0,hi=255)
 ```
 
+Color be random.
 
 ### create_items
 
@@ -185,6 +188,7 @@ obj.notify(msg,icoram=None)
 obj.random_color(lo=0,hi=255)
 ```
 
+Color be random.
 
 ### random_int
 
@@ -194,6 +198,7 @@ obj.random_color(lo=0,hi=255)
 obj.random_int(min=0,max=1,array=False)
 ```
 
+renpy.random.randint made easy.
 
 ### random_of
 
@@ -203,6 +208,17 @@ obj.random_int(min=0,max=1,array=False)
 obj.random_of(array)
 ```
 
+renpy.random.randint of array/list.
+
+### random_series
+
+*Syntax and default parameters:*
+
+``` python
+obj.random_series(many=5,min=-5,max=5)
+```
+
+Return random series of number from min to max for many.
 
 ### random_shuffle
 

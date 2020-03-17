@@ -8,6 +8,26 @@
 
    Translate Ramen Ico Webfont 
 
+#### map_item
+
+   Put map_item into map.
+
+``` python
+
+init -2 python:
+    map_item(world_map,'home',
+        title = 'Home',
+        ico = 'home',
+        x = 210,
+        y = 252,
+        goto='plex_side'
+    )        
+
+label start:
+    show screen map_screen(obj)
+
+```
+
 #### rai_dict_unpack
 
 #### rai_mval

@@ -15,6 +15,37 @@ File: asset/atm/atm-def.rpy
 
  * atm
 
+### card78-def
+
+File: asset/card78/card78-def.rpy
+
+ * card78(bet)
+ * .bgme
+ * .cpui
+ * .cstand
+ * c78_draw(bet)
+ * c78_win(bet)
+ * c78_lost(bet)
+
+### dealer
+
+File: asset/card78/dealer.rpy
+
+ * c78_play
+ * .end
+
+### map-def
+
+File: asset/map/map-def.rpy
+
+ * start
+
+### rowpuzzle-def
+
+File: asset/rowpuzzle/rowpuzzle-def.rpy
+
+ * cable_puzzle(broke=[])
+
 ### npc
 
 File: demo/npc.rpy
@@ -37,12 +68,6 @@ File: demo/scene.rpy
  * demo_floor4_d2
  * blue_room
 
-### c_puzzle
-
-File: minigames/c_puzzle/c_puzzle.rpy
-
- * cable_puzzle(broke=[])
-
 ### 010-commons
 
 File: ramen/010-commons.rpy
@@ -64,12 +89,72 @@ File: ramen/100-scene.rpy
  * ramen_scene_goto
  * .back
 
+### 100-storyman
+
+File: ramen/100-storyman.rpy
+
+ * "No episodes installed."
+
 ### script
 
 File: /script.rpy
 
  * start
  * other
+
+### darknight
+
+File: story/1/darknight.rpy
+
+ * kamar_gadis
+
+### test
+
+File: story/2/test.rpy
+
+ * ramen_test
+ * story_coba
+ * .start
+ * .end
+
+### ramen-screens
+
+File: theme/ramen-screens.rpy
+
+ * title
+ * _("Display")
+ * _("Rollback Side")
+ * _("Skip")
+ * _("Text Speed")
+ * _("Auto-Forward Time")
+ * _("Music Volume")
+ * _("Sound Volume")
+ * _("Voice Volume")
+ * h.who
+ * _("The dialogue history is empty.")
+ * _("Enter")
+ * _("Space")
+ * _("Arrow Keys")
+ * _("Escape")
+ * _("Ctrl")
+ * _("Tab")
+ * _("Page Up")
+ * _("Page Down")
+ * "H"
+ * "S"
+ * "V"
+ * _("Left Click")
+ * _("Middle Click")
+ * _("Right Click")
+ * _("Mouse Wheel Up\nClick Rollback Side")
+ * _("Mouse Wheel Down")
+ * _("Right Trigger\nA/Bottom Button")
+ * _("Left Trigger\nLeft Shoulder")
+ * _("Right Shoulder")
+ * _("D-Pad, Sticks")
+ * _("Start, Guide")
+ * _("Y/Top Button")
+ * _(message)
 
 ---
 
