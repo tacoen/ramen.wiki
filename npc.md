@@ -55,7 +55,7 @@ obj.by_expression(pose,xy=(0, 0))
 ```
 
 * tina.expression.keys() = [ 'happy', 'sad' ]
-* create: `tina hs_happy`, `tina hs_sad` 
+* create: `tina hs_happy`, `tina hs_sad`
 
 See: [[#expressa]], [[#express]]
 
@@ -67,7 +67,7 @@ See: [[#expressa]], [[#express]]
 obj.chat_usingjson(key=None,use_pose=False,file=chat,pose=None)
 ```
 
-Start a dialog using JSON file. 
+Start a dialog using JSON file.
 
 ``` python
 $ monica.chat_usingjson(None,True,'daily','standing')

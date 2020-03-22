@@ -1,5 +1,9 @@
 # Function
 
+#### Mouse
+
+   Get Mouse pos, return (x,y)
+
 #### atm_drawn
 
 #### cpuzzle_vars
@@ -7,6 +11,8 @@
 #### ico
 
    Translate Ramen Ico Webfont 
+
+#### map_goto
 
 #### map_item
 

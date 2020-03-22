@@ -1,14 +1,5 @@
 # ramen_util
 
-### buy
-
-*Syntax and default parameters:*
-
-``` python
-obj.buy(price)
-```
-
-
 ### color_Brighten
 
 *Syntax and default parameters:*
@@ -47,6 +38,18 @@ Color be random.
 obj.create_items(inventory,where,prefix,**kwargs)
 ```
 
+Mass Create items
+
+``` python
+    ramu.create_items(marto,'items','zd_',
+        cost=(20,29), 
+        eatable=True,
+        name='Soft Drinks',
+        effect=['stat','energy',2] 
+    )
+```
+
+Scan image file from 'items', which has 'zd_' prefix and add the rest item attributes, and put them into `marto` inventory.
 
 ### cycle
 
@@ -107,6 +110,21 @@ f = "e:/yourproject/game/npc/girls_of_90/alpha/lucy smile.png"
 | dir  | where the file was | npc/girl_of_90 | "
 | path | path | alpha |
 
+### fn_search
+
+*Syntax and default parameters:*
+
+``` python
+obj.fn_search(what,where=None,ext=[u'.jpg', u'.png', u'.webp'],wheres=[u'titles', u'theme/titles', u'theme/gui'])
+```
+
+Search file[.ext] from where_list. Ramen use RAMEN_GUI_PATHS and RAMEN_SFX_PATHS. Both are defined in theme_define.rpy
+            
+``` python
+    ppic = ramu.fn_search('profile')
+    file = self.fn_search(file, where, ['.ogg', '.mp3', '.wav'], RAMEN_SFX_PATHS)
+```
+
 ### get_profilepic
 
 *Syntax and default parameters:*
@@ -115,6 +133,7 @@ f = "e:/yourproject/game/npc/girls_of_90/alpha/lucy smile.png"
 obj.get_profilepic(whoid,size=(48, 48))
 ```
 
+Get profile pic of whoid(npc)
 
 ### get_sceneimg
 
@@ -124,6 +143,7 @@ obj.get_profilepic(whoid,size=(48, 48))
 obj.get_sceneimg(condition=None,bgr=None)
 ```
 
+Get currently showing scene
 
 ### json_file
 
@@ -143,15 +163,6 @@ obj.json_write(file,data)
 ```
 
 
-### limit
-
-*Syntax and default parameters:*
-
-``` python
-obj.limit(what,ov,value=1)
-```
-
-
 ### ltoggle
 
 *Syntax and default parameters:*
@@ -160,6 +171,26 @@ obj.limit(what,ov,value=1)
 obj.ltoggle(what)
 ```
 
+
+### mc_limit
+
+*Syntax and default parameters:*
+
+``` python
+obj.mc_limit(what,ov,value=1)
+```
+
+Set value base on mc.limit values of it
+
+### mc_pay
+
+*Syntax and default parameters:*
+
+``` python
+obj.mc_pay(price)
+```
+
+Pay `price` from mc.cash
 
 ### nicenaming
 
@@ -179,6 +210,7 @@ Turn 'nice_name some' to 'nicenamesome'.
 obj.notify(msg,icoram=None)
 ```
 
+Show 'ingame_notify' with 'msg' and 'icoram'
 
 ### random_color
 
@@ -229,6 +261,20 @@ obj.random_shuffle(array)
 ```
 
 
+### safe
+
+*Syntax and default parameters:*
+
+``` python
+obj.safe(what,type=image)
+```
+
+Safe value, default of type
+
+``` python:
+image side thou = ramu.safe( ramu.fn_search('side-thou'), 'image')
+```
+
 ### safecolor_for_bgr
 
 *Syntax and default parameters:*
@@ -271,18 +317,10 @@ obj.screen_hideby(prefix)
 *Syntax and default parameters:*
 
 ``` python
-obj.sfx(where,what,play=True,loop=False)
+obj.sfx(file,where=None,play=True,loop=False)
 ```
 
-
-### theme_image
-
-*Syntax and default parameters:*
-
-``` python
-obj.theme_image(where,what)
-```
-
+Play audio file if play is True, return if play is False.
 
 ### toggle
 

@@ -8,12 +8,12 @@ Beware as It's could be almost everything?
 
 init -90 python:
 
-    ram = ramen_assets('ram')        
+    ram = ramen_assets('ram')
 
 init -10 python:
 
     # provide information about cshooter
-    
+
     ram.component(
         'cshooter',
         title = "Click Shooter - Minigame",
@@ -21,7 +21,7 @@ init -10 python:
     )
 
     # create cshooter-minigame.rpa for distributions
-    
+
     build.archive("cshooter-minigame", "all")
     build.classify('game/'+ramu.fn_getdir()+'/**', 'cshooter-minigame')
 
@@ -36,7 +36,7 @@ init -10 python:
 obj.component(what,**kwargs)
 ```
 
-Set the component, and to get the component use _component. 
+Set the component, and to get the component use _component.
 
 ``` python
 

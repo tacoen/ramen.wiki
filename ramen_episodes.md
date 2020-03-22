@@ -42,10 +42,10 @@ obj.register(id=None,**kwargs)
 Register a story as a module
 
 ``` python
-    rast.register('juliet', 
-        title='Romeo and Juliet', 
-        author='Shakespare', 
-        start='juliet_room', 
+    rast.register('juliet',
+        title='Romeo and Juliet',
+        author='Shakespare',
+        start='juliet_room',
         tags='rommance,mf')
 ```
 

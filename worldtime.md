@@ -38,8 +38,8 @@ obj.adv(a=1,block=False)
 ```
 
 Advance `a` hour(s).
- * For half hours: `obj.adv(0.5)`. 
- * For 15 minuets: `obj.adv(0.25)`. 
+ * For half hours: `obj.adv(0.5)`.
+ * For 15 minuets: `obj.adv(0.25)`.
  * To reverse the time, `obj.adv(-1)` also can be used, but beware.
  * if block is True, then no-rollback.
 

@@ -10,7 +10,7 @@
 | asset/map/map-def.rpy | map is default<br>map_button_text is gui_text<br>map_ico is ram_ico<br>map_ico_text is ram_ico_text<br>map_hbox |
 | asset/sphone/phone-def.rpy | smp_ui is default<br>smp_ui_text is ramen_gui<br>style['smp']['area']['display']<br>phone_notif is default<br>phone_notif_text is ramen_gui<br>phone_notif_frame<br>phone_notif_name is phone_notif_text<br>phone_btn<br>phone_btn_text is ramen_gui<br>phone_btn_green_text is ramen_gui<br>phone_btn_red_text is ramen_gui<br>phone_btn_green is phone_btn<br>phone_btn_red is phone_btn |
 | ramen/010-commons.rpy | shortcut_icon is icoram<br>shortcut_icon_text is icoram<br>shortcut is gui_text<br>shortcut_text is default<br>ingame_notify_frame<br>ingame_notify_text<br>ingame_notify_icon is ram_ico |
-| ramen/100-storyman.rpy | story_vbox<br>story_text is gui_text |
+| ramen/100-storyman.rpy | story_vbox<br>story_text is gui_text<br>style['story_vbox'].xminimum,<br>style['story_vbox'].xminimum * 9 / 16) |
 | ramen/200-inventory-shop.rpy | shopui_button |
 | ramen/200-ramenobject.rpy | style[self.id] |
 | theme/fonticon/icoram.rpy | icoram<br>ram_ico is icoram<br>ram_ico_text is icoram |

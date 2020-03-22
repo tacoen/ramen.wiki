@@ -46,6 +46,21 @@ File: asset/rowpuzzle/rowpuzzle-def.rpy
 
  * cable_puzzle(broke=[])
 
+### asset
+
+File: demo/asset.rpy
+
+ * demo_asset
+
+### demo
+
+File: demo/demo.rpy
+
+ * demo
+ * .name
+ * .demomenu
+ * .end
+
 ### npc
 
 File: demo/npc.rpy
@@ -60,13 +75,30 @@ File: demo/npc.rpy
 
 File: demo/scene.rpy
 
- * demo
  * demo_scenery
  * demo_floor1
  * demo_floor2
  * .scs
  * demo_floor4_d2
  * blue_room
+
+### episode-rina
+
+File: demo/story/episode-rina/episode-rina.rpy
+
+ * rina_qna
+ * .end
+ * rina_phonedemo
+ * demo_floor4_d1
+ * demo_floor3_d2
+ * demo_floor3_d1
+
+### demo-tv
+
+File: demo/tv/demo-tv.rpy
+
+ * ramen_test
+ * demo_tv
 
 ### 010-commons
 
@@ -100,22 +132,7 @@ File: ramen/100-storyman.rpy
 File: /script.rpy
 
  * start
- * other
-
-### darknight
-
-File: story/1/darknight.rpy
-
- * kamar_gadis
-
-### test
-
-File: story/2/test.rpy
-
- * ramen_test
- * story_coba
- * .start
- * .end
+ * dialog
 
 ### ramen-screens
 

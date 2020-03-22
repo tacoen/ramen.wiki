@@ -68,7 +68,7 @@ File: asset/card78/card78-def.rpy
 
  * c78_score()
  * c78_bet()
- * c78(rpa,rpo)
+ * c78(rpa, rpo)
 
 ### hud-def
 
@@ -96,7 +96,7 @@ File: asset/hud/hud.rpy
 
 File: asset/map/map-def.rpy
 
- * map_screen(obj)
+ * map_screen(obj,current_pos=(210,250))
 
 ### ramendoc-def
 

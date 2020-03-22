@@ -1,7 +1,7 @@
 # player
 Base: [[ramen_object]]
 
-Create player object  
+Create player object
 
 Say, our character has cash 200, and musical ability:
 
@@ -70,7 +70,7 @@ obj.pay(where,ammount)
 obj.set_limit(key,value=None)
 ```
 
-see: ramu.limit()
+see: ramu.mc_limit()
 
 ---
 
