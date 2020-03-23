@@ -97,7 +97,6 @@ File: demo/story/episode-rina/episode-rina.rpy
 
 File: demo/tv/demo-tv.rpy
 
- * ramen_test
  * demo_tv
 
 ### 010-commons

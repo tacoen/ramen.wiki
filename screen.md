@@ -43,6 +43,7 @@ File: asset/asv/asv-ramen.rpy
  * rai_ramen_ico()
  * rai_ramen_vars()
  * rai_ramen_gui()
+ * rai_ramen_component()
 
 ### asv-scene
 
@@ -165,7 +166,7 @@ File: ramen/010-commons.rpy
  * scene_shortcut(scene_id, shorts, position=None)
  * _iblays(obj_id, vars, ontop)
  * _overlays(obj_id, vars, ontop=False)
- * ingame_notify(msg='', icoram=None, who=None)
+ * ingame_notify(msg='', ramen_icon=None, who=None)
 
 ### 100-storyman
 

@@ -200,17 +200,24 @@ Pay `price` from mc.cash
 obj.nicenaming(str_strip,name)
 ```
 
-Turn 'nice_name some' to 'nicenamesome'.
+Strip 'str_strip' from 'name', and replace '_' as whitespace as title
+
+``` python
+    a = ramu.nicenaming('prefix_','prefix_keyword_some')
+    
+    >a
+    Keyword Some
+```
 
 ### notify
 
 *Syntax and default parameters:*
 
 ``` python
-obj.notify(msg,icoram=None)
+obj.notify(msg,ramen_icon=None)
 ```
 
-Show 'ingame_notify' with 'msg' and 'icoram'
+Show 'ingame_notify' with 'msg' and 'ramen_icon'
 
 ### random_color
 
@@ -275,6 +282,16 @@ Safe value, default of type
 image side thou = ramu.safe( ramu.fn_search('side-thou'), 'image')
 ```
 
+### safe_id
+
+*Syntax and default parameters:*
+
+``` python
+obj.safe_id(id)
+```
+
+Strip non-safecharacter for [id].
+
 ### safecolor_for_bgr
 
 *Syntax and default parameters:*
@@ -283,16 +300,6 @@ image side thou = ramu.safe( ramu.fn_search('side-thou'), 'image')
 obj.safecolor_for_bgr(hex_color,bgr_hc)
 ```
 
-
-### safeid
-
-*Syntax and default parameters:*
-
-``` python
-obj.safeid(id)
-```
-
-Strip non-safecharacter for [id].
 
 ### screen_check
 
@@ -330,6 +337,26 @@ Play audio file if play is True, return if play is False.
 obj.toggle(what,sfx=True)
 ```
 
+
+### unique_id
+
+*Syntax and default parameters:*
+
+``` python
+obj.unique_id(prefix=obj)
+```
+
+Random generic id base on classname
+
+``` python:
+    testobj = ramen_object(keyword='value')
+
+    > testobj.id
+    ramen_object_VH98
+```
+
+Beware of this kind of object, it's not be in your `renpy store` because it's randomize.
+It's there for counter-measuring.
 
 ---
 
