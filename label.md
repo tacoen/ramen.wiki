@@ -1,14 +1,6 @@
 
 # Label
 
-### asv-ramen
-
-File: asset/asv/asv-ramen.rpy
-
- * "text"
- * "interface"
- * _("Confirm?")
-
 ### atm-def
 
 File: asset/atm/atm-def.rpy
@@ -40,6 +32,14 @@ File: asset/map/map-def.rpy
 
  * start
 
+### asv-ramen
+
+File: asset/ramendev/asv-ramen.rpy
+
+ * "text"
+ * "interface"
+ * _("Confirm?")
+
 ### rowpuzzle-def
 
 File: asset/rowpuzzle/rowpuzzle-def.rpy
@@ -60,6 +60,17 @@ File: demo/demo.rpy
  * .name
  * .demomenu
  * .end
+
+### episode-rina
+
+File: demo/episodes/rina-qna/episode-rina.rpy
+
+ * rina_qna
+ * .end
+ * rina_phonedemo
+ * demo_floor4_d1
+ * demo_floor3_d2
+ * demo_floor3_d1
 
 ### npc
 
@@ -82,17 +93,6 @@ File: demo/scene.rpy
  * demo_floor4_d2
  * blue_room
 
-### episode-rina
-
-File: demo/story/episode-rina/episode-rina.rpy
-
- * rina_qna
- * .end
- * rina_phonedemo
- * demo_floor4_d1
- * demo_floor3_d2
- * demo_floor3_d1
-
 ### demo-tv
 
 File: demo/tv/demo-tv.rpy
@@ -105,6 +105,12 @@ File: ramen/010-commons.rpy
 
  * after_load
  * _ramen_start
+
+### 100-events
+
+File: ramen/100-events.rpy
+
+ * ramen_super_end
 
 ### 100-npc
 

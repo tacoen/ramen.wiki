@@ -6,39 +6,39 @@ Ramen init level inspection
 | ---- | ---- | ---- |
 | -299 | python | ramen/300-module.rpy |
 | -209 | python | theme/theme-define.rpy |
-| -208 | python | ramen/200-function.rpy |
+| -208 | python | asset/ramendev/asv-def.rpy <br>ramen/200-function.rpy |
 | -205 | python | ramen/200-worldtime.rpy |
 | -204 | python | ramen/200-ramenobject.rpy |
 | -203 | python | ramen/200-etc.rpy <br>ramen/200-player.rpy |
 | -202 | python | ramen/200-items.rpy |
-| -201 | python | ramen/200-inventory-shop.rpy |
-| -200 | python | ramen/100-define.rpy |
+| -201 | python | ramen/200-inventory.rpy |
+| -200 | python | ramen/100-define.rpy <br>ramen/200-shop.rpy |
 | -199 | python | ramen/100-events.rpy <br>theme/theme-define.rpy |
 | -199 | renpy | ramen/200-transform.rpy |
 | -197 | python | theme/fonts/icon/icoram.rpy |
 | -105 | python | ramen/100-assetsman.rpy <br>ramen/100-storyman.rpy |
-| -102 | python | asset/sphone/phone-func-ext.rpy |
 | -100 | python | asset/assets.rpy <br>ramen/100-define.rpy <br>ramen/100-npc.rpy |
 | -99 | python | asset/hud/hud.rpy <br>/define.rpy <br>ramen/100-scene.rpy <br>theme/theme-define.rpy |
 | -96 | python | ramen/200-etc.rpy |
-| -90 | python | asset/hud/hud-def.rpy <br>asset/map/map-def.rpy <br>asset/sphone/phone-def.rpy <br>ramen/100-assetsman.rpy |
-| -89 | python | asset/sphone/phone.rpy |
+| -95 | python | asset/hud/hud-def.rpy |
+| -90 | python | asset/appcontainer/pc-def.rpy <br>asset/appcontainer/phone-def.rpy <br>asset/map/map-def.rpy <br>ramen/100-assetsman.rpy |
+| -89 | python | demo/pc/pc.rpy <br>demo/smartphone/phone.rpy |
 | -81 | renpy | asset/ambient/ambient-def.rpy |
-| -80 | python | asset/ambient/ambient-def.rpy <br>asset/ramendoc/ramendoc-def.rpy <br>asset/tv/tv-def.rpy |
+| -80 | python | asset/ambient/ambient-def.rpy <br>asset/ramendev/ramendoc-def.rpy <br>asset/tv/tv-def.rpy |
 | -78 | python | asset/card78/card78-def.rpy |
 | -77 | python | asset/card78/dealer.rpy |
 | -19 | python | theme/ramen-gui.rpy |
 | -18 | renpy | theme/ramen-gui.rpy |
-| -10 | python | asset/asv/asv-def.rpy <br>ramen/100-assetsman.rpy |
+| -10 | python | asset/ramendev/asv-def.rpy <br>ramen/010-commons.rpy <br>ramen/100-assetsman.rpy |
+| -10 | renpy | ramen/010-commons.rpy |
 | -9 | python | asset/rowpuzzle/rowpuzzle-def.rpy |
 | -9 | renpy | theme/ramen-screens.rpy <br>theme/theme-define.rpy |
-| -4 | python | ramen/010-commons.rpy |
 | -2 | python | asset/atm/atm-def.rpy <br>asset/map/map-def.rpy |
 | -2 | renpy | ramen/100-define.rpy |
-| -1 | python | asset/sphone/apps/1-task/taskme.rpy <br>asset/sphone/apps/3-money/money.rpy <br>asset/sphone/apps/5-relation/relationme.rpy <br>asset/sphone/apps/8-sms/sms.rpy <br>demo/npc.rpy <br>demo/scene.rpy <br>demo/story/episode-rina/episode-rina.rpy <br>demo/tv/demo-tv.rpy |
-| -1 | renpy | asset/hud/hud.rpy <br>asset/sphone/phone-def.rpy |
-| 0 | python | asset/hud/hud-def.rpy <br>asset/sphone/apps/7-phone/phone.rpy <br>/options.rpy <br>ramen/100-npc.rpy <br>theme/ramen-gui.rpy <br>theme/ramen-screens.rpy <br>theme/ramen-screens.rpy |
-| 0 | renpy | asset/sphone/apps/1-task/taskme.rpy |
+| -1 | python | demo/episodes/rina-qna/episode-rina.rpy <br>demo/npc.rpy <br>demo/pc/apps/persona/persona.rpy <br>demo/pc/apps/taskme/taskme.rpy <br>demo/scene.rpy <br>demo/smartphone/apps/1-task/taskme.rpy <br>demo/smartphone/apps/3-money/money.rpy <br>demo/smartphone/apps/5-relation/relationme.rpy <br>demo/smartphone/apps/8-sms/sms.rpy <br>demo/tv/demo-tv.rpy <br>ramen/010-deprecaed.rpy |
+| -1 | renpy | asset/appcontainer/phone-def.rpy <br>asset/hud/hud.rpy |
+| 0 | python | asset/hud/hud-def.rpy <br>demo/smartphone/apps/7-phone/phone.rpy <br>/options.rpy <br>ramen/100-npc.rpy <br>theme/ramen-gui.rpy <br>theme/ramen-screens.rpy <br>theme/ramen-screens.rpy |
+| 0 | renpy | demo/pc/apps/taskme/taskme.rpy <br>demo/smartphone/apps/1-task/taskme.rpy |
 
 
 ---

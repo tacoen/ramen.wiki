@@ -68,7 +68,7 @@ advance to `hour` at next day. let python do the math.
 *Syntax and default parameters:*
 
 ``` python
-obj.seed(diff)
+obj.seed()
 ```
 
 get time seed, aka. time sync. mostly when restore/load saved game

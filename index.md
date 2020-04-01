@@ -6,7 +6,6 @@
  * [[item]]
  * [[npc]]
  * [[npcrowd]]
- * [[phone]]
  * [[player]]
  * [[ramen_assets]]
  * [[ramen_documentation]]

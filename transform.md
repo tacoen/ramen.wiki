@@ -1,6 +1,13 @@
 
 # Transform
 
+### phone-def
+
+File: asset/appcontainer/phone-def.rpy
+
+ * smp_pullup
+ * phone_ringging
+
 ### hud
 
 File: asset/hud/hud.rpy
@@ -8,13 +15,6 @@ File: asset/hud/hud.rpy
  * pulse
  * pulse_dying
  * pulldown
-
-### phone-def
-
-File: asset/sphone/phone-def.rpy
-
- * smp_pullup
- * phone_ringging
 
 ### tv-def
 
@@ -26,6 +26,7 @@ File: asset/tv/tv-def.rpy
 
 File: ramen/010-commons.rpy
 
+ * mc_side
  * npc_align(x=0.5, scale=1.0)
  * npc_pos(x=0, scale=1.0)
  * vertscrolling(sec)

@@ -37,6 +37,7 @@ The action will be called in using this order
 obj.load(id=None,**kwargs)
 ```
 
+Will collect everything in 'scene/'
 
 ### mazing
 

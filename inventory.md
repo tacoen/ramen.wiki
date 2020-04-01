@@ -27,12 +27,21 @@ obj.drop(item_id)
 ```
 
 
+### sync
+
+*Syntax and default parameters:*
+
+``` python
+obj.sync()
+```
+
+
 ### transfer
 
 *Syntax and default parameters:*
 
 ``` python
-obj.transfer(item_id,store=storage)
+obj.transfer(item_id,store=stock)
 ```
 
 

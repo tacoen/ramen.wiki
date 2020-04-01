@@ -7,50 +7,24 @@ File: asset/ambient/ambient-def.rpy
 
  * ramen_ambient(what=None)
 
-### asv-bucket
+### pc-def
 
-File: asset/asv/asv-bucket.rpy
+File: asset/appcontainer/pc-def.rpy
 
- * rai_bucket_param()
- * rai_bucket_worldtime()
- * rai_event_param(obj_id, var=None)
+ * pc_backbutton(bucket, title='')
+ * pc_ui(apps=None)
+ * pc_main(apps=None)
+ * pc_item(a)
 
-### asv-def
+### phone-def
 
-File: asset/asv/asv-def.rpy
+File: asset/appcontainer/phone-def.rpy
 
- * ramen_ai_menu()
- * rai_viewertab(tab)
- * rai_routecontent(tab, obj_id, view, var)
- * rai_param(obj_id, var=None)
- * rai_menu(tab)
- * rai_asset_npc(obj_id, var=None)
- * rai_testpose(img)
- * rai_ctlheader(title=None)
-
-### asv-npc
-
-File: asset/asv/asv-npc.rpy
-
- * rai_profile(obj_id, var=None)
- * rai_asset_npc(obj_id, var=None)
- * rai_testpose(img)
-
-### asv-ramen
-
-File: asset/asv/asv-ramen.rpy
-
- * rai_ramen_ico()
- * rai_ramen_vars()
- * rai_ramen_gui()
- * rai_ramen_component()
-
-### asv-scene
-
-File: asset/asv/asv-scene.rpy
-
- * rai_asset_scene(obj_id, var=None)
- * rai_scenetest(obj_id, tag)
+ * smp_backbutton(bucket, title='')
+ * smp_ui(apps=None)
+ * smp_main(apps=None)
+ * smp_item(a)
+ * phone_incoming_notice(who)
 
 ### atm-def
 
@@ -79,9 +53,6 @@ File: asset/hud/hud-def.rpy
  * hud_status()
  * hud_init()
  * hud_stats()
- * hud_inventory()
- * hbox_item(what,value)
- * hc_item(item)
  * hud_legend()
 
 ### hud
@@ -89,19 +60,65 @@ File: asset/hud/hud-def.rpy
 File: asset/hud/hud.rpy
 
  * hc_debug(msg)
- * hc_hbar_pos(obj, topic, val, sty, tcolor="#fff", legend=True, xy=(24,config.screen_height-200))
+ * hc_hbar_pos(obj, topic, val, sty, tcolor="#fff", legend=True, xy=(24, config.screen_height - 200))
  * hc_hbar(obj, topic, val, sty, tcolor="#000", legend=True)
- * hc_tbar(element,title='')
+ * hc_tbar(element, title='', returnvalue)
 
 ### map-def
 
 File: asset/map/map-def.rpy
 
- * map_screen(obj,current_pos=(210,250))
+ * map_screen(obj, current_pos=(210, 250))
+
+### asv-bucket
+
+File: asset/ramendev/asv-bucket.rpy
+
+ * rai_bucket_param()
+ * rai_bucket_worldtime()
+ * rai_event_param(obj_id, var=None)
+
+### asv-def
+
+File: asset/ramendev/asv-def.rpy
+
+ * ramen_ai_menu()
+ * rai_viewertab(tab)
+ * rai_routecontent(tab, obj_id, view, var)
+ * rai_param(obj_id, var=None)
+ * rai_menu(tab)
+ * rai_asset_npc(obj_id, var=None)
+ * rai_ctlheader(title=None)
+
+### asv-npc
+
+File: asset/ramendev/asv-npc.rpy
+
+ * rai_profile(obj_id, var=None)
+ * rai_asset_npc(obj_id, var=None)
+ * rai_testpose(img)
+ * rai_player(obj_id)
+
+### asv-ramen
+
+File: asset/ramendev/asv-ramen.rpy
+
+ * rai_ramen_ico()
+ * rai_ramen_vars()
+ * rai_ramen_gui()
+ * rai_ramen_constant()
+ * rai_ramen_component()
+
+### asv-scene
+
+File: asset/ramendev/asv-scene.rpy
+
+ * rai_asset_scene(obj_id, var=None)
+ * rai_scenetest(obj_id, tag)
 
 ### ramendoc-def
 
-File: asset/ramendoc/ramendoc-def.rpy
+File: asset/ramendev/ramendoc-def.rpy
 
  * rai_ramen_compile_md()
 
@@ -112,21 +129,40 @@ File: asset/rowpuzzle/rowpuzzle-def.rpy
  * cable_puzzle(rp)
  * rowpuzzle(vars='co')
 
+### tv-def
+
+File: asset/tv/tv-def.rpy
+
+ * tvshow(list, s=3, loop=True)
+ * tv(obj, what, channel=None, length=None, second=3, loop=True)
+
+### persona
+
+File: demo/pc/apps/persona/persona.rpy
+
+ * pc_app_persona()
+
 ### taskme
 
-File: asset/sphone/apps/1-task/taskme.rpy
+File: demo/pc/apps/taskme/taskme.rpy
+
+ * pc_app_task(data=False)
+
+### taskme
+
+File: demo/smartphone/apps/1-task/taskme.rpy
 
  * phone_app_task(data=False)
 
 ### money
 
-File: asset/sphone/apps/3-money/money.rpy
+File: demo/smartphone/apps/3-money/money.rpy
 
  * phone_app_money(data=False)
 
 ### relationme
 
-File: asset/sphone/apps/5-relation/relationme.rpy
+File: demo/smartphone/apps/5-relation/relationme.rpy
 
  * smp_app_relationme()
  * smp_app_relationme_glance(who)
@@ -134,26 +170,9 @@ File: asset/sphone/apps/5-relation/relationme.rpy
 
 ### phone
 
-File: asset/sphone/apps/7-phone/phone.rpy
+File: demo/smartphone/apps/7-phone/phone.rpy
 
  * smp_app_phone()
-
-### phone-def
-
-File: asset/sphone/phone-def.rpy
-
- * smp_backbutton(bucket, title='')
- * smp_ui(apps=None)
- * smp_main(apps=None)
- * smp_item(a)
- * phone_incoming_notice(who)
-
-### tv-def
-
-File: asset/tv/tv-def.rpy
-
- * tvshow(list, s=3, loop=True)
- * tv(obj, what, channel=None, length=None, second=3, loop=True)
 
 ### 010-commons
 
@@ -175,12 +194,26 @@ File: ramen/100-storyman.rpy
  * ramen_episode_menu()
  * rast_menuitem(story)
 
-### 200-inventory-shop
+### 200-inventory
 
-File: ramen/200-inventory-shop.rpy
+File: ramen/200-inventory.rpy
+
+ * inventory_ui(obj='pocket', max=None, returnvalue=False)
+ * hbox_item(what, value)
+ * hc_item(obj, item)
+
+### 200-shop
+
+File: ramen/200-shop.rpy
 
  * shop_ui(obj)
  * shop_item(obj, item, width=180)
+
+### console
+
+File: theme/console.rpy
+
+ * _console
 
 ### ramen-screens
 

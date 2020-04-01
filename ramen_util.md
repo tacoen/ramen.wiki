@@ -8,7 +8,7 @@
 obj.color_Brighten(hex_color,amount=0.2)
 ```
 
-Utilize renpy color.rpy.
+Utilize renpy color.py.
 
 ### color_Darken
 
@@ -18,7 +18,17 @@ Utilize renpy color.rpy.
 obj.color_Darken(hex_color,ammount=0.2)
 ```
 
-Utilize renpy color.rpy.
+Utilize renpy color.py.
+
+### color_Invert
+
+*Syntax and default parameters:*
+
+``` python
+obj.color_Invert(hex_color)
+```
+
+Invert color, #fff -> #000 vice-versa
 
 ### color_random
 
@@ -42,10 +52,10 @@ Mass Create items
 
 ``` python
     ramu.create_items(marto,'items','zd_',
-        cost=(20,29), 
+        cost=(20,29),
         eatable=True,
         name='Soft Drinks',
-        effect=['stat','energy',2] 
+        effect=['stat','energy',2]
     )
 ```
 
@@ -119,7 +129,7 @@ obj.fn_search(what,where=None,ext=[u'.jpg', u'.png', u'.webp'],wheres=[u'titles'
 ```
 
 Search file[.ext] from where_list. Ramen use RAMEN_GUI_PATHS and RAMEN_SFX_PATHS. Both are defined in theme_define.rpy
-            
+
 ``` python
     ppic = ramu.fn_search('profile')
     file = self.fn_search(file, where, ['.ogg', '.mp3', '.wav'], RAMEN_SFX_PATHS)
@@ -204,7 +214,7 @@ Strip 'str_strip' from 'name', and replace '_' as whitespace as title
 
 ``` python
     a = ramu.nicenaming('prefix_','prefix_keyword_some')
-    
+
     >a
     Keyword Some
 ```
@@ -297,7 +307,7 @@ Strip non-safecharacter for [id].
 *Syntax and default parameters:*
 
 ``` python
-obj.safecolor_for_bgr(hex_color,bgr_hc)
+obj.safecolor_for_bgr(hex_color,bgr_hc=#000)
 ```
 
 

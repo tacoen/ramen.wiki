@@ -47,6 +47,7 @@ Make and set ramen_object as screen aplication index/list
 obj.index_update(what=apps,**kwargs)
 ```
 
+Put more information into index
 
 ### load
 
