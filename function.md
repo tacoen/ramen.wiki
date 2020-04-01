@@ -1,32 +1,32 @@
 # Non Class Function
 
 #### Mouse
-File: `game/ramen/200-etc.rpy`
+File: `ramen/200-etc.rpy`
 
   Get Mouse pos, return (x,y)
 
 #### atm_drawn
-File: `game/asset/atm/atm-def.rpy`
+File: `asset/atm/atm-def.rpy`
 
 #### coba
-File: `game/ramen/010-deprecaed.rpy`
+File: `ramen/010-deprecaed.rpy`
 
 #### cpuzzle_vars
-File: `game/asset/rowpuzzle/rowpuzzle-def.rpy`
+File: `asset/rowpuzzle/rowpuzzle-def.rpy`
 
 #### ico
-File: `game/theme/fonts/icon/icoram.rpy`
+File: `theme/fonts/icon/icoram.rpy`
 
   Translate Ramen Ico Webfont, see demo.html in the 'fonts/icon' for the list
 
 #### item_view
-File: `game/ramen/010-deprecaed.rpy`
+File: `ramen/010-deprecaed.rpy`
 
 #### map_goto
-File: `game/asset/map/map-def.rpy`
+File: `asset/map/map-def.rpy`
 
 #### map_item
-File: `game/asset/map/map-def.rpy`
+File: `asset/map/map-def.rpy`
 
   Put map_item into map.
 
@@ -47,21 +47,21 @@ label start:
 ```
 
 #### pc_activated
-File: `game/asset/appcontainer/pc-def.rpy`
+File: `asset/appcontainer/pc-def.rpy`
 
 #### pc_comboclose
-File: `game/asset/appcontainer/pc-def.rpy`
+File: `asset/appcontainer/pc-def.rpy`
 
   Hide every pc screens ('pc_'), and clear its `rbc`.
 
 #### rai_dict_unpack
-File: `game/asset/ramendev/asv-def.rpy`
+File: `asset/ramendev/asv-def.rpy`
 
 #### rai_mval
-File: `game/asset/ramendev/asv-def.rpy`
+File: `asset/ramendev/asv-def.rpy`
 
 #### ramen_ambient
-File: `game/asset/ambient/ambient-def.rpy`
+File: `asset/ambient/ambient-def.rpy`
 
   It's a shortcut to
 ``` python
@@ -69,7 +69,7 @@ $ renpy.show_screen('ramen_ambient',what=what)
 ```
 
 #### ramen_cot
-File: `game/ramen/100-events.rpy`
+File: `ramen/100-events.rpy`
 
   Cost of time. Make game harder using `rbc.tick`
 
@@ -82,54 +82,54 @@ File: `game/ramen/100-events.rpy`
 Every 2 hours, reduce `hygiene` and `vital` from `mc.stat`
 
 #### ramen_dev
-File: `game/asset/ramendev/asv-def.rpy`
+File: `asset/ramendev/asv-def.rpy`
 
 #### ramen_event_isoccur
-File: `game/ramen/100-events.rpy`
+File: `ramen/100-events.rpy`
 
 #### ramen_event_occuring
-File: `game/ramen/100-events.rpy`
+File: `ramen/100-events.rpy`
 
 #### ramen_hud_toggle
-File: `game/asset/hud/hud.rpy`
+File: `asset/hud/hud.rpy`
 
 #### ramen_ingamenotify
-File: `game/ramen/010-commons.rpy`
+File: `ramen/010-commons.rpy`
 
 #### ramen_labelcallback
-File: `game/ramen/100-events.rpy`
+File: `ramen/100-events.rpy`
 
 #### ramen_nosideimage
-File: `game/ramen/100-define.rpy`
+File: `ramen/100-define.rpy`
 
 #### ramen_phone_cb_dialing
-File: `game/asset/appcontainer/phone-def.rpy`
+File: `asset/appcontainer/phone-def.rpy`
 
   Provide callback function for `phone_dialing`.
 
 #### ramen_phone_cb_hangup
-File: `game/asset/appcontainer/phone-def.rpy`
+File: `asset/appcontainer/phone-def.rpy`
 
   Provide callback function for `phone_hangup`.
 
 #### ramen_phone_dering
-File: `game/asset/appcontainer/phone-def.rpy`
+File: `asset/appcontainer/phone-def.rpy`
 
   Make phone ringging in stories. 
 
 #### ramendev_gui_propCollect
-File: `game/asset/ramendev/asv-def.rpy`
+File: `asset/ramendev/asv-def.rpy`
 
 #### smp_activated
-File: `game/asset/appcontainer/phone-def.rpy`
+File: `asset/appcontainer/phone-def.rpy`
 
 #### smp_comboclose
-File: `game/asset/appcontainer/phone-def.rpy`
+File: `asset/appcontainer/phone-def.rpy`
 
   Hide every phone screens ('smp_'), and clear its `rbc`.
 
 #### start_guicollect
-File: `game/asset/ramendev/asv-def.rpy`
+File: `asset/ramendev/asv-def.rpy`
 
 ---
 
