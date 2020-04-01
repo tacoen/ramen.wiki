@@ -1,4 +1,4 @@
-# Function
+# Non Class Function
 
 #### Mouse
 File: `game/ramen/200-etc.rpy`
